@@ -1415,5 +1415,70 @@
   "promise": 67.0,
   "vol_ratio": 0.68,
   "slope": 0.4
+ },
+ {
+  "date": "2026-12-01",
+  "ticker": "034730.KS",
+  "name": "SK",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-01",
+  "entry": 549000.0,
+  "bench_entry": 5284.580078125,
+  "promise": 73.6,
+  "vol_ratio": 1.28,
+  "slope": 2.66
+ },
+ {
+  "date": "2026-12-01",
+  "ticker": "033780.KS",
+  "name": "KT&G",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-01",
+  "entry": 171500.0,
+  "bench_entry": 5284.580078125,
+  "promise": 57.4,
+  "vol_ratio": 1.83,
+  "slope": 0.39
+ },
+ {
+  "date": "2026-12-01",
+  "ticker": "CRM",
+  "name": "세일즈포스",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-11-30",
+  "entry": 193.55999755859375,
+  "bench_entry": 7344.72998046875,
+  "promise": 67.5,
+  "vol_ratio": 1.49,
+  "slope": 0.37
+ },
+ {
+  "date": "2026-12-01",
+  "ticker": "PM",
+  "name": "필립모리스 인터내셔널",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-11-30",
+  "entry": 182.9600067138672,
+  "bench_entry": 7344.72998046875,
+  "promise": 60.9,
+  "vol_ratio": 1.46,
+  "slope": 0.18
+ },
+ {
+  "date": "2026-12-01",
+  "ticker": "QCOM",
+  "name": "퀄컴",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-11-30",
+  "entry": 170.72999572753906,
+  "bench_entry": 7344.72998046875,
+  "promise": 56.3,
+  "vol_ratio": 1.77,
+  "slope": 1.6
  }
 ]
