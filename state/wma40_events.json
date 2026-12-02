@@ -1480,5 +1480,57 @@
   "promise": 56.3,
   "vol_ratio": 1.77,
   "slope": 1.6
+ },
+ {
+  "date": "2026-12-03",
+  "ticker": "034730.KS",
+  "name": "SK",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-02",
+  "entry": 550000.0,
+  "bench_entry": 5334.16015625,
+  "promise": 73.8,
+  "vol_ratio": 1.17,
+  "slope": 2.67
+ },
+ {
+  "date": "2026-12-03",
+  "ticker": "033780.KS",
+  "name": "KT&G",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-02",
+  "entry": 170100.0,
+  "bench_entry": 5334.16015625,
+  "promise": 57.8,
+  "vol_ratio": 1.65,
+  "slope": 0.37
+ },
+ {
+  "date": "2026-12-03",
+  "ticker": "CRM",
+  "name": "세일즈포스",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-02",
+  "entry": 192.90499877929688,
+  "bench_entry": 7406.22998046875,
+  "promise": 68.3,
+  "vol_ratio": 0.88,
+  "slope": 0.36
+ },
+ {
+  "date": "2026-12-03",
+  "ticker": "QCOM",
+  "name": "퀄컴",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-02",
+  "entry": 168.30999755859375,
+  "bench_entry": 7406.22998046875,
+  "promise": 56.4,
+  "vol_ratio": 0.92,
+  "slope": 1.56
  }
 ]
