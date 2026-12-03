@@ -33,10 +33,10 @@
     42919287000000.0
    ],
    "eps": [
-    3242.0,
-    -13244.0,
-    28419.0,
-    60378.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -76,11 +76,11 @@
     39534392000000.0
    ],
    "eps": [
-    17850.0,
     null,
-    56670.0,
-    131478.0,
-    54454.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -184,7 +184,7 @@
   "calendar": {
    "next_earnings": "2027-01-27",
    "eps_avg": 118318.305,
-   "rev_avg": 130774074240000.0
+   "rev_avg": 130199502810000.0
   },
   "eps_est": {
    "0q": {
@@ -208,61 +208,61 @@
     "methodology": null
    },
    "0y": {
-    "avg": 359607.75,
+    "avg": 358807.0,
     "low": 268435.94,
     "high": 426371.0,
     "yearAgoEps": 60372.0,
     "numberOfAnalysts": 36.0,
-    "growth": 4.9565,
+    "growth": 4.9433,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "avg": 537622.25,
+    "avg": 537803.1,
     "low": 387400.8,
     "high": 877791.0,
-    "yearAgoEps": 359607.75,
+    "yearAgoEps": 358807.0,
     "numberOfAnalysts": 36.0,
-    "growth": 0.495,
+    "growth": 0.4989,
     "currency": null,
     "methodology": null
    }
   },
   "rev_est": {
    "0q": {
-    "avg": 130774074240000.0,
+    "avg": 130199502810000.0,
     "low": 124000000000000.0,
     "high": 151041000000000.0,
     "numberOfAnalysts": 28.0,
     "yearAgoRevenue": 32826654000000.0,
-    "growth": 2.9838,
+    "growth": 2.9663,
     "currency": null
    },
    "+1q": {
-    "avg": 132815880540000.0,
+    "avg": 132183639159999.0,
     "low": 110060000000000.0,
     "high": 158163000000000.0,
     "numberOfAnalysts": 29.0,
     "yearAgoRevenue": 52576287000000.0,
-    "growth": 1.5261999,
+    "growth": 1.5141001,
     "currency": null
    },
    "0y": {
-    "avg": 370199373180000.0,
+    "avg": 364573523180000.0,
     "low": 339190000000000.0,
-    "high": 573107000000000.0,
+    "high": 387551000000000.0,
     "numberOfAnalysts": 40.0,
     "yearAgoRevenue": 97146675000000.0,
-    "growth": 2.8107002,
+    "growth": 2.7528,
     "currency": null
    },
    "+1y": {
-    "avg": 588829546120000.0,
+    "avg": 584033176560000.0,
     "low": 472174000000000.0,
     "high": 738334000000000.0,
     "numberOfAnalysts": 46.0,
-    "yearAgoRevenue": 370199373180000.0,
-    "growth": 0.5906,
+    "yearAgoRevenue": 364573523180000.0,
+    "growth": 0.602,
     "currency": null
    }
   },
@@ -286,20 +286,20 @@
     "methodology": null
    },
    "0y": {
-    "current": 359607.75,
-    "7daysAgo": 359053.47,
-    "30daysAgo": 354878.94,
-    "60daysAgo": 353079.25,
-    "90daysAgo": 353646.8,
+    "current": 358807.0,
+    "7daysAgo": 359294.62,
+    "30daysAgo": 357420.4,
+    "60daysAgo": 352272.38,
+    "90daysAgo": 351742.7,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 537622.25,
-    "7daysAgo": 537848.2,
-    "30daysAgo": 468986.7,
-    "60daysAgo": 469469.56,
-    "90daysAgo": 467556.4,
+    "current": 537803.1,
+    "7daysAgo": 538444.8,
+    "30daysAgo": 529838.6,
+    "60daysAgo": 466675.4,
+    "90daysAgo": 467571.75,
     "currency": null,
     "methodology": null
    }
@@ -323,22 +323,22 @@
    },
    "0y": {
     "upLast7days": 2.0,
-    "upLast30days": 12.0,
-    "downLast30days": 11.0,
-    "downLast7Days": 0.0,
+    "upLast30days": 13.0,
+    "downLast30days": 12.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "upLast7days": 22.0,
-    "upLast30days": 24.0,
-    "downLast30days": 1.0,
-    "downLast7Days": 0.0,
+    "upLast7days": 1.0,
+    "upLast30days": 26.0,
+    "downLast30days": 0.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:26.933373"
+  "_fetched": "2026-12-03T21:12:04.202075"
  },
  "005930.KS": {
   "ok": true,
@@ -374,10 +374,10 @@
     44260956000000.0
    ],
    "eps": [
-    8057.0,
-    2131.0,
-    4950.0,
-    6603.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -417,11 +417,11 @@
     75208134000000.0
    ],
    "eps": [
-    1801.0,
     null,
-    7056.0,
-    10733.0,
-    11260.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -525,7 +525,7 @@
   "calendar": {
    "next_earnings": "2027-01-27",
    "eps_avg": 16616.555,
-   "rev_avg": 224878406180000.0
+   "rev_avg": 224954596660000.0
   },
   "eps_est": {
    "0q": {
@@ -539,115 +539,115 @@
     "methodology": null
    },
    "+1q": {
-    "avg": 17310.656,
+    "avg": 17192.906,
     "low": 14439.426,
     "high": 19113.09,
     "yearAgoEps": 7123.0,
     "numberOfAnalysts": 8.0,
-    "growth": 1.4302001,
+    "growth": 1.4137,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "avg": 47565.812,
+    "avg": 47598.71,
     "low": 42483.0,
     "high": 59916.0,
     "yearAgoEps": 6605.0,
     "numberOfAnalysts": 34.0,
-    "growth": 6.2015004,
+    "growth": 6.2065,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "avg": 77490.04,
+    "avg": 76813.83,
     "low": 59021.707,
     "high": 102815.0,
-    "yearAgoEps": 47565.812,
+    "yearAgoEps": 47598.71,
     "numberOfAnalysts": 34.0,
-    "growth": 0.6291,
+    "growth": 0.6138,
     "currency": null,
     "methodology": null
    }
   },
   "rev_est": {
    "0q": {
-    "avg": 224878406180000.0,
+    "avg": 224954596660000.0,
     "low": 212400000000000.0,
     "high": 257970000000000.0,
     "numberOfAnalysts": 21.0,
     "yearAgoRevenue": 93837400000000.0,
-    "growth": 1.3965,
+    "growth": 1.3973,
     "currency": null
    },
    "+1q": {
-    "avg": 234764942040000.0,
+    "avg": 234131053150000.0,
     "low": 219603287280000.0,
     "high": 259700000000000.0,
     "numberOfAnalysts": 18.0,
     "yearAgoRevenue": 133000000000000.0,
-    "growth": 0.7651,
+    "growth": 0.7604,
     "currency": null
    },
    "0y": {
-    "avg": 722536866510000.0,
+    "avg": 722578979640000.0,
     "low": 695462000000000.0,
     "high": 758643000000000.0,
     "numberOfAnalysts": 33.0,
     "yearAgoRevenue": 333605900000000.0,
-    "growth": 1.1658,
+    "growth": 1.166,
     "currency": null
    },
    "+1y": {
-    "avg": 1019431021320000.0,
+    "avg": 1016224153570000.0,
     "low": 873408921000000.0,
     "high": 1413948000000000.0,
     "numberOfAnalysts": 36.0,
-    "yearAgoRevenue": 722536866510000.0,
-    "growth": 0.4109,
+    "yearAgoRevenue": 722578979640000.0,
+    "growth": 0.4064,
     "currency": null
    }
   },
   "eps_trend": {
    "0q": {
     "current": 16616.555,
-    "7daysAgo": 16832.633,
-    "30daysAgo": 15075.507,
-    "60daysAgo": 15049.101,
-    "90daysAgo": 15491.913,
+    "7daysAgo": 16616.555,
+    "30daysAgo": 16478.95,
+    "60daysAgo": 15017.836,
+    "90daysAgo": 15277.317,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 17310.656,
-    "7daysAgo": 17394.355,
-    "30daysAgo": 16413.162,
-    "60daysAgo": 15728.424,
-    "90daysAgo": 16266.247,
+    "current": 17192.906,
+    "7daysAgo": 17310.656,
+    "30daysAgo": 17061.63,
+    "60daysAgo": 15791.953,
+    "90daysAgo": 16041.338,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 47565.812,
-    "7daysAgo": 47629.21,
-    "30daysAgo": 47724.168,
-    "60daysAgo": 48201.977,
-    "90daysAgo": 48550.754,
+    "current": 47598.71,
+    "7daysAgo": 47598.37,
+    "30daysAgo": 47529.92,
+    "60daysAgo": 47789.2,
+    "90daysAgo": 48446.664,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 77490.04,
-    "7daysAgo": 78031.836,
-    "30daysAgo": 72281.41,
-    "60daysAgo": 71093.63,
-    "90daysAgo": 68641.06,
+    "current": 76813.83,
+    "7daysAgo": 77156.01,
+    "30daysAgo": 76602.92,
+    "60daysAgo": 70598.79,
+    "90daysAgo": 69288.695,
     "currency": null,
     "methodology": null
    }
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 2.0,
+    "upLast7days": 1.0,
     "upLast30days": 2.0,
     "downLast30days": 0.0,
     "downLast7Days": 0.0,
@@ -671,15 +671,15 @@
     "methodology": null
    },
    "+1y": {
-    "upLast7days": 6.0,
+    "upLast7days": 0.0,
     "upLast30days": 15.0,
     "downLast30days": 2.0,
-    "downLast7Days": 0.0,
+    "downLast7Days": 2.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:30.354109"
+  "_fetched": "2026-12-03T21:12:07.488540"
  },
  "010950.KS": {
   "ok": true,
@@ -2073,10 +2073,10 @@
     7961000000.0
    ],
    "eps": [
-    14.57,
-    9.06,
-    7.81,
-    6.35
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -2116,11 +2116,11 @@
     3989000000.0
    ],
    "eps": [
-    1.38,
-    1.17,
-    1.78,
-    3.23,
-    3.34
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -2223,59 +2223,59 @@
   ],
   "calendar": {
    "next_earnings": "2027-02-04",
-   "eps_avg": 3.62268,
-   "rev_avg": 20550863880.0
+   "eps_avg": 3.58908,
+   "rev_avg": 20372800380.0
   },
   "eps_est": {
    "0q": {
-    "avg": 3.62268,
+    "avg": 3.58908,
     "low": 2.65,
     "high": 4.73808,
     "yearAgoEps": 1.02,
     "numberOfAnalysts": 25.0,
-    "growth": 2.5516,
+    "growth": 2.5187,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "avg": 3.11711,
+    "avg": 3.09237,
     "low": 2.01,
     "high": 4.25,
     "yearAgoEps": 1.89,
     "numberOfAnalysts": 19.0,
-    "growth": 0.6493,
+    "growth": 0.6362,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "avg": 11.9768,
+    "avg": 11.9543,
     "low": 11.05,
     "high": 13.10383,
     "yearAgoEps": 6.16,
     "numberOfAnalysts": 28.0,
-    "growth": 0.9443,
+    "growth": 0.9406,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "avg": 11.41904,
+    "avg": 11.31866,
     "low": 8.16,
-    "high": 14.54,
-    "yearAgoEps": 11.9768,
+    "high": 14.35004,
+    "yearAgoEps": 11.9543,
     "numberOfAnalysts": 26.0,
-    "growth": -0.0466,
+    "growth": -0.053200003,
     "currency": null,
     "methodology": null
    }
   },
   "rev_est": {
    "0q": {
-    "avg": 20550863880.0,
+    "avg": 20372800380.0,
     "low": 17577533770.0,
-    "high": 23329106000.0,
+    "high": 22632000000.0,
     "numberOfAnalysts": 10.0,
     "yearAgoRevenue": 14185000000.0,
-    "growth": 0.4488,
+    "growth": 0.4362,
     "currency": null
    },
    "+1q": {
@@ -2288,76 +2288,76 @@
     "currency": null
    },
    "0y": {
-    "avg": 75938678880.0,
+    "avg": 75872644610.0,
     "low": 73210533770.0,
     "high": 78265426750.0,
     "numberOfAnalysts": 11.0,
     "yearAgoRevenue": 61548000000.0,
-    "growth": 0.2338,
+    "growth": 0.2327,
     "currency": null
    },
    "+1y": {
-    "avg": 73501199970.0,
+    "avg": 72431535150.0,
     "low": 62038354470.0,
     "high": 82010754700.0,
     "numberOfAnalysts": 11.0,
-    "yearAgoRevenue": 75938678880.0,
-    "growth": -0.0321,
+    "yearAgoRevenue": 75872644610.0,
+    "growth": -0.0454,
     "currency": null
    }
   },
   "eps_trend": {
    "0q": {
-    "current": 3.62268,
-    "7daysAgo": 3.60388,
-    "30daysAgo": 3.33447,
-    "60daysAgo": 2.68526,
-    "90daysAgo": 2.56313,
+    "current": 3.58908,
+    "7daysAgo": 3.62268,
+    "30daysAgo": 3.37797,
+    "60daysAgo": 2.69785,
+    "90daysAgo": 2.57708,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.11711,
-    "7daysAgo": 3.16119,
-    "30daysAgo": 2.9632,
-    "60daysAgo": 2.4833,
-    "90daysAgo": 2.41347,
+    "current": 3.09237,
+    "7daysAgo": 3.11711,
+    "30daysAgo": 3.0226,
+    "60daysAgo": 2.4928,
+    "90daysAgo": 2.4068,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 11.9768,
-    "7daysAgo": 11.96037,
-    "30daysAgo": 11.41385,
-    "60daysAgo": 10.45531,
-    "90daysAgo": 10.24838,
+    "current": 11.9543,
+    "7daysAgo": 11.9768,
+    "30daysAgo": 11.46394,
+    "60daysAgo": 10.51935,
+    "90daysAgo": 10.26011,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 11.41904,
-    "7daysAgo": 11.49768,
-    "30daysAgo": 10.77361,
-    "60daysAgo": 9.59974,
-    "90daysAgo": 9.4143,
+    "current": 11.31866,
+    "7daysAgo": 11.41904,
+    "30daysAgo": 10.92085,
+    "60daysAgo": 9.61078,
+    "90daysAgo": 9.40333,
     "currency": null,
     "methodology": null
    }
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 8.0,
+    "upLast7days": 4.0,
     "upLast30days": 17.0,
-    "downLast30days": 3.0,
-    "downLast7Days": 3.0,
+    "downLast30days": 4.0,
+    "downLast7Days": 2.0,
     "currency": null,
     "methodology": null
    },
    "+1q": {
     "upLast7days": 7.0,
-    "upLast30days": 13.0,
-    "downLast30days": 2.0,
-    "downLast7Days": 3.0,
+    "upLast30days": 14.0,
+    "downLast30days": 3.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    },
@@ -2370,15 +2370,15 @@
     "methodology": null
    },
    "+1y": {
-    "upLast7days": 8.0,
-    "upLast30days": 17.0,
-    "downLast30days": 3.0,
-    "downLast7Days": 3.0,
+    "upLast7days": 4.0,
+    "upLast30days": 20.0,
+    "downLast30days": 4.0,
+    "downLast7Days": 2.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:02:02.196076"
+  "_fetched": "2026-12-03T21:12:30.222531"
  },
  "CVS": {
   "ok": true,
@@ -2755,10 +2755,10 @@
     84969000000.0
    ],
    "eps": [
-    -5.34,
-    0.7,
-    7.59,
-    74.33
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -2798,11 +2798,11 @@
     37701000000.0
    ],
    "eps": [
-    2.83,
-    4.6,
-    12.07,
-    24.67,
-    32.87
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -2905,122 +2905,122 @@
   ],
   "calendar": {
    "next_earnings": "2026-12-17",
-   "eps_avg": 38.24639,
-   "rev_avg": 61756168190.0
+   "eps_avg": 38.19019,
+   "rev_avg": 61685378370.0
   },
   "eps_est": {
    "0q": {
-    "avg": 38.24639,
+    "avg": 38.19019,
     "low": 35.85,
     "high": 40.2,
     "yearAgoEps": 4.78,
     "numberOfAnalysts": 29.0,
-    "growth": 7.0013,
+    "growth": 6.9896,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "avg": 42.05653,
+    "avg": 41.93296,
     "low": 39.3,
     "high": 49.79,
     "yearAgoEps": 12.2,
     "numberOfAnalysts": 28.0,
-    "growth": 2.4473,
+    "growth": 2.4371002,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "avg": 175.08318,
+    "avg": 174.62288,
     "low": 155.51,
     "high": 208.07,
     "yearAgoEps": 75.52,
     "numberOfAnalysts": 35.0,
-    "growth": 1.3183999,
+    "growth": 1.3123,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "avg": 204.98972,
+    "avg": 203.88693,
     "low": 128.49,
     "high": 335.5,
-    "yearAgoEps": 175.08318,
+    "yearAgoEps": 174.62288,
     "numberOfAnalysts": 36.0,
-    "growth": 0.1708,
+    "growth": 0.1676,
     "currency": null,
     "methodology": null
    }
   },
   "rev_est": {
    "0q": {
-    "avg": 61756168190.0,
+    "avg": 61685378370.0,
     "low": 58065000000.0,
     "high": 64834000000.0,
     "numberOfAnalysts": 34.0,
     "yearAgoRevenue": 13643000000.0,
-    "growth": 3.5266001,
+    "growth": 3.5214002,
     "currency": null
    },
    "+1q": {
-    "avg": 66859296140.0,
+    "avg": 66696194670.0,
     "low": 58853000000.0,
     "high": 76042000000.0,
     "numberOfAnalysts": 32.0,
     "yearAgoRevenue": 23860000000.0,
-    "growth": 1.8021001,
+    "growth": 1.7953,
     "currency": null
    },
    "0y": {
-    "avg": 275314170530.0,
+    "avg": 274781505370.0,
     "low": 212417000000.0,
     "high": 313965000000.0,
     "numberOfAnalysts": 43.0,
     "yearAgoRevenue": 133188000000.0,
-    "growth": 1.0671,
+    "growth": 1.0631,
     "currency": null
    },
    "+1y": {
-    "avg": 316395708050.0,
+    "avg": 315292428810.0,
     "low": 220091000000.0,
     "high": 411270000000.0,
     "numberOfAnalysts": 42.0,
-    "yearAgoRevenue": 275314170530.0,
-    "growth": 0.1492,
+    "yearAgoRevenue": 274781505370.0,
+    "growth": 0.14739999,
     "currency": null
    }
   },
   "eps_trend": {
    "0q": {
-    "current": 38.24639,
-    "7daysAgo": 38.29128,
+    "current": 38.19019,
+    "7daysAgo": 38.24639,
     "30daysAgo": 38.29128,
-    "60daysAgo": 35.66439,
+    "60daysAgo": 38.21061,
     "90daysAgo": 34.89147,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 42.05653,
-    "7daysAgo": 42.24979,
+    "current": 41.93296,
+    "7daysAgo": 42.05653,
     "30daysAgo": 42.24979,
-    "60daysAgo": 38.62743,
+    "60daysAgo": 42.12014,
     "90daysAgo": 37.76854,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 175.08318,
-    "7daysAgo": 175.4103,
-    "30daysAgo": 175.46297,
-    "60daysAgo": 160.04182,
+    "current": 174.62288,
+    "7daysAgo": 175.08318,
+    "30daysAgo": 175.4103,
+    "60daysAgo": 174.87003,
     "90daysAgo": 156.24937,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 204.98972,
-    "7daysAgo": 207.76048,
-    "30daysAgo": 206.89381,
-    "60daysAgo": 179.51343,
+    "current": 203.88693,
+    "7daysAgo": 204.98972,
+    "30daysAgo": 207.76048,
+    "60daysAgo": 205.88564,
     "90daysAgo": 171.02492,
     "currency": null,
     "methodology": null
@@ -3028,26 +3028,26 @@
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 26.0,
+    "upLast7days": 2.0,
     "upLast30days": 26.0,
     "downLast30days": 2.0,
-    "downLast7Days": 1.0,
+    "downLast7Days": 0.0,
     "currency": null,
     "methodology": null
    },
    "+1q": {
     "upLast7days": 23.0,
-    "upLast30days": 25.0,
-    "downLast30days": 3.0,
+    "upLast30days": 1.0,
+    "downLast30days": 0.0,
     "downLast7Days": 4.0,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "upLast7days": 0.0,
+    "upLast7days": 1.0,
     "upLast30days": 1.0,
     "downLast30days": 0.0,
-    "downLast7Days": 0.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    },
@@ -3060,7 +3060,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:02:09.814074"
+  "_fetched": "2026-12-03T21:12:36.904824"
  },
  "NVDA": {
   "ok": true,
@@ -3096,54 +3096,54 @@
     120067000000.0
    ],
    "eps": [
-    0.174,
-    1.19,
-    2.94,
-    4.9
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
    "periods": [
+    "25.07",
     "25.10",
     "26.01",
     "26.04",
-    "26.07",
-    "26.10"
+    "26.07"
    ],
    "revenue": [
+    46743000000.0,
     57006000000.0,
     68127000000.0,
     81615000000.0,
-    96221000000.0,
-    null
+    96221000000.0
    ],
    "gross": [
+    33853000000.0,
     41849000000.0,
     51093000000.0,
     61157000000.0,
-    72142000000.0,
-    null
+    72142000000.0
    ],
    "op": [
+    28440000000.0,
     36010000000.0,
     44299000000.0,
     53536000000.0,
-    63734000000.0,
-    null
+    63734000000.0
    ],
    "net": [
+    26422000000.0,
     31910000000.0,
     42960000000.0,
     58321000000.0,
-    59688000000.0,
-    null
+    59688000000.0
    ],
    "eps": [
-    1.3,
-    1.76,
-    2.39,
-    2.46,
-    2.7
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -3245,7 +3245,7 @@
    }
   ],
   "calendar": {
-   "next_earnings": "2026-11-17",
+   "next_earnings": "2027-02-24",
    "eps_avg": 2.87956,
    "rev_avg": 130826074070.0
   },
@@ -3261,22 +3261,22 @@
     "methodology": null
    },
    "+1q": {
-    "avg": 3.32477,
-    "low": 2.98483,
+    "avg": 3.31593,
+    "low": 2.98,
     "high": 3.63,
     "yearAgoEps": 1.87,
-    "numberOfAnalysts": 38.0,
-    "growth": 0.77800006,
+    "numberOfAnalysts": 39.0,
+    "growth": 0.7732,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "avg": 9.67246,
+    "avg": 9.65616,
     "low": 9.39,
-    "high": 10.52,
+    "high": 10.1,
     "yearAgoEps": 4.77,
-    "numberOfAnalysts": 53.0,
-    "growth": 1.0278,
+    "numberOfAnalysts": 52.0,
+    "growth": 1.0244,
     "currency": null,
     "methodology": null
    },
@@ -3284,9 +3284,9 @@
     "avg": 16.60528,
     "low": 12.27,
     "high": 18.785,
-    "yearAgoEps": 9.67246,
+    "yearAgoEps": 9.65616,
     "numberOfAnalysts": 55.0,
-    "growth": 0.7168,
+    "growth": 0.71970004,
     "currency": null,
     "methodology": null
    }
@@ -3302,16 +3302,16 @@
     "currency": null
    },
    "+1q": {
-    "avg": 147708657780.0,
+    "avg": 147321789360.0,
     "low": 126770000000.0,
     "high": 161673000000.0,
     "numberOfAnalysts": 38.0,
     "yearAgoRevenue": 81615000000.0,
-    "growth": 0.8098,
+    "growth": 0.8051,
     "currency": null
    },
    "0y": {
-    "avg": 423796051400.0,
+    "avg": 423796013670.0,
     "low": 412449860000.0,
     "high": 431684000000.0,
     "numberOfAnalysts": 53.0,
@@ -3320,40 +3320,40 @@
     "currency": null
    },
    "+1y": {
-    "avg": 726229969860.0,
+    "avg": 724980056070.0,
     "low": 546002000000.0,
     "high": 778471000000.0,
     "numberOfAnalysts": 58.0,
-    "yearAgoRevenue": 423796051400.0,
-    "growth": 0.7136,
+    "yearAgoRevenue": 423796013670.0,
+    "growth": 0.7107,
     "currency": null
    }
   },
   "eps_trend": {
    "0q": {
     "current": 2.87956,
-    "7daysAgo": 2.88028,
+    "7daysAgo": 2.87956,
     "30daysAgo": 2.74622,
-    "60daysAgo": 2.74295,
+    "60daysAgo": 2.74222,
     "90daysAgo": 2.74567,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.32477,
-    "7daysAgo": 3.33029,
+    "current": 3.31593,
+    "7daysAgo": 3.32477,
     "30daysAgo": 3.20003,
-    "60daysAgo": 3.17003,
-    "90daysAgo": 3.17571,
+    "60daysAgo": 3.1726,
+    "90daysAgo": 3.17503,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 9.67246,
-    "7daysAgo": 9.66925,
+    "current": 9.65616,
+    "7daysAgo": 9.65616,
     "30daysAgo": 9.31242,
-    "60daysAgo": 9.30713,
-    "90daysAgo": 9.28846,
+    "60daysAgo": 9.30732,
+    "90daysAgo": 9.29436,
     "currency": null,
     "methodology": null
    },
@@ -3369,26 +3369,26 @@
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 0.0,
-    "upLast30days": 0.0,
+    "upLast7days": 31.0,
+    "upLast30days": 5.0,
     "downLast30days": 1.0,
-    "downLast7Days": 1.0,
+    "downLast7Days": 5.0,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "upLast7days": 2.0,
-    "upLast30days": 2.0,
-    "downLast30days": 0.0,
-    "downLast7Days": 0.0,
+    "upLast7days": 4.0,
+    "upLast30days": 27.0,
+    "downLast30days": 7.0,
+    "downLast7Days": 3.0,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "upLast7days": 2.0,
-    "upLast30days": 2.0,
-    "downLast30days": 0.0,
-    "downLast7Days": 0.0,
+    "upLast7days": 6.0,
+    "upLast30days": 43.0,
+    "downLast30days": 1.0,
+    "downLast7Days": 2.0,
     "currency": null,
     "methodology": null
    },
@@ -3401,7 +3401,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:02:13.402253"
+  "_fetched": "2026-12-03T21:12:40.274377"
  },
  "SCHD": {
   "ok": false,
@@ -3415,7 +3415,7 @@
   "rev_est": null,
   "eps_trend": null,
   "eps_rev": null,
-  "_fetched": "2026-11-30T03:02:17.459916"
+  "_fetched": "2026-12-03T21:12:43.593137"
  },
  "TSM": {
   "ok": true,
@@ -3451,10 +3451,10 @@
     1697604000000.0
    ],
    "eps": [
-    196.0,
-    161.7,
-    226.25,
-    327.35
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -3494,11 +3494,11 @@
     763064422000.0
    ],
    "eps": [
-    87.2,
-    97.5,
-    110.4,
-    136.25,
-    147.15
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -3756,7 +3756,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:02:21.214433"
+  "_fetched": "2026-12-03T21:12:46.874341"
  },
  "000270.KS": {
   "ok": true,
@@ -3792,10 +3792,10 @@
     7560983000000.0
    ],
    "eps": [
-    13495.0,
-    22168.0,
-    24893.0,
-    19382.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -3835,11 +3835,11 @@
     1286809000000.0
    ],
    "eps": [
-    3666.0,
     null,
-    4713.0,
-    5989.0,
-    3310.91983
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -4065,10 +4065,10 @@
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 0.0,
+    "upLast7days": 1.0,
     "upLast30days": 0.0,
     "downLast30days": 4.0,
-    "downLast7Days": 3.0,
+    "downLast7Days": 0.0,
     "currency": null,
     "methodology": null
    },
@@ -4090,14 +4090,14 @@
    },
    "+1y": {
     "upLast7days": 0.0,
-    "upLast30days": 1.0,
-    "downLast30days": 18.0,
+    "upLast30days": 0.0,
+    "downLast30days": 22.0,
     "downLast7Days": 10.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:23.568319"
+  "_fetched": "2026-12-03T21:12:01.050092"
  },
  "138040.KS": {
   "ok": true,
@@ -4468,10 +4468,10 @@
     645923000000.0
    ],
    "eps": [
-    5831.0,
-    5711.0,
-    6228.0,
-    6053.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -4511,11 +4511,11 @@
     139816000000.0
    ],
    "eps": [
-    1515.0,
     null,
-    1465.0,
-    1445.0,
-    1310.23418
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -4755,7 +4755,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:44.274362"
+  "_fetched": "2026-12-03T21:12:17.145553"
  },
  "JEPQ": {
   "ok": false,
@@ -4805,10 +4805,10 @@
     493398000.0
    ],
    "eps": [
-    3.24,
-    5.23,
-    5.85,
-    5.52
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -4848,11 +4848,11 @@
     117083000.0
    ],
    "eps": [
-    1.38,
-    1.46,
-    0.54,
-    1.58,
-    1.25
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -4954,7 +4954,7 @@
    }
   ],
   "calendar": {
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-25",
    "eps_avg": 0.91616,
    "rev_avg": 147829140.0
   },
@@ -5089,14 +5089,14 @@
     "upLast7days": 1.0,
     "upLast30days": 1.0,
     "downLast30days": 0.0,
-    "downLast7Days": 0.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    },
    "0y": {
     "upLast7days": 1.0,
     "upLast30days": 1.0,
-    "downLast30days": 2.0,
+    "downLast30days": 5.0,
     "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
@@ -5110,7 +5110,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:02:06.358617"
+  "_fetched": "2026-12-03T21:12:33.703725"
  },
  "VICI": {
   "ok": true,
@@ -5487,10 +5487,10 @@
     710386000000.0
    ],
    "eps": [
-    2996.0,
-    2907.0,
-    3439.0,
-    3619.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -5530,11 +5530,11 @@
     209953000000.0
    ],
    "eps": [
-    1071.0,
     null,
-    858.0,
-    1151.0,
-    1130.241038
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -5780,7 +5780,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:54.922462"
+  "_fetched": "2026-12-03T21:12:23.565885"
  },
  "META": {
   "ok": true,
@@ -6833,10 +6833,10 @@
     4002882000000.0
    ],
    "eps": [
-    11865.0,
-    11380.0,
-    12629.0,
-    13954.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -6876,11 +6876,11 @@
     1221406000000.0
    ],
    "eps": [
-    3999.0,
     null,
-    4322.0,
-    4293.0,
-    4580.90392
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -7106,10 +7106,10 @@
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 2.0,
+    "upLast7days": 1.0,
     "upLast30days": 1.0,
     "downLast30days": 2.0,
-    "downLast7Days": 2.0,
+    "downLast7Days": 0.0,
     "currency": null,
     "methodology": null
    },
@@ -7138,7 +7138,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:51.278663"
+  "_fetched": "2026-12-03T21:12:20.366978"
  },
  "024110.KS": {
   "ok": true,
@@ -7174,10 +7174,10 @@
     2711103000000.0
    ],
    "eps": [
-    3180.0,
-    3162.0,
-    3106.0,
-    3183.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -7217,11 +7217,11 @@
     767814000000.0
    ],
    "eps": [
-    882.0,
     null,
-    877.0,
-    794.0,
-    962.86568
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -7473,7 +7473,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:40.807886"
+  "_fetched": "2026-12-03T21:12:14.003717"
  },
  "AMZN": {
   "ok": true,
@@ -7815,335 +7815,6 @@
    }
   },
   "_fetched": "2026-12-01T10:12:51.728774"
- },
- "PG": {
-  "ok": true,
-  "annual": {
-   "periods": [
-    "2023.06",
-    "2024.06",
-    "2025.06",
-    "2026.06"
-   ],
-   "revenue": [
-    82006000000.0,
-    84039000000.0,
-    84284000000.0,
-    87032000000.0
-   ],
-   "gross": [
-    39246000000.0,
-    43191000000.0,
-    43120000000.0,
-    43670000000.0
-   ],
-   "op": [
-    18134000000.0,
-    19886000000.0,
-    20451000000.0,
-    19748000000.0
-   ],
-   "net": [
-    14371000000.0,
-    14595000000.0,
-    15682000000.0,
-    15754000000.0
-   ],
-   "eps": [
-    5.9,
-    6.02,
-    6.51,
-    6.62
-   ]
-  },
-  "quarterly": {
-   "periods": [
-    "25.09",
-    "25.12",
-    "26.03",
-    "26.06",
-    "26.09"
-   ],
-   "revenue": [
-    22386000000.0,
-    22208000000.0,
-    21235000000.0,
-    21204000000.0,
-    23276000000.0
-   ],
-   "gross": [
-    11499000000.0,
-    11374000000.0,
-    10513000000.0,
-    10284000000.0,
-    11598000000.0
-   ],
-   "op": [
-    5856000000.0,
-    5366000000.0,
-    4577000000.0,
-    3950000000.0,
-    5937000000.0
-   ],
-   "net": [
-    4677000000.0,
-    4247000000.0,
-    3860000000.0,
-    2970000000.0,
-    4658000000.0
-   ],
-   "eps": [
-    1.95,
-    1.78,
-    1.63,
-    1.26,
-    1.97
-   ]
-  },
-  "balance": {
-   "periods": [
-    "2025.06",
-    "2026.06"
-   ],
-   "assets": [
-    125231000000.0,
-    126521000000.0
-   ],
-   "liab": [
-    72947000000.0,
-    72210000000.0
-   ],
-   "equity": [
-    52012000000.0,
-    54081000000.0
-   ],
-   "debt": [
-    35463000000.0,
-    35026000000.0
-   ],
-   "cash": [
-    9556000000.0,
-    9942000000.0
-   ],
-   "cur_assets": [
-    25392000000.0,
-    26208000000.0
-   ],
-   "cur_liab": [
-    36058000000.0,
-    38694000000.0
-   ]
-  },
-  "cashflow": {
-   "periods": [
-    "2023.06",
-    "2024.06",
-    "2025.06",
-    "2026.06"
-   ],
-   "ocf": [
-    16848000000.0,
-    19846000000.0,
-    17817000000.0,
-    19556000000.0
-   ],
-   "capex": [
-    -3062000000.0,
-    -3322000000.0,
-    -3773000000.0,
-    -4409000000.0
-   ],
-   "fcf": [
-    13786000000.0,
-    16524000000.0,
-    14044000000.0,
-    15147000000.0
-   ],
-   "div": [
-    -8999000000.0,
-    -9312000000.0,
-    -9872000000.0,
-    -10232000000.0
-   ],
-   "buyback": [
-    -7353000000.0,
-    -5006000000.0,
-    -6500000000.0,
-    -5028000000.0
-   ]
-  },
-  "surprises": [
-   {
-    "q": "25.12",
-    "est": 1.85685,
-    "act": 1.88,
-    "surp": 1.2
-   },
-   {
-    "q": "26.03",
-    "est": 1.55547,
-    "act": 1.59,
-    "surp": 2.2
-   },
-   {
-    "q": "26.06",
-    "est": 1.40817,
-    "act": 1.43,
-    "surp": 1.6
-   },
-   {
-    "q": "26.09",
-    "est": 1.89279,
-    "act": 2.0,
-    "surp": 5.7
-   }
-  ],
-  "calendar": {
-   "next_earnings": "2027-01-21",
-   "eps_avg": 1.81498,
-   "rev_avg": 22851690120.0
-  },
-  "eps_est": {
-   "0q": {
-    "avg": 1.81498,
-    "low": 1.71,
-    "high": 1.89,
-    "yearAgoEps": 1.88,
-    "numberOfAnalysts": 20.0,
-    "growth": -0.0346,
-    "currency": null
-   },
-   "+1q": {
-    "avg": 1.63267,
-    "low": 1.59,
-    "high": 1.68,
-    "yearAgoEps": 1.59,
-    "numberOfAnalysts": 16.0,
-    "growth": 0.026800001,
-    "currency": null
-   },
-   "0y": {
-    "avg": 6.97737,
-    "low": 6.92,
-    "high": 7.04,
-    "yearAgoEps": 6.89,
-    "numberOfAnalysts": 20.0,
-    "growth": 0.0127,
-    "currency": null
-   },
-   "+1y": {
-    "avg": 7.39552,
-    "low": 7.22,
-    "high": 7.7,
-    "yearAgoEps": 6.97737,
-    "numberOfAnalysts": 20.0,
-    "growth": 0.059899997,
-    "currency": null
-   }
-  },
-  "rev_est": {
-   "0q": {
-    "avg": 22851690120.0,
-    "low": 22650000000.0,
-    "high": 23108800000.0,
-    "numberOfAnalysts": 16.0,
-    "yearAgoRevenue": 22208000000.0,
-    "growth": 0.029000001,
-    "currency": null
-   },
-   "+1q": {
-    "avg": 21747671120.0,
-    "low": 21374888500.0,
-    "high": 22037000000.0,
-    "numberOfAnalysts": 12.0,
-    "yearAgoRevenue": 21235000000.0,
-    "growth": 0.0241,
-    "currency": null
-   },
-   "0y": {
-    "avg": 89717564170.0,
-    "low": 89094000000.0,
-    "high": 90198300000.0,
-    "numberOfAnalysts": 19.0,
-    "yearAgoRevenue": 87032000000.0,
-    "growth": 0.0309,
-    "currency": null
-   },
-   "+1y": {
-    "avg": 92524683080.0,
-    "low": 91301000000.0,
-    "high": 93872100000.0,
-    "numberOfAnalysts": 18.0,
-    "yearAgoRevenue": 89717564170.0,
-    "growth": 0.0313,
-    "currency": null
-   }
-  },
-  "eps_trend": {
-   "0q": {
-    "current": 1.81498,
-    "7daysAgo": 1.88129,
-    "30daysAgo": 1.8811,
-    "60daysAgo": 1.88086,
-    "90daysAgo": 1.87942,
-    "currency": null
-   },
-   "+1q": {
-    "current": 1.63267,
-    "7daysAgo": 1.65224,
-    "30daysAgo": 1.65795,
-    "60daysAgo": 1.65774,
-    "90daysAgo": 1.65873,
-    "currency": null
-   },
-   "0y": {
-    "current": 6.97737,
-    "7daysAgo": 6.97603,
-    "30daysAgo": 6.97995,
-    "60daysAgo": 6.98849,
-    "90daysAgo": 7.00939,
-    "currency": null
-   },
-   "+1y": {
-    "current": 7.39552,
-    "7daysAgo": 7.39145,
-    "30daysAgo": 7.39995,
-    "60daysAgo": 7.39849,
-    "90daysAgo": 7.40534,
-    "currency": null
-   }
-  },
-  "eps_rev": {
-   "0q": {
-    "upLast7days": 2.0,
-    "upLast30days": 3.0,
-    "downLast30days": 2.0,
-    "downLast7Days": 2.0,
-    "currency": null
-   },
-   "+1q": {
-    "upLast7days": 2.0,
-    "upLast30days": 3.0,
-    "downLast30days": 4.0,
-    "downLast7Days": 4.0,
-    "currency": null
-   },
-   "0y": {
-    "upLast7days": 2.0,
-    "upLast30days": 3.0,
-    "downLast30days": 3.0,
-    "downLast7Days": 3.0,
-    "currency": null
-   },
-   "+1y": {
-    "upLast7days": 1.0,
-    "upLast30days": 2.0,
-    "downLast30days": 3.0,
-    "downLast7Days": 3.0,
-    "currency": null
-   }
-  },
-  "_fetched": "2026-11-03T03:05:55.789485"
  },
  "UNH": {
   "ok": true,
@@ -9519,10 +9190,10 @@
     1878436000000.0
    ],
    "eps": [
-    9899.0,
-    924.0,
-    3690.0,
-    1876.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -9562,11 +9233,11 @@
     1535349000000.0
    ],
    "eps": [
-    297.0,
     null,
-    375.0,
-    436.0,
-    1628.0
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -9784,22 +9455,22 @@
    },
    "0y": {
     "upLast7days": 1.0,
-    "upLast30days": 1.0,
+    "upLast30days": 6.0,
     "downLast30days": 0.0,
     "downLast7Days": 0.0,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "upLast7days": 1.0,
+    "upLast7days": 4.0,
     "upLast30days": 1.0,
     "downLast30days": 0.0,
-    "downLast7Days": 0.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:37.302267"
+  "_fetched": "2026-12-03T21:12:10.786090"
  },
  "017670.KS": {
   "ok": true,
@@ -10176,10 +9847,10 @@
     4186000000.0
    ],
    "eps": [
-    6.63,
-    2.72,
-    2.39,
-    2.37
+    null,
+    null,
+    null,
+    null
    ]
   },
   "quarterly": {
@@ -10219,11 +9890,11 @@
     4205000000.0
    ],
    "eps": [
-    0.1,
-    1.02,
-    0.39,
-    2.03,
-    2.37
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   },
   "balance": {
@@ -10326,27 +9997,27 @@
   ],
   "calendar": {
    "next_earnings": "2027-02-03",
-   "eps_avg": 3.88175,
+   "eps_avg": 3.8828,
    "rev_avg": 18402925730.0
   },
   "eps_est": {
    "0q": {
-    "avg": 3.88175,
+    "avg": 3.8828,
     "low": 3.81,
     "high": 4.01,
     "yearAgoEps": 2.71,
     "numberOfAnalysts": 19.0,
-    "growth": 0.43240002,
+    "growth": 0.4328,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "avg": 3.44222,
+    "avg": 3.44889,
     "low": 3.31,
     "high": 3.9,
     "yearAgoEps": 2.65,
     "numberOfAnalysts": 9.0,
-    "growth": 0.299,
+    "growth": 0.3015,
     "currency": null,
     "methodology": null
    },
@@ -10361,12 +10032,12 @@
     "methodology": null
    },
    "+1y": {
-    "avg": 16.21775,
+    "avg": 16.22362,
     "low": 15.28,
     "high": 17.45,
     "yearAgoEps": 13.98424,
     "numberOfAnalysts": 29.0,
-    "growth": 0.1597,
+    "growth": 0.1601,
     "currency": null,
     "methodology": null
    }
@@ -10411,19 +10082,19 @@
   },
   "eps_trend": {
    "0q": {
-    "current": 3.88175,
+    "current": 3.8828,
     "7daysAgo": 3.88175,
-    "30daysAgo": 3.88508,
-    "60daysAgo": 3.86785,
+    "30daysAgo": 3.88396,
+    "60daysAgo": 3.86186,
     "90daysAgo": 3.8671,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.44222,
-    "7daysAgo": 3.43667,
-    "30daysAgo": 3.318,
-    "60daysAgo": 3.34333,
+    "current": 3.44889,
+    "7daysAgo": 3.44222,
+    "30daysAgo": 3.43556,
+    "60daysAgo": 3.33667,
     "90daysAgo": 3.34333,
     "currency": null,
     "methodology": null
@@ -10431,17 +10102,17 @@
    "0y": {
     "current": 13.98424,
     "7daysAgo": 13.98424,
-    "30daysAgo": 13.95621,
-    "60daysAgo": 14.0084,
+    "30daysAgo": 13.99093,
+    "60daysAgo": 14.00506,
     "90daysAgo": 14.00848,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 16.21775,
+    "current": 16.22362,
     "7daysAgo": 16.21775,
-    "30daysAgo": 16.23395,
-    "60daysAgo": 16.26772,
+    "30daysAgo": 16.18173,
+    "60daysAgo": 16.25892,
     "90daysAgo": 16.28202,
     "currency": null,
     "methodology": null
@@ -10450,8 +10121,8 @@
   "eps_rev": {
    "0q": {
     "upLast7days": 1.0,
-    "upLast30days": 8.0,
-    "downLast30days": 6.0,
+    "upLast30days": 7.0,
+    "downLast30days": 9.0,
     "downLast7Days": 6.0,
     "currency": null,
     "methodology": null
@@ -10474,14 +10145,14 @@
    },
    "+1y": {
     "upLast7days": 8.0,
-    "upLast30days": 13.0,
-    "downLast30days": 9.0,
+    "upLast30days": 15.0,
+    "downLast30days": 6.0,
     "downLast7Days": 2.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-11-30T03:01:58.456444"
+  "_fetched": "2026-12-03T21:12:26.895661"
  },
  "CAT": {
   "ok": true,
