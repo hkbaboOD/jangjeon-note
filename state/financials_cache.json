@@ -7664,7 +7664,7 @@
   },
   "eps_est": {
    "0q": {
-    "avg": 2.39514,
+    "avg": 2.39515,
     "low": 2.13,
     "high": 2.67,
     "yearAgoEps": 1.95,
@@ -7684,7 +7684,7 @@
     "methodology": null
    },
    "0y": {
-    "avg": 12.79857,
+    "avg": 12.79864,
     "low": 12.04,
     "high": 13.08,
     "yearAgoEps": 7.17,
@@ -7694,10 +7694,10 @@
     "methodology": null
    },
    "+1y": {
-    "avg": 10.67043,
+    "avg": 10.67048,
     "low": 9.03,
     "high": 12.95,
-    "yearAgoEps": 12.79857,
+    "yearAgoEps": 12.79864,
     "numberOfAnalysts": 58.0,
     "growth": -0.1663,
     "currency": null,
@@ -7724,7 +7724,7 @@
     "currency": null
    },
    "0y": {
-    "avg": 829232641140.0,
+    "avg": 829231787740.0,
     "low": 824285000000.0,
     "high": 837435000000.0,
     "numberOfAnalysts": 57.0,
@@ -7733,59 +7733,59 @@
     "currency": null
    },
    "+1y": {
-    "avg": 960547943550.0,
+    "avg": 960548419250.0,
     "low": 902078000000.0,
     "high": 984051000000.0,
     "numberOfAnalysts": 61.0,
-    "yearAgoRevenue": 829232641140.0,
+    "yearAgoRevenue": 829231787740.0,
     "growth": 0.1584,
     "currency": null
    }
   },
   "eps_trend": {
    "0q": {
-    "current": 2.39514,
+    "current": 2.39515,
     "7daysAgo": 2.39514,
-    "30daysAgo": 2.45589,
-    "60daysAgo": 2.43264,
-    "90daysAgo": 2.44116,
+    "30daysAgo": 2.41225,
+    "60daysAgo": 2.43502,
+    "90daysAgo": 2.4407,
     "currency": null,
     "methodology": null
    },
    "+1q": {
     "current": 2.30108,
-    "7daysAgo": 2.29698,
-    "30daysAgo": 2.31389,
+    "7daysAgo": 2.30108,
+    "30daysAgo": 2.29259,
     "60daysAgo": 2.35766,
-    "90daysAgo": 2.36403,
+    "90daysAgo": 2.36458,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 12.79857,
+    "current": 12.79864,
     "7daysAgo": 12.79857,
-    "30daysAgo": 12.93618,
-    "60daysAgo": 12.90207,
-    "90daysAgo": 12.82461,
+    "30daysAgo": 12.82377,
+    "60daysAgo": 12.90471,
+    "90daysAgo": 12.91697,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 10.67043,
+    "current": 10.67048,
     "7daysAgo": 10.67043,
-    "30daysAgo": 10.56403,
-    "60daysAgo": 10.53083,
-    "90daysAgo": 10.50823,
+    "30daysAgo": 10.69329,
+    "60daysAgo": 10.53756,
+    "90daysAgo": 10.52931,
     "currency": null,
     "methodology": null
    }
   },
   "eps_rev": {
    "0q": {
-    "upLast7days": 8.0,
-    "upLast30days": 11.0,
-    "downLast30days": 25.0,
-    "downLast7Days": 26.0,
+    "upLast7days": 1.0,
+    "upLast30days": 9.0,
+    "downLast30days": 28.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    },
@@ -7799,22 +7799,22 @@
    },
    "0y": {
     "upLast7days": 1.0,
-    "upLast30days": 17.0,
-    "downLast30days": 29.0,
-    "downLast7Days": 2.0,
+    "upLast30days": 15.0,
+    "downLast30days": 33.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "upLast7days": 25.0,
+    "upLast7days": 2.0,
     "upLast30days": 28.0,
-    "downLast30days": 16.0,
-    "downLast7Days": 18.0,
+    "downLast30days": 18.0,
+    "downLast7Days": 1.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-01T10:12:51.728774"
+  "_fetched": "2026-12-04T10:48:45.122091"
  },
  "UNH": {
   "ok": true,
@@ -14394,123 +14394,123 @@
   ],
   "calendar": {
    "next_earnings": "2027-02-11",
-   "eps_avg": 3.17385,
-   "rev_avg": 7082494670.0
+   "eps_avg": 3.17068,
+   "rev_avg": 7082194890.0
   },
   "eps_est": {
    "0q": {
-    "avg": 3.17385,
+    "avg": 3.17068,
     "low": 3.02326,
     "high": 3.31,
     "yearAgoEps": 3.12,
     "numberOfAnalysts": 26.0,
-    "growth": 0.0173,
+    "growth": 0.0162,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "avg": 2.97508,
-    "low": 2.9,
+    "avg": 2.97884,
+    "low": 2.92,
     "high": 3.04,
     "yearAgoEps": 2.83,
-    "numberOfAnalysts": 21.0,
-    "growth": 0.0513,
+    "numberOfAnalysts": 20.0,
+    "growth": 0.052600004,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "avg": 12.93872,
+    "avg": 12.93596,
     "low": 12.79949,
     "high": 13.09,
     "yearAgoEps": 12.2,
     "numberOfAnalysts": 30.0,
-    "growth": 0.060599998,
+    "growth": 0.060300004,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "avg": 13.65322,
+    "avg": 13.64071,
     "low": 12.86,
     "high": 14.05,
-    "yearAgoEps": 12.93872,
+    "yearAgoEps": 12.93596,
     "numberOfAnalysts": 31.0,
-    "growth": 0.0552,
+    "growth": 0.0545,
     "currency": null,
     "methodology": null
    }
   },
   "rev_est": {
    "0q": {
-    "avg": 7082494670.0,
+    "avg": 7082194890.0,
     "low": 6873879210.0,
     "high": 7200730000.0,
-    "numberOfAnalysts": 24.0,
+    "numberOfAnalysts": 25.0,
     "yearAgoRevenue": 7009000000.0,
-    "growth": 0.0105,
+    "growth": 0.0104,
     "currency": null
    },
    "+1q": {
-    "avg": 6597617050.0,
+    "avg": 6580064420.0,
     "low": 6255700000.0,
-    "high": 7017500000.0,
+    "high": 6728500000.0,
     "numberOfAnalysts": 19.0,
     "yearAgoRevenue": 6517000000.0,
-    "growth": 0.0124,
+    "growth": 0.0097,
     "currency": null
    },
    "0y": {
-    "avg": 27869395240.0,
+    "avg": 27868714520.0,
     "low": 27622000000.0,
     "high": 28136000000.0,
-    "numberOfAnalysts": 30.0,
+    "numberOfAnalysts": 31.0,
     "yearAgoRevenue": 26885000000.0,
     "growth": 0.0366,
     "currency": null
    },
    "+1y": {
-    "avg": 28123355710.0,
-    "low": 26576246280.0,
-    "high": 30610300000.0,
+    "avg": 28043212290.0,
+    "low": 26068000380.0,
+    "high": 29195227000.0,
     "numberOfAnalysts": 31.0,
-    "yearAgoRevenue": 27869395240.0,
-    "growth": 0.0091,
+    "yearAgoRevenue": 27868714520.0,
+    "growth": 0.0063,
     "currency": null
    }
   },
   "eps_trend": {
    "0q": {
-    "current": 3.17385,
-    "7daysAgo": 3.17397,
-    "30daysAgo": 3.29259,
-    "60daysAgo": 3.30095,
-    "90daysAgo": 3.30348,
+    "current": 3.17068,
+    "7daysAgo": 3.17385,
+    "30daysAgo": 3.28114,
+    "60daysAgo": 3.28992,
+    "90daysAgo": 3.30372,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.97508,
-    "7daysAgo": 2.99796,
-    "30daysAgo": 3.00676,
-    "60daysAgo": 3.0262,
-    "90daysAgo": 3.02422,
+    "current": 2.97884,
+    "7daysAgo": 2.97508,
+    "30daysAgo": 2.99796,
+    "60daysAgo": 3.01799,
+    "90daysAgo": 3.02811,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 12.93872,
-    "7daysAgo": 12.93982,
-    "30daysAgo": 12.88803,
-    "60daysAgo": 12.92286,
-    "90daysAgo": 12.93707,
+    "current": 12.93596,
+    "7daysAgo": 12.93872,
+    "30daysAgo": 12.88061,
+    "60daysAgo": 12.9005,
+    "90daysAgo": 12.93007,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 13.65322,
-    "7daysAgo": 13.66271,
-    "30daysAgo": 13.74772,
-    "60daysAgo": 13.94597,
-    "90daysAgo": 13.99836,
+    "current": 13.64071,
+    "7daysAgo": 13.65322,
+    "30daysAgo": 13.72959,
+    "60daysAgo": 13.82314,
+    "90daysAgo": 13.98023,
     "currency": null,
     "methodology": null
    }
@@ -14534,22 +14534,22 @@
    },
    "0y": {
     "upLast7days": 15.0,
-    "upLast30days": 16.0,
-    "downLast30days": 3.0,
+    "upLast30days": 19.0,
+    "downLast30days": 9.0,
     "downLast7Days": 3.0,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "upLast7days": 7.0,
+    "upLast7days": 0.0,
     "upLast30days": 4.0,
-    "downLast30days": 15.0,
-    "downLast7Days": 11.0,
+    "downLast30days": 23.0,
+    "downLast7Days": 2.0,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-01T10:12:55.529134"
+  "_fetched": "2026-12-04T10:48:49.073723"
  },
  "XOM": {
   "ok": true,

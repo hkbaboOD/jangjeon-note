@@ -1649,5 +1649,44 @@
   "promise": 58.3,
   "vol_ratio": 0.99,
   "slope": 1.57
+ },
+ {
+  "date": "2026-12-04",
+  "ticker": "034730.KS",
+  "name": "SK",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-04",
+  "entry": 554000.0,
+  "bench_entry": 5241.5498046875,
+  "promise": 74.3,
+  "vol_ratio": 1.14,
+  "slope": 2.69
+ },
+ {
+  "date": "2026-12-04",
+  "ticker": "086790.KS",
+  "name": "하나금융지주",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-04",
+  "entry": 124000.0,
+  "bench_entry": 5241.5498046875,
+  "promise": 61.9,
+  "vol_ratio": 1.73,
+  "slope": -0.09
+ },
+ {
+  "date": "2026-12-04",
+  "ticker": "033780.KS",
+  "name": "KT&G",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-04",
+  "entry": 170500.0,
+  "bench_entry": 5241.5498046875,
+  "promise": 57.2,
+  "vol_ratio": 1.58,
+  "slope": 0.38
  }
 ]
