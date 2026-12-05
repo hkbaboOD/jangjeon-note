@@ -58,6 +58,9 @@ def _eval_ticker(args):
         # 매매 판단 규칙(지금 매수/기다렸다 매수/보류)을 같은 시점 분석에 적용 (2026-11-25)
         for hz, (act, st, ret) in trade_mod.backtest_block(df, i, ta, mk).items():
             rec[f"ta_{hz}"], rec[f"ts_{hz}"], rec[f"tr_{hz}"] = act, st, (np.nan if ret is None else ret)
+        # 도전자 규칙(손절폭 최소 2×ATR, 2026-12-05) — 측정만, 실전 계획에는 반영하지 않음
+        for hz, (act, st, ret) in trade_mod.backtest_block(df, i, ta, mk, trade_mod.CHALLENGER_STOP_ATR).items():
+            rec[f"va_{hz}"], rec[f"vs_{hz}"], rec[f"vr_{hz}"] = act, st, (np.nan if ret is None else ret)
         out.append(rec)
     return out
 
@@ -72,6 +75,19 @@ def _stats(x: pd.Series, h: int) -> dict | None:
     t = float(x.mean() / (sd / math.sqrt(n_eff))) if sd > 0 else 0.0
     return {"n": int(n), "n_eff": round(n_eff, 1), "avg": round(float(x.mean()), 2), "med": round(float(x.median()), 2),
             "win": round(float((x > 0).mean() * 100), 1), "t": round(t, 2)}
+
+
+def _diff(a: pd.Series, b: pd.Series, h: int) -> dict | None:
+    """도전자(a) − 현재 규칙(b) 평균 수익 차이와 t(웰치, 중첩 보정 유효 표본)."""
+    a, b = a.dropna(), b.dropna()
+    if len(a) < MIN_N or len(b) < MIN_N:
+        return None
+    k = min(1.0, STEP / h)
+    na, nb = max(1.0, len(a) * k), max(1.0, len(b) * k)
+    se = math.sqrt(a.var(ddof=1) / na + b.var(ddof=1) / nb)
+    d = float(a.mean() - b.mean())
+    wa, wb = float((a > 0).mean() * 100), float((b > 0).mean() * 100)
+    return {"avg": round(d, 2), "t": round(d / se, 2) if se > 0 else 0.0, "win": round(wa - wb, 1)}
 
 
 def run(hist: dict[str, pd.DataFrame], tcfg: dict | None = None, workers: int | None = None) -> dict:
@@ -160,6 +176,13 @@ def run(hist: dict[str, pd.DataFrame], tcfg: dict | None = None, workers: int | 
                "trades_ex": _stats(tr - coh[closed.index], hd),
                "by_action": {a: _stats(closed[closed[f"ta_{hz}"] == a][f"tr_{hz}"], hd) for a in ("buy", "wait")},
                "skipped_all": _stats(df[df[f"ta_{hz}"] == "skip"][f"r{hd}"], hd)}
+        if f"va_{hz}" in df:
+            vc = df[df[f"vs_{hz}"] == "closed"]
+            blk["challenger"] = {
+                "text": trade_mod.CHALLENGER_TEXT,
+                "share": {a: round(float((df[f"va_{hz}"] == a).mean() * 100), 1) for a in ("buy", "wait", "skip")},
+                "trades": _stats(vc[f"vr_{hz}"], hd), "trades_ex": _stats(vc[f"vr_{hz}"] - coh[vc.index], hd),
+                "diff": _diff(vc[f"vr_{hz}"], tr, hd)}
         trade_rules[hz] = blk
 
     period = [df["date"].min().strftime("%Y-%m-%d"), df["date"].max().strftime("%Y-%m-%d")]

@@ -125,6 +125,23 @@ def test_backtest_has_trade_rules():
     assert set(tr) == {"daily", "weekly", "monthly"}
     d = tr["daily"]
     assert abs(sum(d["share"].values()) - 100) < 0.5 and d["samples"] > 0
+    ch = d["challenger"]  # 2026-12-05 도전자(손절폭 최소 2×ATR) 측정
+    assert abs(sum(ch["share"].values()) - 100) < 0.5 and "2×ATR" in ch["text"]
+    assert ch["diff"] is None or set(ch["diff"]) == {"avg", "t", "win"}
+
+
+def test_challenger_min_stop_atr_only_widens_stop():
+    """도전자 규칙: 손절가를 진입가 − 2×ATR보다 가깝게 두지 않음. 기본(실전) 계획은 그대로."""
+    t = tx(stop=99.0, res=((110.0, "스윙 고점"),))
+    t["values"]["atr_pct"] = 2.0  # ATR = 2
+    base = trade.plan(t, 100.0, "daily")
+    assert base["action"] == "buy" and base["stop"] == 99.0  # 실전: 손절 1%
+    ch = trade.plan(t, 100.0, "daily", min_stop_atr=2.0)
+    assert ch["stop"] == 96.0 and abs(ch["rr"] - 10 / 4) < 0.01  # 100 − 2×2, 손익비 (110−100)/4
+    # 이미 손절폭이 2×ATR보다 넓으면 그대로
+    assert trade.plan(tx(), 100.0, "daily", min_stop_atr=2.0)["stop"] == 93.0
+    # ATR 정보가 없으면 도전자도 기존과 같음
+    assert trade.plan(tx(), 100.0, "daily", min_stop_atr=2.0) == trade.plan(tx(), 100.0, "daily")
 
 
 def test_score_items_trims_unfinished_session_and_mismatch():

@@ -70,3 +70,25 @@ def test_same_price_pick_is_not_recorded_twice(tmp_path, monkeypatch):
     R._update_track_record(pk(103.0), {"000660.KS": 103.0, "^KS11": 5000.0})   # 새 가격 → 기록
     items = json.loads((tmp_path / "track.json").read_text())["items"]
     assert len(items) == 2 and items[-1]["date"] == today and items[-1]["entry"] == 103.0
+
+
+def test_run_divtest_records_meta_time(tmp_path, monkeypatch):
+    """2026-12-05 점검: 토요일 백테스트 안에서 돈 배당 백테스트 시각이 meta.divtest에 남지 않아 11/23에 멈춰 보임."""
+    monkeypatch.setattr(common, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(R.divtest_mod, "run", lambda *a, **k: {"model": {"weights": {}, "changed": False, "log": []}})
+
+    class Src:
+        def history(self, tick, period=None):
+            return {}
+
+        def dividends(self, t):
+            return None
+
+        def flush(self):
+            pass
+
+    cfg = {"dividend_candidates": [{"ticker": "SCHD"}], "dividend_plan": {}}
+    meta = {}
+    now = common.now_kst()
+    R.run_divtest(cfg, Src(), now, meta)
+    assert meta["divtest"] == now.isoformat(timespec="minutes")

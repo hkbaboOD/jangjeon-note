@@ -53,8 +53,10 @@ def _target(res: list[dict], entry: float, stop: float, horizon: str) -> tuple[f
     return entry + 2 * (entry - stop), "손절폭 2배"
 
 
-def plan(tx: dict | None, price, horizon: str, relaxed: bool = False, stage40=None, asof: str | None = None) -> dict:
-    """추천 시점 차트 분석(tx: technical.analyze 결과 또는 추천의 techx)으로 매매 계획."""
+def plan(tx: dict | None, price, horizon: str, relaxed: bool = False, stage40=None, asof: str | None = None,
+         min_stop_atr: float | None = None) -> dict:
+    """추천 시점 차트 분석(tx: technical.analyze 결과 또는 추천의 techx)으로 매매 계획.
+    min_stop_atr: 백테스트 도전자 전용(실전 계획에는 쓰지 않음) — 손절가를 진입가 − k×ATR보다 가깝게 두지 않음."""
     price = _num(price)
     base = {"horizon": horizon, "hold": HOLD.get(horizon, 20), "asof": asof}
     tx = tx or {}
@@ -77,11 +79,20 @@ def plan(tx: dict | None, price, horizon: str, relaxed: bool = False, stage40=No
     sup, res = lv.get("support") or [], lv.get("resistance") or []
     rsi, disp = _num(vals.get("rsi")), _num(vals.get("disparity"))
     hot = (rsi is not None and rsi >= 70) or (disp is not None and disp >= 108)
+    atr_pct = _num(vals.get("atr_pct"))
+    atr = price * atr_pct / 100 if (min_stop_atr and atr_pct) else None
+
+    def stop_for(entry):  # 도전자: 진입가 기준 최소 손절폭 k×ATR
+        return min(stop, entry - min_stop_atr * atr) if atr else stop
+
+    stop0 = stop
+    stop = stop_for(price)
     stop_pct = (price - stop) / price * 100
 
     def rr_at(entry):
-        tgt, lab = _target(res, entry, stop, horizon)
-        return (tgt - entry) / (entry - stop), tgt, lab
+        st = stop_for(entry)
+        tgt, lab = _target(res, entry, st, horizon)
+        return (tgt - entry) / (entry - st), tgt, lab
 
     rr_now, tgt_now, lab_now = rr_at(price)
     if rr_now >= MIN_RR and stop_pct <= MAX_STOP and not hot:
@@ -90,14 +101,15 @@ def plan(tx: dict | None, price, horizon: str, relaxed: bool = False, stage40=No
                 "reason": f"손익비 {rr_now:.1f}, 손절폭 {stop_pct:.1f}% — 지금 값에서 사도 됨"}
     for s in sup:
         px = _num(s.get("price"))
-        if not px or px <= stop * 1.005 or px >= price or (price - px) / price * 100 > MAX_WAIT_DIST:
+        if not px or px <= stop0 * 1.005 or px >= price or (price - px) / price * 100 > MAX_WAIT_DIST:
             continue
         rr_s, tgt_s, lab_s = rr_at(px)
-        if rr_s >= MIN_RR and (px - stop) / px * 100 <= MAX_STOP:
+        st_s = stop_for(px)
+        if rr_s >= MIN_RR and (px - st_s) / px * 100 <= MAX_STOP:
             why = "과열" if hot else (f"지금 값은 손익비 {math.floor(rr_now * 10) / 10:.1f}" if rr_now < MIN_RR
                                      else f"손절폭 {stop_pct:.1f}%로 큼")
             return {**base, "action": "wait", "limit": round(px, 4), "limit_label": s.get("label"),
-                    "wait_days": WAIT_DAYS.get(horizon, 5), "stop": round(stop, 4), "target": round(tgt_s, 4),
+                    "wait_days": WAIT_DAYS.get(horizon, 5), "stop": round(st_s, 4), "target": round(tgt_s, 4),
                     "target_label": lab_s, "rr": round(rr_s, 2),
                     "reason": f"{why} — {s.get('label') or '지지선'} {_fmt(px)}까지 내려오면 매수(손익비 {rr_s:.1f})"}
     if hot:
@@ -282,11 +294,17 @@ def summarize(items: list[dict]) -> dict:
     return out
 
 
-def backtest_block(df: pd.DataFrame, i: int, ta: dict, market: str) -> dict:
-    """백테스트 표본(시점 i까지의 분석 ta)에 같은 매매 규칙 적용 → 기간별 결과(지수 없이 절대수익)."""
+CHALLENGER_STOP_ATR = 2.0  # 도전자 규칙(2026-12-05, 미리 정한 값): 손절폭 최소 2×ATR — 실전 계획에는 미적용
+CHALLENGER_TEXT = f"도전자: 손절가를 진입가 − {CHALLENGER_STOP_ATR:.0f}×ATR보다 가깝게 두지 않음(나머지 규칙 동일)"
+
+
+def backtest_block(df: pd.DataFrame, i: int, ta: dict, market: str, min_stop_atr: float | None = None) -> dict:
+    """백테스트 표본(시점 i까지의 분석 ta)에 같은 매매 규칙 적용 → 기간별 결과(지수 없이 절대수익).
+    min_stop_atr를 주면 도전자 규칙(최소 손절폭)으로 계산."""
     out = {}
     for hz, hd in HOLD.items():
-        pl = plan(ta, float(df["Close"].iloc[i]), hz, stage40=(ta.get("wma40") or {}).get("stage"))
+        pl = plan(ta, float(df["Close"].iloc[i]), hz, stage40=(ta.get("wma40") or {}).get("stage"),
+                  min_stop_atr=min_stop_atr)
         tr = simulate(pl, df, i + 1, market)
         out[hz] = (pl["action"], tr.get("status"), tr.get("ret"))
     return out

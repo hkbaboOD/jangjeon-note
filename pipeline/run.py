@@ -190,8 +190,7 @@ def run(job: str, demo: bool):
         return
 
     if job == "divtest":  # 배당 백테스트만 따로(점검·수동 실행용)
-        run_divtest(cfg, src, now_kst())
-        meta["divtest"] = now_kst().isoformat(timespec="minutes")
+        run_divtest(cfg, src, now_kst(), meta)
         write_json("meta.json", meta)
         return
 
@@ -526,8 +525,8 @@ def run_trades(cfg: dict, src, now) -> dict:
     return t["trades"]
 
 
-def run_divtest(cfg: dict, src, now) -> dict:
-    """배당 후보 전 종목 10년 배당 재투자 백테스트 → divtest.json."""
+def run_divtest(cfg: dict, src, now, meta: dict | None = None) -> dict:
+    """배당 후보 전 종목 10년 배당 재투자 백테스트 → divtest.json. meta를 주면 실행 시각(meta['divtest'])도 기록."""
     cands = (read_json("dividend.json") or {}).get("candidates") or []
     if not cands:
         cands = [{"ticker": d["ticker"], "type": d.get("type"), "covered_call": d.get("covered_call")}
@@ -542,6 +541,8 @@ def run_divtest(cfg: dict, src, now) -> dict:
     out["generated"] = now.isoformat(timespec="minutes")
     write_json("divtest.json", out)
     src.flush()
+    if meta is not None:  # 2026-12-05: 토요일 백테스트 안에서 돈 배당 백테스트도 화면 시각에 반영(이전엔 11/23에 멈춰 보임)
+        meta["divtest"] = out["generated"]
     return out
 
 
@@ -578,7 +579,7 @@ def run_backtest(cfg: dict, src, meta: dict):
                                            now.strftime("%Y-%m-%d")))
     # 배당주 백테스트(스노우볼 방식 배당 재투자) + 배당 점수 가중치 자가 보정
     try:
-        div_res = run_divtest(cfg, src, now)
+        div_res = run_divtest(cfg, src, now, meta)
         pd_ = read_json("pdca.json") or {}
         dm = div_res["model"]
         pd_["div"] = {"weights": dm["weights"], "changed": dm["changed"], "contest": dm.get("contest"),

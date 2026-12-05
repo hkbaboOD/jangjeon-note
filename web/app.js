@@ -149,7 +149,8 @@ function tradeRulesLab(bt) {
         <small>규칙대로 매매: ${st(r.trades)}</small>
         <small>같은 날 전 표본 대비: ${st(r.trades_ex)}</small>
         <small>참고(전부 다음 날 사서 보유): ${st(r.all)}</small>
-        <small>보류한 표본을 샀다면: ${st(r.skipped_all)}</small></div></div>`; }).join("")}</div>
+        <small>보류한 표본을 샀다면: ${st(r.skipped_all)}</small>${r.challenger ? `
+        <small>도전자(손절폭 최소 2×ATR): ${st(r.challenger.trades)}${r.challenger.diff ? `${SEP}현재 규칙 대비 평균 ${sgn(r.challenger.diff.avg, 2)}·승률 ${sgn(r.challenger.diff.win, 1)}%p (t ${nf(r.challenger.diff.t, 1)})` : ""}</small>` : ""}</div></div>`; }).join("")}</div>
     <p class="note">${esc(bt.trade_rule_text || "")}. 백테스트는 차트 규칙만 보는 것이라(펀더멘털 제외) 실제 추천보다 표본이 훨씬 많습니다. 규칙의 숫자는 미리 정한 값이며, 결과를 보고 맞추지 않습니다.</p></div>`;
 }
 function levelsRow(lv, t) {
