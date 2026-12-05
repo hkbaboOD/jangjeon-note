@@ -1688,5 +1688,70 @@
   "promise": 57.2,
   "vol_ratio": 1.58,
   "slope": 0.38
+ },
+ {
+  "date": "2026-12-05",
+  "ticker": "CSCO",
+  "name": "시스코",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-04",
+  "entry": 109.4800033569336,
+  "bench_entry": 7297.06982421875,
+  "promise": 57.3,
+  "vol_ratio": 1.36,
+  "slope": 1.77
+ },
+ {
+  "date": "2026-12-05",
+  "ticker": "AMD",
+  "name": "AMD",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-04",
+  "entry": 450.6300048828125,
+  "bench_entry": 7297.06982421875,
+  "promise": 56.8,
+  "vol_ratio": 0.96,
+  "slope": 6.03
+ },
+ {
+  "date": "2026-12-05",
+  "ticker": "CRM",
+  "name": "세일즈포스",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-04",
+  "entry": 180.02999877929688,
+  "bench_entry": 7297.06982421875,
+  "promise": 67.4,
+  "vol_ratio": 1.99,
+  "slope": 0.2
+ },
+ {
+  "date": "2026-12-05",
+  "ticker": "QCOM",
+  "name": "퀄컴",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-04",
+  "entry": 161.9499969482422,
+  "bench_entry": 7297.06982421875,
+  "promise": 59.8,
+  "vol_ratio": 0.9,
+  "slope": 1.47
+ },
+ {
+  "date": "2026-12-05",
+  "ticker": "USB",
+  "name": "US 뱅코프",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-04",
+  "entry": 56.709999084472656,
+  "bench_entry": 7297.06982421875,
+  "promise": 58.7,
+  "vol_ratio": 0.96,
+  "slope": 0.06
  }
 ]
