@@ -1753,5 +1753,31 @@
   "promise": 58.7,
   "vol_ratio": 0.96,
   "slope": 0.06
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "078930.KS",
+  "name": "GS",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-07",
+  "entry": 91100.0,
+  "bench_entry": 5274.7001953125,
+  "promise": 67.7,
+  "vol_ratio": 0.89,
+  "slope": 1.03
+ },
+ {
+  "date": "2026-12-07",
+  "ticker": "005830.KS",
+  "name": "DB손해보험",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-07",
+  "entry": 172400.0,
+  "bench_entry": 5274.7001953125,
+  "promise": 61.6,
+  "vol_ratio": 0.34,
+  "slope": -1.23
  }
 ]
