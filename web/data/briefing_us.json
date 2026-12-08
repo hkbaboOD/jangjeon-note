@@ -5,11 +5,10 @@
   {
    "ticker": "ES=F",
    "name": "S&P500 선물",
-   "last": 7225.5,
-   "chg": -1.0882956878850103,
-   "date": "2026-12-07",
+   "last": 7244.0,
+   "chg": 0.1763180639585027,
+   "date": "2026-12-08",
    "spark": [
-    7714.5,
     7758.25,
     7783.25,
     7754.25,
@@ -38,17 +37,17 @@
     7414.75,
     7415.5,
     7305.0,
-    7225.5
+    7231.25,
+    7244.0
    ]
   },
   {
    "ticker": "NQ=F",
    "name": "나스닥100 선물",
-   "last": 26492.25,
-   "chg": -1.6538129576523675,
-   "date": "2026-12-07",
+   "last": 26633.25,
+   "chg": 0.5379236148467026,
+   "date": "2026-12-08",
    "spark": [
-    29437.25,
     29812.0,
     29979.5,
     29562.0,
@@ -77,17 +76,17 @@
     27415.0,
     27656.5,
     26937.75,
-    26492.25
+    26490.75,
+    26633.25
    ]
   },
   {
    "ticker": "YM=F",
    "name": "다우 선물",
-   "last": 50437.0,
-   "chg": -0.7321537522879784,
-   "date": "2026-12-07",
+   "last": 50664.0,
+   "chg": 0.36251262851370036,
+   "date": "2026-12-08",
    "spark": [
-    52550.0,
     52579.0,
     52696.0,
     52512.0,
@@ -116,7 +115,8 @@
     51331.0,
     51238.0,
     50809.0,
-    50437.0
+    50481.0,
+    50664.0
    ]
   }
  ],
@@ -124,11 +124,10 @@
   {
    "ticker": "^KS11",
    "name": "코스피",
-   "last": 5187.990234375,
-   "chg": -1.021826984541896,
+   "last": 5300.740234375,
+   "chg": 1.4701603354971837,
    "date": "2026-12-08",
    "spark": [
-    5638.3398,
     6012.4399,
     5937.6602,
     5730.7402,
@@ -157,17 +156,17 @@
     5348.8599,
     5518.27,
     5241.5498,
-    5187.9902
+    5223.9399,
+    5300.7402
    ]
   },
   {
    "ticker": "^KQ11",
    "name": "코스닥",
-   "last": 697.9199829101562,
-   "chg": -1.8934805747783834,
+   "last": 724.5999755859375,
+   "chg": 2.450260236701829,
    "date": "2026-12-08",
    "spark": [
-    743.83,
     771.28,
     753.23,
     724.38,
@@ -196,7 +195,8 @@
     732.2,
     756.13,
     711.39,
-    697.92
+    707.27,
+    724.6
    ]
   }
  ],
@@ -204,11 +204,10 @@
   {
    "ticker": "^GSPC",
    "name": "S&P500",
-   "last": 7222.5400390625,
-   "chg": -1.0213659311424927,
-   "date": "2026-12-07",
+   "last": 7257.080078125,
+   "chg": 0.4782256501963733,
+   "date": "2026-12-08",
    "spark": [
-    7676.77,
     7722.6001,
     7743.98,
     7720.3901,
@@ -237,17 +236,17 @@
     7401.2598,
     7405.98,
     7297.0698,
-    7222.54
+    7222.54,
+    7257.0801
    ]
   },
   {
    "ticker": "^IXIC",
    "name": "나스닥",
-   "last": 23826.03515625,
-   "chg": -1.4914930847018892,
-   "date": "2026-12-07",
+   "last": 24026.10546875,
+   "chg": 0.8396964586735889,
+   "date": "2026-12-08",
    "spark": [
-    26169.3809,
     26477.8105,
     26549.8496,
     26184.7207,
@@ -276,17 +275,17 @@
     24689.0098,
     24773.0195,
     24186.7793,
-    23826.0352
+    23826.0391,
+    24026.1055
    ]
   },
   {
    "ticker": "^SOX",
    "name": "필라델피아반도체",
-   "last": 8991.845703125,
-   "chg": -3.9587240460698503,
-   "date": "2026-12-07",
+   "last": 8933.8232421875,
+   "chg": -0.6453218159587659,
+   "date": "2026-12-08",
    "spark": [
-    11083.4697,
     11482.5,
     11684.0,
     11518.2002,
@@ -315,7 +314,8 @@
     9626.7998,
     10002.29,
     9362.4805,
-    8991.8457
+    8991.8496,
+    8933.8232
    ]
   }
  ],
@@ -325,10 +325,9 @@
    "ticker": "^TNX",
    "name": "미 10년물(%)",
    "last": 5.004000186920166,
-   "chg": -0.3584159624804517,
-   "date": "2026-12-07",
+   "chg": 0.0,
+   "date": "2026-12-08",
    "spark": [
-    4.986,
     4.993,
     5.045,
     4.989,
@@ -357,18 +356,18 @@
     5.076,
     5.076,
     5.022,
+    5.004,
     5.004
    ],
-   "chg_bp": -1.7999649047851562
+   "chg_bp": 0.0
   },
   {
    "ticker": "^VIX",
    "name": "VIX",
-   "last": 23.260000228881836,
-   "chg": 7.337333396354184,
-   "date": "2026-12-07",
+   "last": 21.829999923706055,
+   "chg": -6.1478946307152444,
+   "date": "2026-12-08",
    "spark": [
-    17.52,
     16.91,
     17.2,
     19.42,
@@ -397,17 +396,17 @@
     18.38,
     18.46,
     21.67,
-    23.26
+    23.26,
+    21.83
    ]
   },
   {
    "ticker": "CL=F",
    "name": "WTI",
-   "last": 81.05999755859375,
-   "chg": -2.5135344905973134,
-   "date": "2026-12-07",
+   "last": 82.18000030517578,
+   "chg": 0.7231327292156697,
+   "date": "2026-12-08",
    "spark": [
-    101.76,
     99.9,
     102.78,
     102.0,
@@ -436,17 +435,17 @@
     86.99,
     84.36,
     83.15,
-    81.06
+    81.59,
+    82.18
    ]
   },
   {
    "ticker": "BZ=F",
    "name": "브렌트",
-   "last": 89.41000366210938,
-   "chg": -2.422780375261646,
-   "date": "2026-12-07",
+   "last": 90.66999816894531,
+   "chg": 0.86772587005568,
+   "date": "2026-12-08",
    "spark": [
-    115.81,
     113.88,
     115.32,
     114.88,
@@ -475,17 +474,17 @@
     95.33,
     92.94,
     91.63,
-    89.41
+    89.89,
+    90.67
    ]
   },
   {
    "ticker": "DX-Y.NYB",
    "name": "달러인덱스",
-   "last": 104.63300323486328,
-   "chg": -0.25452648916287623,
-   "date": "2026-12-07",
+   "last": 104.75299835205078,
+   "chg": 0.10798830567799733,
+   "date": "2026-12-08",
    "spark": [
-    101.96,
     102.32,
     102.19,
     102.04,
@@ -514,14 +513,15 @@
     104.84,
     105.04,
     104.9,
-    104.633
+    104.64,
+    104.753
    ]
   },
   {
    "ticker": "KRW=X",
    "name": "원달러",
-   "last": 1313.780029296875,
-   "chg": -0.16186554000557907,
+   "last": 1318.0400390625,
+   "chg": 0.16186554000556796,
    "date": "2026-12-08",
    "spark": [
     1326.8101,
@@ -553,17 +553,16 @@
     1325.58,
     1316.39,
     1315.91,
-    1313.78
+    1318.04
    ]
   },
   {
    "ticker": "GC=F",
    "name": "금",
-   "last": 3801.39990234375,
-   "chg": 0.47841443401326345,
-   "date": "2026-12-07",
+   "last": 3778.0,
+   "chg": -0.17966732034445654,
+   "date": "2026-12-08",
    "spark": [
-    4038.3999,
     4074.6001,
     4051.6001,
     4031.3999,
@@ -592,105 +591,119 @@
     3679.5,
     3770.8999,
     3783.3,
-    3801.3999
+    3784.8,
+    3778.0
    ]
   }
  ],
  "breadth": {
   "kr": {
-   "up": 23,
-   "down": 17,
-   "total": 40
+   "up": 34,
+   "down": 5,
+   "total": 39
   }
  },
  "movers": {
   "kr": {
    "top": [
     {
-     "ticker": "005490.KS",
-     "name": "POSCO홀딩스",
-     "chg": 7.116104868913853
+     "ticker": "247540.KQ",
+     "name": "에코프로비엠",
+     "chg": 11.825487944890934
     },
     {
      "ticker": "051910.KS",
      "name": "LG화학",
-     "chg": 6.666666666666665
+     "chg": 10.000000000000009
+    },
+    {
+     "ticker": "005490.KS",
+     "name": "POSCO홀딩스",
+     "chg": 8.426966292134841
     },
     {
      "ticker": "373220.KS",
      "name": "LG에너지솔루션",
-     "chg": 5.132450331125837
+     "chg": 7.947019867549665
     },
     {
-     "ticker": "316140.KS",
-     "name": "우리금융지주",
-     "chg": 5.0156739811912265
-    },
-    {
-     "ticker": "247540.KQ",
-     "name": "에코프로비엠",
-     "chg": 4.936854190585538
+     "ticker": "006400.KS",
+     "name": "삼성SDI",
+     "chg": 7.474518686296716
     }
    ],
    "bottom": [
     {
-     "ticker": "009150.KS",
-     "name": "삼성전기",
-     "chg": -3.1282586027111536
+     "ticker": "011200.KS",
+     "name": "HMM",
+     "chg": -1.8367346938775508
+    },
+    {
+     "ticker": "033780.KS",
+     "name": "KT&G",
+     "chg": -1.17647058823529
     },
     {
      "ticker": "064350.KS",
      "name": "현대로템",
-     "chg": -2.8735632183908066
+     "chg": -1.0057471264367845
     },
     {
-     "ticker": "034020.KS",
-     "name": "두산에너빌리티",
-     "chg": -2.72452068617558
+     "ticker": "138040.KS",
+     "name": "메리츠금융지주",
+     "chg": -0.2332814930015581
     },
     {
-     "ticker": "047810.KS",
-     "name": "한국항공우주",
-     "chg": -2.402957486136781
-    },
-    {
-     "ticker": "000660.KS",
-     "name": "SK하이닉스",
-     "chg": -2.1880064829821744
+     "ticker": "010950.KS",
+     "name": "S-Oil",
+     "chg": 0.0
     }
    ]
   }
  },
  "review": [
-  "코스피 5,187.99 (-1.02%), 코스닥 -1.89%, 원/달러 1,313.8원(-0.16%)",
-  "국내 유니버스 상승 23, 하락 17. 강세 POSCO홀딩스 +7.1%, 약세 삼성전기 -3.1%"
+  "코스피 5,300.74 (+1.47%), 코스닥 +2.45%, 원/달러 1,318.0원(+0.16%)",
+  "국내 유니버스 상승 34, 하락 5. 강세 에코프로비엠 +11.8%, 약세 HMM -1.8%"
  ],
  "tonight": [
-  "미 지수 선물 약세: S&P500 선물 -1.09%, 나스닥100 선물 -1.65%",
-  "VIX 23.3, 변동성 경계 구간(20~25)",
-  "WTI -2.5%, 에너지 약세·인플레 부담 완화"
+  "미 지수 선물 강세: S&P500 선물 +0.18%, 나스닥100 선물 +0.54%",
+  "VIX 21.8, 변동성 경계 구간(20~25)",
+  "실적 발표: 내일: 브로드컴, 어도비"
  ],
- "earnings": [],
+ "earnings": [
+  {
+   "ticker": "AVGO",
+   "name": "브로드컴",
+   "date": "2026-12-09",
+   "in_days": 1
+  },
+  {
+   "ticker": "ADBE",
+   "name": "어도비",
+   "date": "2026-12-09",
+   "in_days": 1
+  }
+ ],
  "diagnosis": [
   {
    "ticker": "MU",
    "name": "마이크론",
-   "chg_1d": -6.813560804598273,
+   "chg_1d": -1.9126365239950815,
    "type": "수급·심리성(약)",
    "evidence": [
-    "평균 목표가 -1.8%",
-    "선행 EPS 추정치 +0.4%",
-    "투자의견 평균 1.33→1.37 (낮을수록 매수)",
+    "평균 목표가 -0.8%",
+    "선행 EPS 추정치 -0.1%",
+    "투자의견 평균 1.37→1.37 (낮을수록 매수)",
     "추정치 변화 없으나 밸류에이션 매력은 제한적"
    ]
   },
   {
    "ticker": "NVDA",
    "name": "엔비디아",
-   "chg_1d": -5.74886237871346,
+   "chg_1d": -0.7717540647354193,
    "type": "수급·심리성(약)",
    "evidence": [
-    "평균 목표가 -1.1%",
+    "평균 목표가 +0.0%",
     "선행 EPS 추정치 -0.0%",
     "투자의견 평균 1.67→1.67 (낮을수록 매수)",
     "추정치 변화 없으나 밸류에이션 매력은 제한적"
@@ -699,87 +712,87 @@
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "chg_1d": -4.945455183283853,
+   "chg_1d": -0.9272222000344943,
    "type": "수급·심리성(약)",
    "evidence": [
     "평균 목표가 +0.0%",
-    "선행 EPS 추정치 +0.0%",
+    "선행 EPS 추정치 -0.0%",
     "추정치 변화 없으나 밸류에이션 매력은 제한적"
    ]
   }
  ],
  "news": [
   {
-   "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc",
-   "publisher": "Stocktwits",
-   "time": "2026-12-08T00:17:14Z"
-  },
-  {
-   "title": "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ",
-   "link": "https://finance.yahoo.com/video/maia-mo-sparks-explains-direxions-211711703.html",
-   "publisher": "Bloomberg",
-   "time": "2026-12-07T21:17:11Z"
-  },
-  {
-   "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html",
-   "publisher": "Benzinga",
-   "time": "2026-12-07T19:30:09Z"
-  },
-  {
-   "title": "Cisco Has Raised Its Dividend 62% Since 2017. Here’s What $1,000 Invested Then Would Be Worth Today",
-   "link": "https://247wallst.com/investing/2026/12/07/cisco-has-raised-its-dividend-62-since-2017-heres-what-1000-invested-then-would-be-worth-today/",
+   "title": "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday’s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
+   "link": "https://247wallst.com/personal-finance/2026/12/08/he-hits-sell-on-his-900000-401k-at-10-p-m-sunday-now-that-stocks-trade-overnight-his-plan-fills-the-order-at-mondays-4-p-m-close-and-a-2-slide-by-then-costs-him-18000/",
    "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T18:47:15Z"
+   "time": "2026-12-08T22:05:04Z"
   },
   {
-   "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-   "link": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07",
+   "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+   "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/",
+   "publisher": "Motley Fool",
+   "time": "2026-12-08T20:05:01Z"
+  },
+  {
+   "title": "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+   "link": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-08T19:17:32Z"
+  },
+  {
+   "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+   "link": "https://247wallst.com/investing/2026/12/08/warren-buffett-bought-coca-cola-in-1988-and-never-sold-heres-what-10000-invested-over-25-years-ago-is-worth-today/",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-08T18:17:17Z"
+  },
+  {
+   "title": "Is $2 Million Enough To Retire At 60? Timing Decides",
+   "link": "https://www.trefis.com/stock/spy/articles/631965/is-2-million-enough-to-retire-at-60-timing-decides/2026-12-08",
    "publisher": "Trefis",
-   "time": "2026-12-07T18:28:07Z"
+   "time": "2026-12-08T17:51:22Z"
   },
   {
-   "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
-   "link": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T17:07:27Z"
-  },
-  {
-   "title": "Suze Orman Expects a Quarter-Point Fed Rate Hike but Still Sees Stocks Rising in 2027",
-   "link": "https://247wallst.com/investing/2026/12/07/suze-orman-expects-a-quarter-point-fed-rate-hike-but-still-sees-stocks-rising-in-2027/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T14:47:17Z"
+   "title": "SPY And The 4% Rule: Your Start Year Decides",
+   "link": "https://www.trefis.com/stock/spy/articles/632217/does-the-4-rule-still-work-1-million-since-2000/2026-12-08",
+   "publisher": "Trefis",
+   "time": "2026-12-08T16:11:54Z"
   },
   {
    "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-   "link": "https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/",
+   "link": "https://247wallst.com/investing/2026/12/08/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-3/",
    "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T14:20:21Z"
+   "time": "2026-12-08T14:21:11Z"
   },
   {
-   "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here’s What a $200,000 Position Collected in November",
-   "link": "https://247wallst.com/investing/etf/2026/12/07/a-monthly-paycheck-is-good-qdte-pays-weekly-heres-what-a-200000-position-collected-in-november/",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "link": "https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/",
    "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T21:33:31Z"
+   "time": "2026-12-08T14:15:36Z"
   },
   {
-   "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
-   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181714291.html",
+   "title": "The 3 Best Tech ETFs for New Investors",
+   "link": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
+   "publisher": "Motley Fool",
+   "time": "2026-12-08T19:44:02Z"
+  },
+  {
+   "title": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
+   "publisher": "Zacks",
+   "time": "2026-12-08T18:28:00Z"
+  },
+  {
+   "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html",
    "publisher": "MT Newswires",
-   "time": "2026-12-07T18:17:14Z"
+   "time": "2026-12-08T18:16:58Z"
   },
   {
-   "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood’s ARKK",
-   "link": "https://247wallst.com/investing/etf/2026/12/07/tesla-and-spacex-called-off-merger-talks-the-two-stocks-make-up-22-of-cathie-woods-arkk/",
+   "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
+   "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
    "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T17:03:56Z"
-  },
-  {
-   "title": "2 Legends, 1 Bubble: Julian Robertson Quit and Stanley Druckenmiller Chased Tech in 2000",
-   "link": "https://247wallst.com/investing/2026/12/07/2-legends-1-bubble-julian-robertson-quit-and-stanley-druckenmiller-chased-tech-in-2000/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-07T14:23:14Z"
+   "time": "2026-12-08T15:08:15Z"
   }
  ],
  "us_open_kst": "23:30",
@@ -787,75 +800,120 @@
  "ai_summary": null,
  "news_kr": [
   {
-   "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5",
-   "publisher": "BBC",
-   "time": "2026-12-07T08:37:09+00:00"
-  },
-  {
-   "title": "뉴욕증시 기술주 약세에 동반 하락…테슬라 10.4%↓",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OaEpacWkzck5mUFI1WUNlSGlaNUx4NmxYNUV0Z2psdVM2dldWc1JhYkZEMFN2c1VKTllDUGZyeE1KbUk0RWRBQmlEUVAzNnlGRFZnT1R5R3FDenVheGEwU2p2T2hVaVU?oc=5",
-   "publisher": "연합뉴스TV",
-   "time": "2026-12-07T22:26:00+00:00"
-  },
-  {
-   "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwOGszQ1VCdnJyMVNCWlBaaHc0QXE3V1JieVgxR0V6VXAzS096UkRhcHNCY1Nsa01CZ0pJT2puNVM4c1FoYUIyS3R6cTBUWXcwRUJudzROaGhsRHfSAWBBVV95cUxNU19Qa1FkUHlqQTlNZEZtaU9qU3AwZkZNSUc0TjZsOVhnUWc0a0dIWHR5YWx5MmFXRHg5YlNHSTJLNnlIeWpLdlQ4WEZxM3Zsb2xjcmFuaVdvTDhrTFhyUS0?oc=5",
+   "title": "뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑…FOMC 대기(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQLTk0MFh6VFFTUTN5Ul9aNmI2emJfVnNSaTNxcUQwcWk1bEFxM2RKOGVDXzNlVjBBLWg3eXoxX2N5VWV5UWs2S0ZCNTU0NENjbEdILUYzZ1VLRmfSAWBBVV95cUxOQ3l4aGhockhFNmZITTRfa182MDhYQUVyTlFreFdkeUk1SWdjWlNYOU9nYzVaLUpfNmhrbU1fd21EYjBDQlJMZkp3UGRjQi1yOXFaSmxXZkQ5NHJ2S0hOdkg?oc=5",
    "publisher": "연합뉴스",
-   "time": "2026-12-07T22:14:50+00:00"
+   "time": "2026-12-08T22:22:14+00:00"
   },
   {
-   "title": "테슬라-스페이스X 합병 무산‥뉴욕증시 일제 하락",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1saXVaTUhxaDhBOEVzNjNMR2czMkZzajFSZ2pFU2NTWWhqY0hscmsxRHo0ZzNzTElWWnhldlVSY084RG1BbmV0U0ZxN0hDVEhPNmF3MzQwMTQzU05nUXdBemNFaFl2RUFMS2NONURsQmxpSkZUdUFjRWt30gF6QVVfeXFMT2hQTU5sS1Fwd2dMRy1LNmRKczFtTDZtSnRaUHhFYXQtbzVPRmN4U0ZYV0RhQlo4SGxsd1dqRzhkX3gzek1sR0M2Yk5GdnBMZEFHeEVRNzR1MmtMX0ZpZy1wRkZDRXYxcDE5cXBELV9QelJnSTF1SUZ6ZUE?oc=5",
-   "publisher": "MBC 뉴스",
-   "time": "2026-12-07T22:12:46+00:00"
-  },
-  {
-   "title": "미 증시 '23시간 시대' 개막...AI 불안·합병 무산에 기술주 '출렁'",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00d1VVYkgyaGRKZ29CcHA0RFp0ZlJGa1QtNFZocG50T01nRGZBMk11RnZnYzN4ekE4amtuMmN2aDdReWpwVmNCWHJQMHloMXZqWXR1YjdMZUNhejUzZC1ad3JRdXhFZ09jUVhBczRoRQ?oc=5",
-   "publisher": "YTN",
-   "time": "2026-12-07T20:51:00+00:00"
-  },
-  {
-   "title": "뉴욕증시, 테슬라·엔비디아 급락에 3대 지수 모두 하락 마감…나스닥 1.49%↓",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MVDh1c3l4azN6SmxyLWtsSGtVVTJkdnZDR2pDWEdEM2ljSmFuX3BLNDI2UVNwWW9XOWpMVFhEbWxfMmlXUVRqaldqcVhkdC0yc3F3X0JwcExvYXl5TmxJMldNc1M1UVJYdlc1VVg4Y3U0VVZuMWfSAWZBVV95cUxOME1wNWQ3dTJjXzM0ZmRmQmZqalZMNV9JUTJjekZiOVJ4bHNsWXBNOEVYUm5WdE1rNWJWT01HOXl3OTRKck1FZ3hNcmliZlgwY3ExSGNxcjlJcUc4XzdUS01CS3RGcFE?oc=5",
-   "publisher": "동아일보",
-   "time": "2026-12-08T00:40:59+00:00"
-  },
-  {
-   "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10%↓",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01NEFwZC15ektoSnlBZlB0cmdjdFdmTEc5MVd6VUJaenAwdHN6MnN0emIxUFQ5V0xvb1lQczhPbDBSd25hUDhScTJ1OEFpM01HSWJ3OTl6cVFTTnc?oc=5",
+   "title": "뉴욕증시, 기술주 강세에 일제히 상승…나스닥 0.8%↑",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLcE1Ha0JtLUV3MHpfbUxfN0xDVUJ3dnhYMmtJRGk3ZGJPRlNtQnRQMUVHNjl4U3dVX0g2N3B5c1ZSVjlNSWFsX21PWm9KRFNGQUpQbUFRVmItWUU?oc=5",
    "publisher": "KBS 뉴스",
-   "time": "2026-12-07T22:23:00+00:00"
+   "time": "2026-12-08T21:41:00+00:00"
   },
   {
-   "title": "엔비디아·테슬라 급락에 뉴욕증시 하락...나스닥 1.49%↓ [뉴욕증시]",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUQWtTQ1NZTWdWMmZrUmhSWER3ak83b3VjeXBIZ19KaXJha1NVRW5SdGNDc2ZjelVYci1iY2dhdTNGekxmdmNFb2poN2ZNR2w5dUdQOU5ZVnEyMHE0QnBjZE9JSWg?oc=5",
-   "publisher": "매일일보",
-   "time": "2026-12-07T23:25:26+00:00"
+   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
+   "publisher": "연합뉴스 한민족센터",
+   "time": "2026-12-08T20:27:12+00:00"
+  },
+  {
+   "title": "뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nODU4OHoxeGloVGh2VTBiNXJQUmNzakx5YTRsRDRzMlQ2bUVwOHR3ZllKRmNCR1F2dUJ5cWFnZVdWTzU2M2g1d3RJeTVnWW5TTTJOcXBnTGRySUNQVUt4QWVaOUh2MHc?oc=5",
+   "publisher": "연합뉴스TV",
+   "time": "2026-12-08T22:29:00+00:00"
+  },
+  {
+   "title": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63%",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRzJvblU0c0FwRExoREZEMlNISlpCRm9KWlRVRGd0bXIzVVkyS2NmbThtWUFqRjNra0I4NFh4YXU1eHFlVTJFal9mRlhOQ2xKai1CT0VXMUNvVVpWQXk1ZUJickl3Sm9OU3NQQTQxYw?oc=5",
+   "publisher": "서울신문",
+   "time": "2026-12-08T21:13:05+00:00"
+  },
+  {
+   "title": "뉴욕증시, 금리 결정 앞두고 반등‥사이버보안주 껑충",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vTnU3T01kckliYzhJLVFkUFNCNVFqR0NvaUYycmNMb25nbUE2VEN4OHBCOGpFMEpHVDF3bFpKZjEwZzhINVBYUHZGaVFPeWhlTU9wRVJxMl8tMXRSM2t2Vml2eERkeVNWT2xhVHdpT2h6WndL0gF0QVVfeXFMTlgxbHpETWVZOWUyS1g3S1h4Zi1pS3pDRnFla0VMbFZkc2Y2Vi13YTlGTUYyaGpyampZaE9Fako3TEQyckl0cXRQblU2aFcwNy1UT25IakZLSll6X1B3clZMLXBzTV80TnNrNC0zNkphQzVvX1c?oc=5",
+   "publisher": "MBC 뉴스",
+   "time": "2026-12-08T22:19:20+00:00"
+  },
+  {
+   "title": "[속보]뉴욕증시, 기술주 강세 영향 일제히 상승…나스닥 0.8%↑",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DQUpfdW9EcEduc1FVM3JmYk9xeXNzZDZPQzkyb0hyMnBjcE1xR2Jaa1pfM3RhN0V3WUZIX1d4MGRPUm9OeURvaGNSUWZmSWlh?oc=5",
+   "publisher": "문화일보",
+   "time": "2026-12-08T21:32:07+00:00"
+  },
+  {
+   "title": "[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cmh3NjNhSHRuN2hDbzl1SUt1T2gtcDgzVjhha1BFa3BXR3FrUHM3VTlpbXQ2dlBHdC14N3R4QW9WOGRrNkN1bmJFTV8wYU9Vc0JjcS1TWkx5RTRENUZNVExaak52T2hKOUcwUnpDTEE?oc=5",
+   "publisher": "연합인포맥스",
+   "time": "2026-12-08T21:27:09+00:00"
   }
  ],
  "geo": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "themes": [
+   {
+    "key": "nk",
+    "label": "북한·한반도",
+    "n": 45,
+    "base": 21.0,
+    "ratio": 2.14,
+    "level": "매우 높음",
+    "heat": 1.0,
+    "tone": -0.33,
+    "esc_n": 4,
+    "de_n": 8,
+    "confirm": -0.3,
+    "moves": {
+     "KRW=X": -0.45
+    },
+    "direction": -0.32,
+    "intensity": -0.321,
+    "stance": "긴장 완화",
+    "up": [
+     "국내 상장주"
+    ],
+    "down": [
+     "방산"
+    ],
+    "headlines": [
+     {
+      "title": "특검에선 무혐의인데 파면… \"평양 공격한 죄인가\"",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ3hiWjVub1Nva0c1SkxmVnJaM3M1N3hJTEZ2X2Rnbno3WXhiekFfMkJjX3JMUEJrS20tNk85NFQyTkRyd2lCM2J4OTM1ZHBaOEJ1TjdqNkJ4b0tHSnVrdlZjd0FJZWhlcUlSNWVVeHJwb0N4R1JHaW5NdEFoUE16anBtOA?oc=5",
+      "publisher": "조선일보",
+      "time": "2026-12-08T18:00:00+00:00"
+     },
+     {
+      "title": "北, 동해상에 탄도미사일 발사…한미연합연습 앞두고 또 도발",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2VBZzcycUhTUzZIR0t3M0ZVUjFSV3p6dWhrRVI4S1JxS3NHSFRPSW1iTTJhR0h6T2pyYU9VUXBZQVpuM21lc2FKdUVYMm9xakFCT0ZZZjRsVVpVQW9RT05UMFFLMFFVZ0VQcjRybFVRNUloUDJRaWhFc21GVW1nT3RIUW15ZUVRZDJDbVVDQWRSUnhkN1dlYkVJRTNRRTTSAWZBVV95cUxQSThQMFdRVUFhN1FaUFFGcDBfSG1VT2Fad0dZTmJOa1E3Y2VFd0pMWnlkVnRNbU92bWFHLUEyZkVlZFlnQ3VUeHFJeTFESUVPNjZKaEVoaVIyT09IbDBHaVJ3OWpnS1E?oc=5",
+      "publisher": "동아일보",
+      "time": "2026-12-07T23:25:13+00:00"
+     },
+     {
+      "title": "[단독] 北 지뢰에 우리 장병 발목 잃었는데 … 홍익표 \"대북 확성기 재개 안 돼\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pWm1tbERxWVZ4c0ZNTXcxSkR3bVEyY2NzSUpIQjdvT25LSHcyNnp1blhjLTFqVHFYVmJKVWdQU0wwdEJSUThaWEVyYnlHWWdyanVxaUtVSkRhY1gzdG90RVBuOTh1aHRYSlZfVkNmbUZIbzNxMUszSFItRdIBgAFBVV95cUxNenVDbkNmVndCd3NEcGhlaEU4djA2X0dEeVZkeUlJUEs2UGFxc1JCdUV4NFpxeEhJVXdaanM3UXNFYjRmUExhWG5zWDZ0a2xhUnZmOWEwRnhaWmlNY1JrZUNhTUJDSDduOVlxck5WWmxhaTZzZVFSUXNqdUtfVnhzNA?oc=5",
+      "publisher": "뉴데일리",
+      "time": "2026-12-08T07:45:46+00:00"
+     }
+    ]
+   },
    {
     "key": "mideast",
     "label": "중동 정세",
-    "n": 41,
+    "n": 37,
     "base": 24.0,
-    "ratio": 1.71,
+    "ratio": 1.54,
     "level": "높음",
-    "heat": 0.81,
-    "tone": 0.64,
-    "esc_n": 9,
-    "de_n": 2,
-    "confirm": 0.36,
+    "heat": 0.69,
+    "tone": 1.0,
+    "esc_n": 10,
+    "de_n": 0,
+    "confirm": 0.09,
     "moves": {
-     "CL=F": -1.63,
-     "GC=F": 3.7
+     "CL=F": -4.9,
+     "GC=F": 4.14
     },
-    "direction": 0.5,
-    "intensity": 0.407,
+    "direction": 0.55,
+    "intensity": 0.377,
     "stance": "긴장 고조",
     "up": [
      "정유·에너지",
@@ -868,22 +926,154 @@
     ],
     "headlines": [
      {
-      "title": "호르무즈 물동량 40% 장금상선 유조선 또 드론 피격",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ybVJ6VktrQURaUlBuNkMwUlQyS2JpWmFWaDMwMEVrSkxrZlYxdERjTW9GY1czdl9WMUUwQ3lVMGdFQ2w3cVh4WHNJVXFDNTR4a1pxRG0zSE5kRF83a3RaV3NMdWZJbHFVYnhVYmlRNXY?oc=5",
-      "publisher": "리드경제",
-      "time": "2026-12-08T00:03:00+00:00"
+      "title": "[국제칼럼]중동의 평범한 일상을 꿈꾸며",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1weldoaUZ6LThIZTRNdjVZLUttWVZ5elktOFlqZHlUbWlqTWlXUEx6YjJIb0VjbGNwcmlONlYwb2p0LVFEV3NVcC1ndHhVX0tXWWUxM1hrbmpIRVF5dHIw?oc=5",
+      "publisher": "경향신문",
+      "time": "2026-12-08T11:05:00+00:00"
      },
      {
-      "title": "이스라엘 '아이젠코트 시대' 눈앞…중동 전쟁 판도 바뀔까",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00V0lIXzhtM0p1LTc2SS1iVVF1b3E3MnVyUWlWWlg4c0lYQk5SQm1FdWVRVlVhbmR4c1lIUE5XR1NOdXlpd1g3azd4cUNPQk1PeW40SzVDRlNSemvSAWBBVV95cUxQQW5NZGduc2YySUxkVHVKZUVMRlJ1OFhvbFM1ckdHSTUzMlNQem54b0xzX2RIWE1fX3l3TVg5bldTczk2WlRJOE4taXdhdzhPa3J0dENYMDZsZWJWOGUwUEs?oc=5",
-      "publisher": "연합뉴스",
-      "time": "2026-12-07T08:23:28+00:00"
+      "title": "“전쟁 꾸미려 하나”…트럼프, 퇴임 앞둔 네타냐후 대이란 공습 요청 전화 거절",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3dGI4Qjh4MW5XTnBMajMtdlhOZjBuUkduenNxMlhxOHBKLVozcllKTmFLZXpDZ1FycjRKTW9aOFZESnBIOVMyTjduOFhrWE1iN0EwRGNBMFlvV1A2dnhnUFNTMHE3Z1pYX2c?oc=5",
+      "publisher": "www.cn-insight.kr",
+      "time": "2026-12-08T22:04:01+00:00"
      },
      {
-      "title": "“통화 요청 손사래 치며 거부했다”…트럼프가 손절하려는 남성의 정체",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GdjNaSkkwcDVpcTllOG9CTTFyY1AxaVd0dE52c3pZeFNYRWJ1QnlTczJfODdkN24tLWpQWi1DdjE1MjZnSEE?oc=5",
+      "title": "질긴 네타냐후, 드디어 실각 초읽기‥이란 전쟁 어찌 되나",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXcHhyRndoZVFXaDE0c1Rybkg3ay1heHhjMlN5bzg5NlpIa3N4TjFhaVhEcEVWVm55amQwMV9GTFU5REs3eUZtVHVCTlI0M2xsMTRZN0hjdXB4bDZpR2VUQWxzYUVTRGFhX3VWMEkwMUozdVQ3S0hNM9IBeEFVX3lxTE0yNGhoMDVKbGVaWDJldlZNWXFaT3FaTFU4ZmROT21SOWRuSkdfZ2NjWUJnTHE2S2RFSmV5U2VHOGg4T2s0OENlazVFckJNa1hsT3laRW9MUGlQdE9jTlZNbENzcU13UHphellHNnRvUHdFeE1UWEJORQ?oc=5",
+      "publisher": "MBC 뉴스",
+      "time": "2026-12-07T11:38:24+00:00"
+     }
+    ]
+   },
+   {
+    "key": "tariff",
+    "label": "관세·무역분쟁",
+    "n": 42,
+    "base": 25.5,
+    "ratio": 1.65,
+    "level": "높음",
+    "heat": 0.76,
+    "tone": -0.11,
+    "esc_n": 4,
+    "de_n": 5,
+    "confirm": 0.18,
+    "moves": {
+     "^GSPC": -1.99,
+     "KRW=X": -0.45
+    },
+    "direction": -0.05,
+    "intensity": 0.0,
+    "stance": "방향 혼재",
+    "up": [],
+    "down": [],
+    "headlines": [
+     {
+      "title": "\"美관세 25% 인상 가능성, 염려 안해도 돼\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lWmVoZ1d2UHNFT2F3WDZaVDRrMnU1VWhqYWc1cGdGc1hXMzNlNFhMcjhOb3IwcW9sQVIzcUxLZnlGT2s5MFFKbGlYUVdlZVJQYWVJeg?oc=5",
       "publisher": "매일경제",
-      "time": "2026-12-07T22:47:11+00:00"
+      "time": "2026-12-07T08:35:26+00:00"
+     },
+     {
+      "title": "통상본부장 \"미국 관세 15%가 핵심‥25% 큰 염려 안해도 돼\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IeTNZTFk1clVXay1tSzhNV0g5RDRpT3R2bWhtazNrMGw2QUFMODdMLTItMzkxdHZKZ0dIUXQ4LWJ5TWpjdmI5Zkt1OFFHRGRvMkdmMmNTYWRsMEhDLTBTTE1faE9FTnhZWEYtVW9KMzJTQkJq0gF0QVVfeXFMUDB4X1lFbnl4RGxrbWdHWDFnOEhoUEhhMGxhcmhNd2FMWFNOM2tSSHAwcG5PVnRrLXBPV2R0MFR6NW1TeTdTVklqem1kOFVRLWZWZGZTQzJwMVdySU1iR0VrNzMtXzR3R0NVYk5QX212dU54Tkg?oc=5",
+      "publisher": "MBC 뉴스",
+      "time": "2026-12-07T08:43:38+00:00"
+     },
+     {
+      "title": "美민주당, 트럼프 관세 철폐 추진",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQncyaGlPX1JIeDMzQW51WE1YUWN1ak5uYm1ncUh2MmoxLUluQkhlN3ZhUWlpRFU1anRidjVaMVlhQk0weXdLSnFIRFpzTzh1Y3dLbnhITzJvQ01uZDNQemM4UUNPeHl1b00tN21NU0YyY2R2X1RQaUlXTTJmNEhadlExVjdFYUdZajZVM2NKcWRDWDNKYzc3cDAyZmlfUUlOT3dJeEdrUXliSTIxSU9VSzdFODdRd2VmV2FkWjg5RC15dVlCS21FN2FTZ0JfdUZlRnRtcFpBYUxHMC1BaEZrNWU1Q0s2U2dHa2F6N2JYWklxRlVySUFaRktFRTQ1ajA?oc=5",
+      "publisher": "데일리안",
+      "time": "2026-12-08T15:00:00+00:00"
+     }
+    ]
+   },
+   {
+    "key": "fx",
+    "label": "환율(원화)",
+    "n": 100,
+    "base": 93.5,
+    "ratio": 1.07,
+    "level": "보통",
+    "heat": 0.38,
+    "tone": -0.17,
+    "esc_n": 10,
+    "de_n": 14,
+    "confirm": -0.3,
+    "moves": {
+     "KRW=X": -0.45
+    },
+    "direction": -0.27,
+    "intensity": -0.104,
+    "stance": "원화 강세",
+    "up": [
+     "유가 원가 부담주",
+     "국내 상장주"
+    ],
+    "down": [
+     "수출주"
+    ],
+    "headlines": [
+     {
+      "title": "원·달러 환율, 5.8원 오른 1320.2원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOXVSSmRMRXlYUENTanl6STlhUU5LTllGTG55VkRjSTNRQm5xdjExWWcyUWxpN0Fyd1RaeUw1bXdkTlY0SlRjZC1JTEhrNmtId2hGejl6U1VmWGREMUtZRFJjUVZoRG5IZEJhb1NJMWFPZTBIS0ZvQW4wSFA2dWYxTVVIVXI0d9IBmgFBVV95cUxQN2k5ckFFaUV0WVdJZ0IxWTBIM0EzVk5XV19SM1FNc2RyVHQ4QVhJelBOQmpLWF9TLVlCS1FGOENvR01iVHFhX1Bqc2U5T2hqelh3OXpaYlNDdVRsdlpVSFo0OXptNUMzaVNhMG1wTDYydnM2YmFvbkh1RXlpdVE3UTBPWktoN1Y4WEtoY2FZSXlkWTJUdDZZeTRn?oc=5",
+      "publisher": "Chosunbiz",
+      "time": "2026-12-08T06:48:00+00:00"
+     },
+     {
+      "title": "원·달러 환율, 1319.0원…달러, 美 FOMC 경계 속 강보합",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlT3NrZ2M1eFBqRnhDNms2R3JCTFdrMGtRYjhDY1V5b19QdGVORThwX1ZkUXJwWXl3dm45TDFfQkpnaHhaMXNfYW5KT2pva1hJVGhmTFIySVFCOTcyaWlJ?oc=5",
+      "publisher": "조세일보",
+      "time": "2026-12-08T22:56:21+00:00"
+     },
+     {
+      "title": "달러-원, 뉴욕장서 1,310원 후반대 거래 |",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1INENNM2taS2EteVZBSjZMa2hvUjR4UHZlUXM1dTRQNFA5Z0JEeGJGdWRpLS1kdE9JbXdPY1VDTmEwMTQzN1RXWThTM3RBQ3o5YkY2QXE0SmNNNXRMRXg4eS1ESUNkZEJDSlp3OTQ0bHBkN3lN?oc=5",
+      "publisher": "연합인포맥스",
+      "time": "2026-12-08T14:52:08+00:00"
+     }
+    ]
+   },
+   {
+    "key": "us_china",
+    "label": "미중 갈등·수출규제",
+    "n": 10,
+    "base": 10.0,
+    "ratio": 1.0,
+    "level": "보통",
+    "heat": 0.33,
+    "tone": 0.0,
+    "esc_n": 1,
+    "de_n": 0,
+    "confirm": 1.0,
+    "moves": {
+     "^SOX": -9.61
+    },
+    "direction": 0.2,
+    "intensity": 0.066,
+    "stance": "갈등 고조",
+    "up": [],
+    "down": [
+     "중국 노출",
+     "반도체"
+    ],
+    "headlines": [
+     {
+      "title": "美·대만 반도체 규제 공조 강화…삼성·하이닉스 촉각 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcENnTmdkSV9EWmxYTXVqMGtXbFVOU0xoWkZObzZsQWxOeE12cEZVZ2ttbDI1eU1VckVNN083MV92VV80ZFVHbXZ2QTV1aG5hWnJiV1ltMy1USjhIdVBLTllTNHcyd3oyelF4MmI0SkxUdXhOUVNxZVVMWHU3SDdTMG5GblhJQmhmNHFnNnktNA?oc=5",
+      "publisher": "Naver Blog",
+      "time": "2026-12-08T13:30:49+00:00"
+     },
+     {
+      "title": "엔비디아, 中과 기술 이전 금지 약정 논란",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBURmJHMTVLWDZMc0dsc20wc2cxM0NfTGJrMElnUlFZN1FhWXgwek9WRk1Pa1M0cjFtM3k2YUllWGNRa1ZpSUc2eEJqQzZOVzVMU0t1NXdTZ2JqaVA3Zy1OR1JuSEgxVnZUVWc?oc=5",
+      "publisher": "OBC 뉴스",
+      "time": "2026-12-08T12:18:56+00:00"
+     },
+     {
+      "title": "블룸버그 인텔리전스 \"내년 美·中 AI 기술 격차 확대 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwU1hDVHVod3g5b3ZjMGx1R2x3TTNVYURfTEthd3lHWUl5WWhrWW90TmtyQW1SVW00X2FwbFRKcjIyR2VXcEJuRnNQeVhJTGdT?oc=5",
+      "publisher": "블루밍비트",
+      "time": "2026-12-07T00:13:35+00:00"
      }
     ]
    },
@@ -895,176 +1085,37 @@
     "ratio": 1.14,
     "level": "보통",
     "heat": 0.43,
-    "tone": 1.0,
-    "esc_n": 4,
-    "de_n": 0,
-    "confirm": 0.62,
-    "moves": {
-     "^SOX": -4.73,
-     "^VIX": 5.92
-    },
-    "direction": 0.85,
-    "intensity": 0.365,
-    "stance": "긴장 고조",
-    "up": [
-     "방산"
-    ],
-    "down": [
-     "반도체",
-     "중국 노출",
-     "AI 인프라"
-    ],
-    "headlines": [
-     {
-      "title": "시진핑 4연임 땐 대만 압박 강화…대만 당국 “통일 전 통치 우려”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mVmlmWHZEZUhBdDdZUmpqTThjclpRU2ZZNmw5ZzB5MWVHdGtPczIyaHhRTUpaYy0yb3J6MWJfN2VRZ0E2TUtGemI0ZTdpTkRMLS1ZMUNQS3d4UGphVVNidTZ3NGRvU0Rnd0ZVMWZLNA?oc=5",
-      "publisher": "전남일보|진일보",
-      "time": "2026-12-07T05:07:14+00:00"
-     },
-     {
-      "title": "美日, 24시간 합동작전 지휘센터 가동…대중국 군사 대응 강화",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZWtKWXRsd194NWQ5M3F4TUFhWk9YRWlBUFl4MEE5ZDFEMERCdjRDcGV4TkU5LXo4VG9uN3dGcVdYb2h1aFVielcxX2tCYTRJYUp2ZFdRWlBTdnE5X09JbNIBeEFVX3lxTFBTalZoYnVBRm9tZ2dZblByNlJudE5ILUNlQk9lSElWTGJFYWEwbFQ2ZGE2cHNWX1ROSlEwLW5pN3F0aW5SeVpOR0tURlhWeGdsR29ZVGhfT3lBWlhmMU9vYk9SZkpGQjltOGw4eFVybmMxcUFLMzJLOA?oc=5",
-      "publisher": "뉴시스",
-      "time": "2026-12-06T08:10:18+00:00"
-     },
-     {
-      "title": "김정은에 레드카펫 깔아준 중국, 서태평양 전략서 북한은 ‘반미 연대 마지막 퍼즐’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMVBVaG1vV1BiMEdKaHNqX2RKeUVSQnVQaVdydHktdXd5SUluUlZqcTR6YzhFSmkwakIwTWd0dXpyMVVvVWNJUWJNQ1h0OHdULV9KZzV4Q0UxSU0?oc=5",
-      "publisher": "The Economy Korea",
-      "time": "2026-12-06T12:13:48+00:00"
-     }
-    ]
-   },
-   {
-    "key": "nk",
-    "label": "북한·한반도",
-    "n": 23,
-    "base": 21.5,
-    "ratio": 1.07,
-    "level": "보통",
-    "heat": 0.38,
-    "tone": -0.6,
+    "tone": 0.0,
     "esc_n": 1,
-    "de_n": 4,
-    "confirm": -0.51,
+    "de_n": 1,
+    "confirm": 0.83,
     "moves": {
-     "KRW=X": -0.77
+     "^SOX": -9.61,
+     "^VIX": 13.34
     },
-    "direction": -0.57,
-    "intensity": -0.218,
-    "stance": "긴장 완화",
-    "up": [
-     "국내 상장주"
-    ],
-    "down": [
-     "방산"
-    ],
-    "headlines": [
-     {
-      "title": "CIA 비밀 문서로 본 한반도 (1편)…북한 원자로 개발부터 이승만 건강까지",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5MnE1REdtdW1kN2pzNWp6ZnVtVzd3R1E2Y2EwV0pxZFJKcEdPN1pDSmlGV2h0RHNST2hYSWlwTVdJaEsyRm9KSUlJY0M3MzVBcE40TzRNZmV3ZnlVQTRRYjJmR2tzaEdfMVpseHpjZzA5Z9IBckFVX3lxTFB5MnE1REdtdW1kN2pzNWp6ZnVtVzd3R1E2Y2EwV0pxZFJKcEdPN1pDSmlGV2h0RHNST2hYSWlwTVdJaEsyRm9KSUlJY0M3MzVBcE40TzRNZmV3ZnlVQTRRYjJmR2tzaEdfMVpseHpjZzA5Zw?oc=5",
-      "publisher": "VOA 한국어 홈페이지",
-      "time": "2026-12-07T16:28:53+00:00"
-     },
-     {
-      "title": "[기고] 진화하는 北 드론, 서해5도 방어 이상없나",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qTWpxUnFCdUdWUFVQalU5b1d5TjhBNkI2R0sxS1pKQWlQb0cwU2VmX20tNlJPNkxTMkpXLTZGUkZsX1RjOXlPWnJWSVVLbE1r?oc=5",
-      "publisher": "세계일보",
-      "time": "2026-12-07T15:36:23+00:00"
-     },
-     {
-      "title": "홍익표 \"북핵 6자회담 아직 유효…참여국 합의하면 재가동 가능\"",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZQlBJN1loRWZJdndIZzh6QmpHZnFVWWl3cGdzcXZPVmdfdXRQNU5MSDc4ZnVZQWZRNmJHd25DY0V5WHRkNkRwQmplOGxZRVRaODY1UnRKQQ?oc=5",
-      "publisher": "뉴스1",
-      "time": "2026-12-07T21:26:01+00:00"
-     }
-    ]
-   },
-   {
-    "key": "fx",
-    "label": "환율(원화)",
-    "n": 100,
-    "base": 91.0,
-    "ratio": 1.1,
-    "level": "보통",
-    "heat": 0.4,
-    "tone": -0.5,
-    "esc_n": 8,
-    "de_n": 24,
-    "confirm": -0.51,
-    "moves": {
-     "KRW=X": -0.77
-    },
-    "direction": -0.51,
-    "intensity": -0.204,
-    "stance": "원화 강세",
-    "up": [
-     "유가 원가 부담주",
-     "국내 상장주"
-    ],
-    "down": [
-     "수출주"
-    ],
-    "headlines": [
-     {
-      "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EV3RFZjF4MExGN25nWVBxSjRxQTMzU2FRQjJ5eFY3Qm1yQkN2OHR5REJoTk1CZjFkVllvSnBUN0pCRFktS0FzeFM0bDlPWEkxT3I3dVZMc0h1ZHNhbUNqd3lBSjBfWUllSXhtWHBrZTJhVWY40gF0QVVfeXFMTkRXdEVmMXgwTEY3bmdZUHFKNHFBMzNTYVFCMnl4VjdCbXJCQ3Y4dHlEQmhOTUJmMWRWWW9KcFQ3SkJEWS1LQXN4UzRsOU9YSTFPcjd1VkxzSHVkc2FtQ2p3eUFKMF9ZSWVJeG1YcGtlMmFVZjg?oc=5",
-      "publisher": "연합인포맥스",
-      "time": "2026-12-07T23:51:05+00:00"
-     },
-     {
-      "title": "달러-원과 DXY의 엇박자…'괴리' 아닌 '정상화'일까",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2LUlCMGNyaTJzUzJHREI4YzhneTJVMkRaMjdnWk5NZmlRdkZnR2dXUmlIWWxQbnp2UURVTW9DaGZSaGJ3ZlJqTTdiWUY1UFY4N2V1a21meGtvbDJGWXE0QjdKekJOT0VVTHladExJNXFGdw?oc=5",
-      "publisher": "KB Think",
-      "time": "2026-12-07T23:10:02+00:00"
-     },
-     {
-      "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5",
-      "publisher": "Chosunbiz",
-      "time": "2026-12-08T00:04:11+00:00"
-     }
-    ]
-   },
-   {
-    "key": "tariff",
-    "label": "관세·무역분쟁",
-    "n": 51,
-    "base": 25.0,
-    "ratio": 2.04,
-    "level": "매우 높음",
-    "heat": 1.0,
-    "tone": -0.33,
-    "esc_n": 3,
-    "de_n": 6,
-    "confirm": 0.02,
-    "moves": {
-     "^GSPC": -1.66,
-     "KRW=X": -0.77
-    },
-    "direction": -0.2,
+    "direction": 0.17,
     "intensity": 0.0,
     "stance": "방향 혼재",
     "up": [],
     "down": [],
     "headlines": [
      {
-      "title": "통상본부장 \"미국 관세 15%가 핵심‥25% 큰 염려 안해도 돼\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IeTNZTFk1clVXay1tSzhNV0g5RDRpT3R2bWhtazNrMGw2QUFMODdMLTItMzkxdHZKZ0dIUXQ4LWJ5TWpjdmI5Zkt1OFFHRGRvMkdmMmNTYWRsMEhDLTBTTE1faE9FTnhZWEYtVW9KMzJTQkJq0gF0QVVfeXFMUDB4X1lFbnl4RGxrbWdHWDFnOEhoUEhhMGxhcmhNd2FMWFNOM2tSSHAwcG5PVnRrLXBPV2R0MFR6NW1TeTdTVklqem1kOFVRLWZWZGZTQzJwMVdySU1iR0VrNzMtXzR3R0NVYk5QX212dU54Tkg?oc=5",
-      "publisher": "MBC 뉴스",
-      "time": "2026-12-07T08:43:38+00:00"
+      "title": "美 설문조사 11%만 '대만전쟁시 파병' 응답, 51% \"미중 긴장 완화해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MVVduai04MEdCWFl6WEV5eUdlMFNGN3JFYUhPVi1mWkI0SVBZeDQ5QTFMUm1LNWhxNHgtc0ktaWF0enpFRURhNmRGZ19ocUZNQTExTHItdHN6MlhM?oc=5",
+      "publisher": "뉴스핌",
+      "time": "2026-12-08T07:36:00+00:00"
      },
      {
-      "title": "美, 한국산 관세 25% 대안 최종 공고…韓 수출업체 부담 더하나",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YeEFWalo2R3J6Z2Fib2lxLUFmX3FqLXBJYUNBM0xpVHVmOTdUeHhiX05hXzBWVmxhTVZXbjdQMzRST2tOVENsZ25ramFKb2FEYXhvdWZrVnRWb0tFVnhQMnRXVHJqVGRsdU5z?oc=5",
-      "publisher": "SPN 서울평양뉴스",
-      "time": "2026-12-07T22:12:22+00:00"
+      "title": "中 군사 움직임 샅샅이 훑는다…대만, 美 첨단 감시 드론 ‘시가디언’ 2대 전력화 [밀리터리노트]",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZ2gtVGtRRE0zT3hfQU1hek16ZnFVTjlaOXN3V1h6cjBIOHpvcHpVNnZKd2s2RHFxeW5jYTJnYy1jdUZSM245S3ZKWWdsVzJGeXIzZlVFeEZPQW9VYnJIdm1zakZxM2dfaU5MX1lBSXRHVDBBUmtaNE52bUk5MW8?oc=5",
+      "publisher": "서울신문",
+      "time": "2026-12-08T08:41:47+00:00"
      },
      {
-      "title": "\"美관세 25% 인상 가능성, 염려 안해도 돼\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lWmVoZ1d2UHNFT2F3WDZaVDRrMnU1VWhqYWc1cGdGc1hXMzNlNFhMcjhOb3IwcW9sQVIzcUxLZnlGT2s5MFFKbGlYUVdlZVJQYWVJeg?oc=5",
-      "publisher": "매일경제",
-      "time": "2026-12-07T08:35:26+00:00"
+      "title": "김정은에 레드카펫 깔아준 중국, 서태평양 전략서 북한은 ‘반미 연대 마지막 퍼즐’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMVBVaG1vV1BiMEdKaHNqX2RKeUVSQnVQaVdydHktdXd5SUluUlZqcTR6YzhFSmkwakIwTWd0dXpyMVVvVWNJUWJNQ1h0OHdULV9KZzV4Q0UxSU0?oc=5",
+      "publisher": "The Economy Korea",
+      "time": "2026-12-08T17:04:22+00:00"
      }
     ]
    },
@@ -1076,116 +1127,61 @@
     "ratio": 1.08,
     "level": "보통",
     "heat": 0.39,
-    "tone": 0.3,
-    "esc_n": 41,
-    "de_n": 22,
-    "confirm": 0.41,
+    "tone": 0.71,
+    "esc_n": 58,
+    "de_n": 10,
+    "confirm": -0.25,
     "moves": {
-     "^TNX": 1.65
+     "^TNX": -0.99
     },
-    "direction": 0.38,
-    "intensity": 0.147,
-    "stance": "매파(금리 상승)",
-    "up": [
-     "금융(금리 수혜)"
-    ],
-    "down": [
-     "금리 민감",
-     "AI 인프라"
-    ],
+    "direction": 0.17,
+    "intensity": 0.0,
+    "stance": "방향 혼재",
+    "up": [],
+    "down": [],
     "headlines": [
      {
-      "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUFTMUVKNTRsVjVSd24ycjdPLUhrNW1iSmhrSEZUdTgwZ1c4LTJMcW1NQnhCc3hmLTBsTHlpQV9UYXlseWpCNGotSm8wNmhmRjNjQk51aUU5SG5lbjFYaFp4aG9lWlF1UnVJZ0ZoTEs3Wmhh?oc=5",
-      "publisher": "연합인포맥스",
-      "time": "2026-12-08T00:56:10+00:00"
+      "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUSXQtdDNiUW41WWpqeTNreGU4bmY5cGRHcFlEUkkxZnFLb3c3cHphRjV3enFxcElOeWExSXZJRGRLbWFPcGVVRkJHUXZzZkhnVUtyZmVFN0ZkVk9MX1puR2pxWHRYM1hjMUtqTEZJYTVvUQ?oc=5",
+      "publisher": "KB Think",
+      "time": "2026-12-08T23:01:21+00:00"
      },
      {
-      "title": "트럼프, FOMC 사흘 앞두고 연준에 ‘대폭 금리 인하’ 압박… 물가 지표와 정면 배치",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SDUwRkJid3FsWGI4VFI3ZWRRRVpZdTBtQWJoalB6dVRMTzZXX3ZCc1ZCSVd1NWlRWFZWTHVnNzJjODMtb2NISlRJREx4SHV0LTcyazRiNkx5QmRPcFhsQm92cmdadw?oc=5",
-      "publisher": "이로운넷",
-      "time": "2026-12-07T23:50:00+00:00"
+      "title": "[김대호 진단] 연준 금리인상 ...점도표의 비밀",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDFOMGJ6V1V5SHNsNkZjT0s2QWZrZWg3TGJ4ZURodHBLOC1LM2tYZ1ExcVJWOXptSWJGcUw1UGhWNkFfYWFpZ0JacVJUTVUwaEkyekxtNmt4aTQ0Qzg0dklBT0Z6eWt6QmViQWp3TFRKWDhILUF0UF9aZHFFa0hSSHdWUWQ?oc=5",
+      "publisher": "글로벌이코노믹",
+      "time": "2026-12-08T23:18:41+00:00"
      },
      {
-      "title": "트럼프 “금리 정말 너무 높다” 거듭 인하 촉구에도…연준 ‘베이비 스텝’ 전망",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1Q3Y2dDdjFZaXdKbWVPV1FBMy1JRlZwbl9ldHFROFBaR1pQS3lDRnRSaXlIbThxYWdrNk1KakVjcVZLbUhlWWxWLTZ4R0U4YWVRZnQxMVBjd2hLMlV0NW9XN3NzWVJFMUMxZkpMc0NqdG5ORE1VZmdwVEVZeVhZeHRn?oc=5",
-      "publisher": "한겨레",
-      "time": "2026-12-07T18:35:00+00:00"
-     }
-    ]
-   },
-   {
-    "key": "us_china",
-    "label": "미중 갈등·수출규제",
-    "n": 8,
-    "base": 10.0,
-    "ratio": 0.8,
-    "level": "보통",
-    "heat": 0.2,
-    "tone": 0.33,
-    "esc_n": 4,
-    "de_n": 2,
-    "confirm": 0.95,
-    "moves": {
-     "^SOX": -4.73
-    },
-    "direction": 0.58,
-    "intensity": 0.115,
-    "stance": "갈등 고조",
-    "up": [
-     "방산"
-    ],
-    "down": [
-     "중국 노출",
-     "반도체",
-     "관세 민감"
-    ],
-    "headlines": [
-     {
-      "title": "젠슨 황 사태에 美의회 ‘대중 강경론’ 급부상",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ySTlrWTZQaWg1RGcyNWJwTHNUMUVNZGw2RndzVENTay01c1VzR0ZxWDVOY1luVndHVjVlaHZZXzlidEszWUtPQ083U0RQTU5waFpjZ1ZqbGRkZ0VZOWlraVNRODBhUU9EMGt1ZFFhSHNBVkJa?oc=5",
-      "publisher": "부산일보",
-      "time": "2026-12-06T08:42:38+00:00"
-     },
-     {
-      "title": "엔비디아 사태에 美의회 ‘대중 강경론’ 부상…미중 휴전 시험대",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PTEVFanR4SnlMRVZyNlVCM0MzRDRENGFoWnlZNC1KTTZWQng4TzhsWWszRGM3X0hvdHEyMUliWldTUVhLdnlSRlZWRG9CTGdSWi1GRGtSMFc3VlJCWW9nN1lnQkpreVhPbVg5TUpmb9IBb0FVX3lxTE5PTEVFanR4SnlMRVZyNlVCM0MzRDRENGFoWnlZNC1KTTZWQng4TzhsWWszRGM3X0hvdHEyMUliWldTUVhLdnlSRlZWRG9CTGdSWi1GRGtSMFc3VlJCWW9nN1lnQkpreVhPbVg5TUpmbw?oc=5",
-      "publisher": "자유일보",
-      "time": "2026-12-06T06:19:22+00:00"
-     },
-     {
-      "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pa1ZlM2I3OGhNS0o4b2xPLTA0VzJJeWd3QWd4VEF4TGlpT2Z5TWt3ZUVTSDdRaC01S3k3V1RfRm81ak0weGtITFVUMm82OGQ4ZjRYUmFUd1QtZw?oc=5",
-      "publisher": "파이낸셜뉴스",
-      "time": "2026-12-06T06:36:38+00:00"
+      "title": "[채권/외환] 미 국채 금리 혼조·달러화 강세…연준 금리 결정에 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYUkwa0VxSUtOTWg2WC1Ub2pPRzAwbDVJdU81M3FiVC1abHppYkxsZ2lYU0F2M1hmSnJmaVc3cl83UHJ2THZ2Vm1jUEl4MlUtQm9XMF9kcjdqRVpE?oc=5",
+      "publisher": "뉴스핌",
+      "time": "2026-12-08T22:36:00+00:00"
      }
     ]
    },
    {
     "key": "russia",
     "label": "러시아·우크라이나",
-    "n": 8,
+    "n": 7,
     "base": 10.0,
-    "ratio": 0.8,
+    "ratio": 0.7,
     "level": "보통",
-    "heat": 0.2,
-    "tone": -0.6,
+    "heat": 0.13,
+    "tone": -0.5,
     "esc_n": 1,
-    "de_n": 4,
-    "confirm": 0.0,
+    "de_n": 3,
+    "confirm": 0.14,
     "moves": {
-     "BZ=F": -6.53,
-     "GC=F": 3.7
+     "BZ=F": -4.35,
+     "GC=F": 4.14
     },
-    "direction": -0.42,
-    "intensity": -0.084,
+    "direction": -0.34,
+    "intensity": -0.044,
     "stance": "휴전 기대",
-    "up": [
-     "유가 원가 부담주"
-    ],
+    "up": [],
     "down": [
-     "방산",
-     "정유·에너지"
+     "방산"
     ],
     "headlines": [
      {
@@ -1195,75 +1191,72 @@
       "time": "2026-12-07T16:35:24+00:00"
      },
      {
-      "title": "우크라이나 전 최고사령관이 러시아와의 전쟁 종식을 위한 시나리오를 제시했다.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVk82T3luV0VkRG5hbjhMNUtPNmRWRmdWRUZ5a0FheGJRRkNfLVNJUEY4Y0pqVWpZY2xXUmpEdWtqaVZpS3dkNW1JZmoxUVVhTF9POTFsaXF3MG9TTUlmVG8zcnVzNkhRZFpxTHVKeTlzNmxJVnN1aDBVVDh1ekxLZGxBQVV3b0pxU3VtdHRfVG85aEgwYlE?oc=5",
-      "publisher": "Vietnam.vn",
-      "time": "2026-12-07T14:34:20+00:00"
-     },
-     {
       "title": "해외 칼럼 미·중·러 선전 회담, ‘얄타 2.0’ 아닌 ‘자기 과시’ 무대",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZkFKUnhxc2JGZ2pJamxPNkVVbU5kdmU2ODdjU3pUNl9XV3gyaGt3elp5Rk0tZFlGOXF5Wld2ck15TUhvMVJJTS1OZU5QZ25ZVlo0NEdtOFdfLVVIUmlhQW5pWFJZNjBaZEFZcDQ0dDdVYzEtOThkcVcwb1luVDQ?oc=5",
       "publisher": "economychosun.com",
       "time": "2026-12-07T02:00:00+00:00"
+     },
+     {
+      "title": "우크라이나 전 최고사령관이 러시아와의 전쟁 종식을 위한 시나리오를 제시했다.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVk82T3luV0VkRG5hbjhMNUtPNmRWRmdWRUZ5a0FheGJRRkNfLVNJUEY4Y0pqVWpZY2xXUmpEdWtqaVZpS3dkNW1JZmoxUVVhTF9POTFsaXF3MG9TTUlmVG8zcnVzNkhRZFpxTHVKeTlzNmxJVnN1aDBVVDh1ekxLZGxBQVV3b0pxU3VtdHRfVG85aEgwYlE?oc=5",
+      "publisher": "Vietnam.vn",
+      "time": "2026-12-07T14:34:20+00:00"
      }
     ]
    }
   ],
   "impact": {
-   "china": -0.297,
-   "semis": -0.361,
-   "tariff": -0.035,
-   "defense": 0.305,
-   "export": -0.122,
-   "oil_up": 0.373,
-   "oil_down": -0.292,
-   "shipping": 0.163,
-   "korea": 0.111,
-   "ai": -0.154,
-   "rate_sensitive": -0.147,
-   "bank": 0.088
+   "china": -0.066,
+   "semis": -0.04,
+   "tariff": -0.02,
+   "defense": 0.042,
+   "export": -0.062,
+   "oil_up": 0.359,
+   "oil_down": -0.318,
+   "shipping": 0.151,
+   "korea": 0.148
   },
   "summary": [
-   "중동 정세: 48시간 기사 41건(평소 24건의 1.7배), 긴장 고조. 5일 가격 변화 WTI -1.6%, 금 +3.7%. 정유·에너지·방산·해운·조선에 유리, 유가 원가 부담주·국내 상장주에 부담",
-   "대만 해협: 48시간 기사 8건(평소 7건의 1.1배), 긴장 고조. 5일 가격 변화 반도체지수 -4.7%, VIX +5.9%. 방산에 유리, 반도체·중국 노출·AI 인프라에 부담",
-   "북한·한반도: 48시간 기사 23건(평소 22건의 1.1배), 긴장 완화. 5일 가격 변화 원달러 -0.8%. 국내 상장주에 유리, 방산에 부담",
-   "환율(원화): 48시간 기사 100건(평소 91건의 1.1배), 원화 강세. 5일 가격 변화 원달러 -0.8%. 유가 원가 부담주·국내 상장주에 유리, 수출주에 부담"
+   "북한·한반도: 48시간 기사 45건(평소 21건의 2.1배), 긴장 완화. 5일 가격 변화 원달러 -0.5%. 국내 상장주에 유리, 방산에 부담",
+   "중동 정세: 48시간 기사 37건(평소 24건의 1.5배), 긴장 고조. 5일 가격 변화 WTI -4.9%, 금 +4.1%. 정유·에너지·방산·해운·조선에 유리, 유가 원가 부담주·국내 상장주에 부담",
+   "관세·무역분쟁: 48시간 기사 42건(평소 26건의 1.6배), 방향 혼재. 5일 가격 변화 S&P500 -2.0%, 원달러 -0.5%",
+   "환율(원화): 48시간 기사 100건(평소 94건의 1.1배), 원화 강세. 5일 가격 변화 원달러 -0.5%. 유가 원가 부담주·국내 상장주에 유리, 수출주에 부담"
   ]
  },
  "us_picks": [
   {
    "ticker": "MU",
    "name": "마이크론",
-   "score": 82.2,
-   "setup_label": "장기 추세 전환 초기",
-   "summary": "선행 PER 3.6배(섹터 대비 -79%), 목표가 상승여력 +106%인 저평가 종목. 차트 셋업 '장기 추세 전환 초기'(RSI 상승 다이버전스, 주가 250일선 위(+4.4%), 250일선 우상향(20일간 +5.8%)). 단, ADX 28 유의."
+   "score": 75.2,
+   "setup_label": "하락 후 반등 시도",
+   "summary": "선행 PER 3.3배(섹터 대비 -79%), 목표가 상승여력 +117%인 저평가 종목. 차트 셋업 '하락 후 반등 시도'(RSI 상승 다이버전스, MACD 시그널 위, 0선 아래). 단, 주가 250일선 아래(-2.9%), 250일선 우상향(20일간 +5.8%) 유의."
   },
   {
    "ticker": "ABBV",
    "name": "애브비",
-   "score": 66.9,
+   "score": 62.8,
    "setup_label": "상승추세 속 눌림목",
-   "summary": "선행 PER 17.9배인 저평가 종목. 차트 셋업 '상승추세 속 눌림목'(50일선 지지 확인, 50>120>250일선 장기 정배열 유지). 단, MACD 시그널 아래, 0선 위 유의."
+   "summary": "선행 PER 17.8배인 저평가 종목. 차트 셋업 '상승추세 속 눌림목'(50일선 지지 확인, 50>120>250일선 장기 정배열 유지). 단, MACD 시그널 아래, 0선 위 유의."
   },
   {
    "ticker": "AMZN",
    "name": "아마존",
-   "score": 60.6,
+   "score": 62.3,
    "setup_label": "상승추세 속 눌림목",
-   "summary": "선행 PER 23.3배, 목표가 상승여력 +28%인 저평가 종목. 차트 셋업 '상승추세 속 눌림목'(120일선 지지 확인, 50>120>250일선 장기 정배열 유지). 단, MACD 시그널 하향 돌파(오늘, 0선 위) 유의."
+   "summary": "선행 PER 23.4배, 목표가 상승여력 +28%인 저평가 종목. 차트 셋업 '상승추세 속 눌림목'(120일선 지지 확인, 50>120>250일선 장기 정배열 유지). 단, MACD 시그널 하향 돌파(1거래일 전, 0선 아래) 유의."
   }
  ],
- "date": "2026-12-08",
- "generated": "2026-12-08T10:54+09:00",
+ "date": "2026-12-09",
+ "generated": "2026-12-09T08:29+09:00",
  "watch": [
   {
    "ticker": "005930.KS",
    "name": "삼성전자",
    "market": "kr",
-   "last": 182300.0,
-   "chg_1d": -1.7250673854447451,
-   "chg_5d": -5.641821946169767,
-   "rsi14": 41.81602496774836,
+   "last": 187000.0,
+   "chg_1d": 0.8086253369272267,
+   "chg_5d": -3.209109730848858,
+   "rsi14": 44.15779269053463,
    "spark": [
     269000.0,
     259500.0,
@@ -1324,7 +1317,7 @@
     201000.0,
     188800.0,
     185500.0,
-    182300.0
+    187000.0
    ],
    "setup_label": "하락 후 반등 시도"
   },
@@ -1332,10 +1325,10 @@
    "ticker": "000660.KS",
    "name": "SK하이닉스",
    "market": "kr",
-   "last": 1207000.0,
-   "chg_1d": -2.1880064829821744,
-   "chg_5d": -4.206349206349202,
-   "rsi14": 47.516526474946836,
+   "last": 1270000.0,
+   "chg_1d": 2.9173419773095732,
+   "chg_5d": 0.7936507936507908,
+   "rsi14": 51.58908626462913,
    "spark": [
     1853000.0,
     1812000.0,
@@ -1396,7 +1389,7 @@
     1337000.0,
     1253000.0,
     1234000.0,
-    1207000.0
+    1270000.0
    ],
    "setup_label": "하락 후 반등 시도"
   },
@@ -1404,12 +1397,11 @@
    "ticker": "MU",
    "name": "마이크론",
    "market": "us",
-   "last": 677.5399780273438,
-   "chg_1d": -6.813560804598273,
-   "chg_5d": -1.8712225956833417,
-   "rsi14": 43.85798177457049,
+   "last": 665.1500244140625,
+   "chg_1d": -1.9126365239950815,
+   "chg_5d": -9.080345433713932,
+   "rsi14": 42.8899907697537,
    "spark": [
-    924.03,
     927.6,
     926.55,
     977.5,
@@ -1468,7 +1460,8 @@
     719.51,
     761.1,
     727.08,
-    677.54
+    678.12,
+    665.15
    ],
    "setup_label": "하락 후 반등 시도"
   },
@@ -1476,12 +1469,11 @@
    "ticker": "NVDA",
    "name": "엔비디아",
    "market": "us",
-   "last": 130.8300018310547,
-   "chg_1d": -5.74886237871346,
-   "chg_5d": -14.237955284297088,
-   "rsi14": 31.799683835833264,
+   "last": 129.86000061035156,
+   "chg_1d": -0.7717540647354193,
+   "chg_5d": -17.112400505477222,
+   "rsi14": 31.46995612478989,
    "spark": [
-    210.96,
     212.17,
     213.9,
     219.34,
@@ -1540,7 +1532,8 @@
     151.72,
     150.57,
     138.81,
-    130.83
+    130.87,
+    129.86
    ],
    "setup_label": "역배열 하락추세"
   },
@@ -1548,12 +1541,11 @@
    "ticker": "TSM",
    "name": "TSMC",
    "market": "us",
-   "last": 340.68499755859375,
-   "chg_1d": -4.945455183283853,
-   "chg_5d": -6.756164405529896,
-   "rsi14": 40.14811420468914,
+   "last": 337.6400146484375,
+   "chg_1d": -0.9272222000344943,
+   "chg_5d": -10.752799716700856,
+   "rsi14": 39.47808305252296,
    "spark": [
-    418.01,
     413.75,
     417.72,
     430.26,
@@ -1612,20 +1604,20 @@
     370.61,
     376.05,
     358.41,
-    340.685
+    340.8,
+    337.64
    ],
-   "setup_label": "하락 후 반등 시도"
+   "setup_label": "중립"
   },
   {
    "ticker": "SCHD",
    "name": "SCHD",
    "market": "us",
-   "last": 35.46500015258789,
-   "chg_1d": -0.6860793563875922,
-   "chg_5d": 0.07054606898337923,
-   "rsi14": 53.4872213882896,
+   "last": 35.56999969482422,
+   "chg_1d": 0.28192407860061497,
+   "chg_5d": 0.679303287096289,
+   "rsi14": 54.79089299738917,
    "spark": [
-    34.34,
     34.33,
     33.84,
     33.89,
@@ -1684,7 +1676,8 @@
     35.6,
     35.59,
     35.71,
-    35.465
+    35.47,
+    35.57
    ],
    "setup_label": "상승추세 속 눌림목"
   }
