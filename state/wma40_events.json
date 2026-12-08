@@ -1779,5 +1779,57 @@
   "promise": 61.6,
   "vol_ratio": 0.34,
   "slope": -1.23
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "078930.KS",
+  "name": "GS",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-08",
+  "entry": 91400.0,
+  "bench_entry": 5328.41015625,
+  "promise": 67.7,
+  "vol_ratio": 2.14,
+  "slope": 1.04
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "086280.KS",
+  "name": "현대글로비스",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-08",
+  "entry": 214000.0,
+  "bench_entry": 5328.41015625,
+  "promise": 61.1,
+  "vol_ratio": 0.7,
+  "slope": -2.71
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "005830.KS",
+  "name": "DB손해보험",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-08",
+  "entry": 176500.0,
+  "bench_entry": 5328.41015625,
+  "promise": 60.5,
+  "vol_ratio": 0.94,
+  "slope": -1.17
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "003230.KS",
+  "name": "삼양식품",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-08",
+  "entry": 1215000.0,
+  "bench_entry": 5328.41015625,
+  "promise": 64.9,
+  "vol_ratio": 0.98,
+  "slope": 0.78
  }
 ]
