@@ -10,7 +10,14 @@
   "bench_entry": 5250.43994140625,
   "promise": 72.5,
   "vol_ratio": 1.14,
-  "slope": 2.02
+  "slope": 2.02,
+  "final": {
+   "ret": 11.21,
+   "ex": 11.07,
+   "days": 20,
+   "closed": "2026-12-09",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -23,7 +30,14 @@
   "bench_entry": 5250.43994140625,
   "promise": 65.9,
   "vol_ratio": 1.09,
-  "slope": 1.48
+  "slope": 1.48,
+  "final": {
+   "ret": -1.71,
+   "ex": -1.85,
+   "days": 20,
+   "closed": "2026-12-09",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -36,7 +50,14 @@
   "bench_entry": 5250.43994140625,
   "promise": 62.3,
   "vol_ratio": 1.53,
-  "slope": 6.8
+  "slope": 6.8,
+  "final": {
+   "ret": 6.68,
+   "ex": 6.55,
+   "days": 20,
+   "closed": "2026-12-09",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -192,7 +213,14 @@
   "bench_entry": 5252.580078125,
   "promise": 58.2,
   "vol_ratio": 1.29,
-  "slope": 2.13
+  "slope": 2.13,
+  "final": {
+   "ret": -4.39,
+   "ex": -4.49,
+   "days": 20,
+   "closed": "2026-12-09",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -205,7 +233,14 @@
   "bench_entry": 5252.580078125,
   "promise": 55.5,
   "vol_ratio": 0.45,
-  "slope": 2.18
+  "slope": 2.18,
+  "final": {
+   "ret": 5.22,
+   "ex": 5.12,
+   "days": 20,
+   "closed": "2026-12-09",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -1831,5 +1866,44 @@
   "promise": 64.9,
   "vol_ratio": 0.98,
   "slope": 0.78
+ },
+ {
+  "date": "2026-12-09",
+  "ticker": "078930.KS",
+  "name": "GS",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-09",
+  "entry": 91300.0,
+  "bench_entry": 5257.60009765625,
+  "promise": 67.8,
+  "vol_ratio": 1.65,
+  "slope": 1.04
+ },
+ {
+  "date": "2026-12-09",
+  "ticker": "005830.KS",
+  "name": "DB손해보험",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-09",
+  "entry": 175400.0,
+  "bench_entry": 5257.60009765625,
+  "promise": 61.5,
+  "vol_ratio": 0.77,
+  "slope": -1.18
+ },
+ {
+  "date": "2026-12-09",
+  "ticker": "086280.KS",
+  "name": "현대글로비스",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-09",
+  "entry": 222500.0,
+  "bench_entry": 5257.60009765625,
+  "promise": 58.9,
+  "vol_ratio": 0.97,
+  "slope": -2.61
  }
 ]
