@@ -266,7 +266,14 @@
   "bench_entry": 5428.66015625,
   "promise": 58.7,
   "vol_ratio": 1.3,
-  "slope": 2.07
+  "slope": 2.07,
+  "final": {
+   "ret": -2.1,
+   "ex": -0.67,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-12",
@@ -279,7 +286,14 @@
   "bench_entry": 5428.66015625,
   "promise": 56.4,
   "vol_ratio": 1.12,
-  "slope": 1.11
+  "slope": 1.11,
+  "final": {
+   "ret": 13.95,
+   "ex": 15.38,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-12",
@@ -1905,5 +1919,44 @@
   "promise": 58.9,
   "vol_ratio": 0.97,
   "slope": -2.61
+ },
+ {
+  "date": "2026-12-10",
+  "ticker": "078930.KS",
+  "name": "GS",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-10",
+  "entry": 89900.0,
+  "bench_entry": 5351.08984375,
+  "promise": 71.8,
+  "vol_ratio": 1.5,
+  "slope": 1.0
+ },
+ {
+  "date": "2026-12-10",
+  "ticker": "005830.KS",
+  "name": "DB손해보험",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-10",
+  "entry": 169400.0,
+  "bench_entry": 5351.08984375,
+  "promise": 62.9,
+  "vol_ratio": 1.36,
+  "slope": -1.27
+ },
+ {
+  "date": "2026-12-10",
+  "ticker": "086280.KS",
+  "name": "현대글로비스",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-10",
+  "entry": 221000.0,
+  "bench_entry": 5351.08984375,
+  "promise": 59.9,
+  "vol_ratio": 1.17,
+  "slope": -2.62
  }
 ]
