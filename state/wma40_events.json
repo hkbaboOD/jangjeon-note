@@ -70,7 +70,14 @@
   "bench_entry": 7492.490234375,
   "promise": 66.6,
   "vol_ratio": 0.5,
-  "slope": -0.59
+  "slope": -0.59,
+  "final": {
+   "ret": 1.19,
+   "ex": 7.14,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -83,7 +90,14 @@
   "bench_entry": 7492.490234375,
   "promise": 59.1,
   "vol_ratio": 1.37,
-  "slope": 0.29
+  "slope": 0.29,
+  "final": {
+   "ret": -7.6,
+   "ex": -1.65,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -96,7 +110,14 @@
   "bench_entry": 7492.490234375,
   "promise": 57.2,
   "vol_ratio": 0.52,
-  "slope": -1.7
+  "slope": -1.7,
+  "final": {
+   "ret": 0.72,
+   "ex": 6.67,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -109,7 +130,14 @@
   "bench_entry": 7492.490234375,
   "promise": 93.5,
   "vol_ratio": 1.63,
-  "slope": 5.43
+  "slope": 5.43,
+  "final": {
+   "ret": -0.56,
+   "ex": 5.39,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -122,7 +150,14 @@
   "bench_entry": 7492.490234375,
   "promise": 88.9,
   "vol_ratio": 1.47,
-  "slope": 0.25
+  "slope": 0.25,
+  "final": {
+   "ret": -25.54,
+   "ex": -19.59,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -135,7 +170,14 @@
   "bench_entry": 7492.490234375,
   "promise": 66.9,
   "vol_ratio": 0.85,
-  "slope": -1.71
+  "slope": -1.71,
+  "final": {
+   "ret": -12.96,
+   "ex": -7.01,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -148,7 +190,14 @@
   "bench_entry": 7492.490234375,
   "promise": 65.2,
   "vol_ratio": 1.09,
-  "slope": -1.17
+  "slope": -1.17,
+  "final": {
+   "ret": -13.11,
+   "ex": -7.16,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -161,7 +210,14 @@
   "bench_entry": 7492.490234375,
   "promise": 62.4,
   "vol_ratio": 1.67,
-  "slope": 2.23
+  "slope": 2.23,
+  "final": {
+   "ret": 18.62,
+   "ex": 24.57,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -174,7 +230,14 @@
   "bench_entry": 7492.490234375,
   "promise": 61.2,
   "vol_ratio": 1.09,
-  "slope": 8.22
+  "slope": 8.22,
+  "final": {
+   "ret": -0.46,
+   "ex": 5.49,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -187,7 +250,14 @@
   "bench_entry": 7492.490234375,
   "promise": 61.0,
   "vol_ratio": 2.57,
-  "slope": 1.1
+  "slope": 1.1,
+  "final": {
+   "ret": -4.59,
+   "ex": 1.36,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-11",
@@ -200,7 +270,14 @@
   "bench_entry": 7492.490234375,
   "promise": 55.9,
   "vol_ratio": 1.05,
-  "slope": 1.05
+  "slope": 1.05,
+  "final": {
+   "ret": -10.47,
+   "ex": -4.52,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-11",
@@ -253,7 +330,14 @@
   "bench_entry": 7520.93017578125,
   "promise": 55.8,
   "vol_ratio": 0.83,
-  "slope": 1.11
+  "slope": 1.11,
+  "final": {
+   "ret": -12.43,
+   "ex": -6.12,
+   "days": 20,
+   "closed": "2026-12-10",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-12",
@@ -358,7 +442,14 @@
   "bench_entry": 5450.47021484375,
   "promise": 73.7,
   "vol_ratio": 0.7,
-  "slope": 3.46
+  "slope": 3.46,
+  "final": {
+   "ret": 9.37,
+   "ex": 16.45,
+   "days": 20,
+   "closed": "2026-12-11",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-13",
@@ -371,7 +462,14 @@
   "bench_entry": 5450.47021484375,
   "promise": 56.0,
   "vol_ratio": 0.76,
-  "slope": 1.39
+  "slope": 1.39,
+  "final": {
+   "ret": -8.8,
+   "ex": -1.72,
+   "days": 20,
+   "closed": "2026-12-11",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-13",
@@ -1958,5 +2056,96 @@
   "promise": 59.9,
   "vol_ratio": 1.17,
   "slope": -2.62
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "086280.KS",
+  "name": "현대글로비스",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-11",
+  "entry": 213000.0,
+  "bench_entry": 5064.31982421875,
+  "promise": 59.3,
+  "vol_ratio": 1.27,
+  "slope": -2.72
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "326030.KS",
+  "name": "SK바이오팜",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 87200.0,
+  "bench_entry": 5064.31982421875,
+  "promise": 67.0,
+  "vol_ratio": 0.58,
+  "slope": -2.28
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "003230.KS",
+  "name": "삼양식품",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 1222000.0,
+  "bench_entry": 5064.31982421875,
+  "promise": 63.9,
+  "vol_ratio": 0.88,
+  "slope": 0.79
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "086790.KS",
+  "name": "하나금융지주",
+  "market": "kr",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 114000.0,
+  "bench_entry": 5064.31982421875,
+  "promise": 57.1,
+  "vol_ratio": 1.2,
+  "slope": -0.22
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "MSFT",
+  "name": "마이크로소프트",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-10",
+  "entry": 441.6000061035156,
+  "bench_entry": 7046.56982421875,
+  "promise": 65.9,
+  "vol_ratio": 1.01,
+  "slope": 1.52
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "PM",
+  "name": "필립모리스 인터내셔널",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-10",
+  "entry": 181.91000366210938,
+  "bench_entry": 7046.56982421875,
+  "promise": 64.9,
+  "vol_ratio": 0.91,
+  "slope": 0.23
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "TXN",
+  "name": "텍사스 인스트루먼트",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-10",
+  "entry": 269.7900085449219,
+  "bench_entry": 7046.56982421875,
+  "promise": 56.6,
+  "vol_ratio": 0.78,
+  "slope": 2.31
  }
 ]

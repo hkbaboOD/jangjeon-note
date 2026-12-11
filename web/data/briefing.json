@@ -3,11 +3,10 @@
   {
    "ticker": "^DJI",
    "name": "다우",
-   "last": 50735.171875,
-   "chg": -0.007152132478738249,
-   "date": "2026-12-09",
+   "last": 49148.58984375,
+   "chg": -3.1271837122361146,
+   "date": "2026-12-10",
    "spark": [
-    52475.1016,
     52342.5586,
     51770.3086,
     51983.9805,
@@ -36,17 +35,17 @@
     50760.7891,
     50420.6094,
     50738.8008,
-    50735.1719
+    50735.1719,
+    49148.5898
    ]
   },
   {
    "ticker": "^GSPC",
    "name": "S&P500",
-   "last": 7258.06982421875,
-   "chg": 0.013638351555922412,
-   "date": "2026-12-09",
+   "last": 7046.56982421875,
+   "chg": -2.913997868886109,
+   "date": "2026-12-10",
    "spark": [
-    7743.98,
     7720.3901,
     7580.0698,
     7541.3999,
@@ -75,17 +74,17 @@
     7297.0698,
     7222.54,
     7257.0801,
-    7258.0698
+    7258.0698,
+    7046.5698
    ]
   },
   {
    "ticker": "^IXIC",
    "name": "나스닥",
-   "last": 24063.380859375,
-   "chg": 0.15512908808190673,
-   "date": "2026-12-09",
+   "last": 23334.33984375,
+   "chg": -3.029669936595669,
+   "date": "2026-12-10",
    "spark": [
-    26549.8496,
     26184.7207,
     25437.0,
     25164.3105,
@@ -114,17 +113,17 @@
     24186.7793,
     23826.0391,
     24026.1094,
-    24063.3809
+    24063.3809,
+    23334.3398
    ]
   },
   {
    "ticker": "^SOX",
    "name": "필라델피아반도체",
-   "last": 9228.1396484375,
-   "chg": 3.2944398436768996,
-   "date": "2026-12-09",
+   "last": 8794.9501953125,
+   "chg": -4.694222992153652,
+   "date": "2026-12-10",
    "spark": [
-    11684.0,
     11518.2002,
     10688.7998,
     10328.3301,
@@ -153,17 +152,17 @@
     9362.4805,
     8991.8496,
     8933.8203,
-    9228.1396
+    9228.1396,
+    8794.9502
    ]
   },
   {
    "ticker": "^KS11",
    "name": "코스피",
-   "last": 5351.08984375,
-   "chg": 1.7147314317557338,
-   "date": "2026-12-10",
+   "last": 5064.31982421875,
+   "chg": -5.3590955843545345,
+   "date": "2026-12-11",
    "spark": [
-    5730.7402,
     5859.0801,
     5648.79,
     5683.7998,
@@ -192,17 +191,17 @@
     5223.9399,
     5328.4102,
     5260.8799,
-    5351.0898
+    5351.0898,
+    5064.3198
    ]
   },
   {
    "ticker": "^KQ11",
    "name": "코스닥",
-   "last": 733.780029296875,
-   "chg": 1.262716745429593,
-   "date": "2026-12-10",
+   "last": 707.8800048828125,
+   "chg": -3.529671479187091,
+   "date": "2026-12-11",
    "spark": [
-    724.38,
     734.36,
     704.39,
     714.95,
@@ -231,7 +230,8 @@
     707.27,
     729.53,
     724.63,
-    733.78
+    733.78,
+    707.88
    ]
   }
  ],
@@ -239,11 +239,10 @@
   {
    "ticker": "^TNX",
    "name": "미 10년물(%)",
-   "last": 4.936999797821045,
-   "chg": -1.338936582661443,
-   "date": "2026-12-09",
+   "last": 4.928999900817871,
+   "chg": -0.16203964615726374,
+   "date": "2026-12-10",
    "spark": [
-    5.045,
     4.989,
     4.929,
     4.894,
@@ -272,18 +271,18 @@
     5.022,
     5.004,
     5.004,
-    4.937
+    4.937,
+    4.929
    ],
-   "chg_bp": -6.700038909912109
+   "chg_bp": -0.7999897003173828
   },
   {
    "ticker": "^VIX",
    "name": "VIX",
-   "last": 21.489999771118164,
-   "chg": 3.6661854590656073,
-   "date": "2026-12-10",
+   "last": 25.760000228881836,
+   "chg": -1.7918388164577914,
+   "date": "2026-12-11",
    "spark": [
-    19.42,
     21.15,
     20.83,
     16.61,
@@ -312,17 +311,17 @@
     23.26,
     21.83,
     20.73,
-    21.49
+    26.23,
+    25.76
    ]
   },
   {
    "ticker": "CL=F",
    "name": "WTI",
-   "last": 82.12999725341797,
-   "chg": 0.14631766133619273,
-   "date": "2026-12-10",
+   "last": 77.2300033569336,
+   "chg": -5.713588201608999,
+   "date": "2026-12-11",
    "spark": [
-    102.0,
     104.12,
     96.46,
     96.09,
@@ -351,17 +350,17 @@
     81.59,
     82.29,
     82.01,
-    82.13
+    81.91,
+    77.23
    ]
   },
   {
    "ticker": "BZ=F",
    "name": "브렌트",
-   "last": 89.87000274658203,
-   "chg": 0.18952709489827857,
-   "date": "2026-12-10",
+   "last": 83.3499984741211,
+   "chg": -7.573743410890943,
+   "date": "2026-12-11",
    "spark": [
-    114.88,
     117.64,
     104.77,
     103.6,
@@ -390,17 +389,17 @@
     89.89,
     90.75,
     89.7,
-    89.87
+    90.18,
+    83.35
    ]
   },
   {
    "ticker": "DX-Y.NYB",
    "name": "달러인덱스",
-   "last": 104.7969970703125,
-   "chg": 0.1404639677881292,
-   "date": "2026-12-10",
+   "last": 105.08399963378906,
+   "chg": -0.5545552619574678,
+   "date": "2026-12-11",
    "spark": [
-    102.04,
     101.88,
     101.75,
     101.87,
@@ -429,17 +428,17 @@
     104.64,
     104.74,
     104.65,
-    104.797
+    105.67,
+    105.084
    ]
   },
   {
    "ticker": "KRW=X",
    "name": "원달러",
-   "last": 1321.530029296875,
-   "chg": 0.3241592016453687,
-   "date": "2026-12-10",
+   "last": 1324.1300048828125,
+   "chg": 0.5337506208477061,
+   "date": "2026-12-11",
    "spark": [
-    1337.98,
     1325.52,
     1344.8101,
     1342.9,
@@ -468,17 +467,17 @@
     1315.91,
     1311.71,
     1317.26,
-    1321.53
+    1317.1,
+    1324.13
    ]
   },
   {
    "ticker": "GC=F",
    "name": "금",
-   "last": 3786.10009765625,
-   "chg": -0.4129609913786636,
-   "date": "2026-12-10",
+   "last": 3752.60009765625,
+   "chg": 0.1815379555631269,
+   "date": "2026-12-11",
    "spark": [
-    4031.3999,
     3898.8999,
     3969.6001,
     3940.3999,
@@ -507,19 +506,20 @@
     3784.8,
     3797.1001,
     3801.8,
-    3786.1001
+    3745.8,
+    3752.6001
    ]
   }
  ],
  "breadth": {
   "us": {
-   "up": 29,
-   "down": 36,
-   "total": 65
+   "up": 5,
+   "down": 61,
+   "total": 66
   },
   "kr": {
-   "up": 24,
-   "down": 16,
+   "up": 0,
+   "down": 40,
    "total": 40
   }
  },
@@ -527,278 +527,306 @@
   "us": {
    "top": [
     {
-     "ticker": "MU",
-     "name": "마이크론",
-     "chg": 11.114784629363417
-    },
-    {
-     "ticker": "AMD",
-     "name": "AMD",
-     "chg": 4.508787243104306
-    },
-    {
-     "ticker": "INTC",
-     "name": "인텔",
-     "chg": 3.9747079016958953
-    },
-    {
-     "ticker": "GE",
-     "name": "GE 에어로스페이스",
-     "chg": 3.4089223367688826
-    },
-    {
-     "ticker": "CSCO",
-     "name": "시스코",
-     "chg": 3.042472860097023
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "ADBE",
-     "name": "어도비",
-     "chg": -5.657809241065137
-    },
-    {
-     "ticker": "CRM",
-     "name": "세일즈포스",
-     "chg": -4.695168710380237
-    },
-    {
-     "ticker": "MSFT",
-     "name": "마이크로소프트",
-     "chg": -3.9821317815666335
+     "ticker": "AVGO",
+     "name": "브로드컴",
+     "chg": 1.9881811303224195
     },
     {
      "ticker": "T",
      "name": "AT&T",
-     "chg": -2.4464809125142706
+     "chg": 0.6269565164656044
     },
     {
-     "ticker": "ASML",
-     "name": "ASML",
-     "chg": -1.529062544729598
+     "ticker": "ABBV",
+     "name": "애브비",
+     "chg": 0.5145091431829618
+    },
+    {
+     "ticker": "MCD",
+     "name": "맥도날드",
+     "chg": 0.36132468131668816
+    },
+    {
+     "ticker": "NOC",
+     "name": "노스럽그러먼",
+     "chg": 0.3215992527239253
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "AMAT",
+     "name": "어플라이드 머티어리얼즈",
+     "chg": -8.920797628620058
+    },
+    {
+     "ticker": "CAT",
+     "name": "캐터필러",
+     "chg": -7.770449543300694
+    },
+    {
+     "ticker": "INTC",
+     "name": "인텔",
+     "chg": -7.419635993694184
+    },
+    {
+     "ticker": "LRCX",
+     "name": "램리서치",
+     "chg": -7.224079916196047
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "chg": -6.943015524201512
     }
    ]
   },
   "kr": {
    "top": [
     {
-     "ticker": "018260.KS",
-     "name": "삼성에스디에스",
-     "chg": 5.755395683453246
+     "ticker": "009540.KS",
+     "name": "HD한국조선해양",
+     "chg": -0.39447731755424265
     },
     {
-     "ticker": "066570.KS",
-     "name": "LG전자",
-     "chg": 4.026845637583887
+     "ticker": "064350.KS",
+     "name": "현대로템",
+     "chg": -0.7320644216691097
     },
     {
-     "ticker": "000660.KS",
-     "name": "SK하이닉스",
-     "chg": 3.173311635476006
+     "ticker": "000270.KS",
+     "name": "기아",
+     "chg": -0.8146639511201648
     },
     {
-     "ticker": "009150.KS",
-     "name": "삼성전기",
-     "chg": 2.9567053854276715
+     "ticker": "207940.KS",
+     "name": "삼성바이오로직스",
+     "chg": -0.8904109589041087
     },
     {
-     "ticker": "035720.KS",
-     "name": "카카오",
-     "chg": 2.564102564102555
+     "ticker": "033780.KS",
+     "name": "KT&G",
+     "chg": -0.9535160905840279
     }
    ],
    "bottom": [
     {
-     "ticker": "316140.KS",
-     "name": "우리금융지주",
-     "chg": -2.391629297458897
+     "ticker": "086790.KS",
+     "name": "하나금융지주",
+     "chg": -9.16334661354582
+    },
+    {
+     "ticker": "009150.KS",
+     "name": "삼성전기",
+     "chg": -8.20512820512821
+    },
+    {
+     "ticker": "000660.KS",
+     "name": "SK하이닉스",
+     "chg": -8.123028391167198
+    },
+    {
+     "ticker": "032830.KS",
+     "name": "삼성생명",
+     "chg": -6.951871657754005
     },
     {
      "ticker": "055550.KS",
      "name": "신한지주",
-     "chg": -1.2944983818770184
-    },
-    {
-     "ticker": "047810.KS",
-     "name": "한국항공우주",
-     "chg": -1.1194029850746245
-    },
-    {
-     "ticker": "086790.KS",
-     "name": "하나금융지주",
-     "chg": -0.9471191791633804
-    },
-    {
-     "ticker": "003550.KS",
-     "name": "LG",
-     "chg": -0.829493087557609
+     "chg": -6.775956284153006
     }
    ]
   }
  },
  "points": [
-  "미 증시 보합: S&P500 +0.01%, 나스닥 +0.16%",
-  "반도체 강세(SOX +3.29%)",
-  "미 10년물 금리 -7bp 하락"
+  "미 증시 약세: S&P500 -2.91%, 나스닥 -3.03%",
+  "반도체 약세(SOX -4.69%)",
+  "유가 급변(WTI -5.7%)"
  ],
  "outlook": [
-  "반도체 대형주 중심 강세 출발 기대",
-  "금리 하락은 성장주·기술주에 우호적"
+  "삼성전자·SK하이닉스 약세 출발 가능성. 코스피에서 반도체 비중이 커서 지수도 영향을 받음",
+  "유가 하락: 항공·화학 수혜, 정유 부담"
  ],
  "diagnosis": [
   {
+   "ticker": "005930.KS",
+   "name": "삼성전자",
+   "chg_1d": -5.885500267522737,
+   "type": "수급·심리성",
+   "evidence": [
+    "평균 목표가 -0.7%",
+    "선행 EPS 추정치 -0.4%",
+    "투자의견 평균 1.36→1.36 (낮을수록 매수)",
+    "이익 추정치·목표가는 그대로인데 가격만 하락(밸류에이션 저평가 구간)"
+   ]
+  },
+  {
+   "ticker": "000660.KS",
+   "name": "SK하이닉스",
+   "chg_1d": -8.123028391167198,
+   "type": "수급·심리성",
+   "evidence": [
+    "평균 목표가 -1.1%",
+    "선행 EPS 추정치 -0.4%",
+    "투자의견 평균 1.34→1.34 (낮을수록 매수)",
+    "이익 추정치·목표가는 그대로인데 가격만 하락(밸류에이션 저평가 구간)"
+   ]
+  },
+  {
    "ticker": "NVDA",
    "name": "엔비디아",
-   "chg_1d": 2.2793829508354735,
+   "chg_1d": -5.45852072699935,
+   "type": "수급·심리성",
+   "evidence": [
+    "평균 목표가 -1.7%",
+    "선행 EPS 추정치 -0.1%",
+    "투자의견 평균 1.67→1.66 (낮을수록 매수)",
+    "이익 추정치·목표가는 그대로인데 가격만 하락(밸류에이션 저평가 구간)"
+   ]
+  },
+  {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "chg_1d": -5.028844354180895,
    "type": "수급·심리성",
    "evidence": [
     "평균 목표가 +0.0%",
-    "선행 EPS 추정치 +0.4%",
-    "투자의견 평균 1.67→1.67 (낮을수록 매수)",
+    "선행 EPS 추정치 -0.0%",
     "이익 추정치·목표가는 그대로인데 가격만 하락(밸류에이션 저평가 구간)"
    ]
   }
  ],
  "news": [
   {
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "publisher": "Benzinga Prediction Markets",
-   "time": "2026-12-10T06:17:45Z"
+   "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html",
+   "publisher": "Benzinga",
+   "time": "2026-12-11T04:30:05Z"
   },
   {
-   "title": "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
-   "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-6b-outflows-hit-spdr-etfs?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-   "publisher": "etf.com",
-   "time": "2026-12-09T23:42:41Z"
+   "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua",
+   "publisher": "Stocktwits",
+   "time": "2026-12-11T00:12:25Z"
   },
   {
-   "title": "Was JEPI's Calm 2022 Worth About $242,000?",
-   "link": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09",
+   "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+   "link": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-10T22:07:02Z"
+  },
+  {
+   "title": "Two Years From Retirement, He Rolls $500,000 of His 401(k) Into Farmland to Ride Out the Next Stock Slump. The Fund Locks Up Every Dollar for 10 Years",
+   "link": "https://247wallst.com/personal-finance/2026/12/10/two-years-from-retirement-he-rolls-500000-of-his-401k-into-farmland-to-ride-out-the-next-stock-slump-the-fund-locks-up-every-dollar-for-10-years/",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-10T21:40:28Z"
+  },
+  {
+   "title": "A Government Shutdown Could Start Friday Night. Here’s What It Means for Your Stocks",
+   "link": "https://247wallst.com/investing/2026/12/10/a-government-shutdown-could-start-friday-night-heres-what-it-means-for-your-stocks/",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-10T19:43:47Z"
+  },
+  {
+   "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
+   "link": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-10T19:06:48Z"
+  },
+  {
+   "title": "Lump Sum Vs. Dollar Cost Averaging: What History Says",
+   "link": "https://www.trefis.com/stock/spy/articles/633804/lump-sum-vs-dollar-cost-averaging-what-history-says/2026-12-10",
    "publisher": "Trefis",
-   "time": "2026-12-09T21:15:13Z"
+   "time": "2026-12-10T18:51:09Z"
   },
   {
-   "title": "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
-   "link": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/",
+   "title": "ADP Has Raised Its Dividend for 52 Straight Years. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+   "link": "https://247wallst.com/investing/2026/12/10/adp-has-raised-its-dividend-for-52-straight-years-heres-what-1000-invested-10-years-ago-is-worth-today/",
    "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T19:27:16Z"
+   "time": "2026-12-10T18:17:45Z"
   },
   {
-   "title": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
-   "link": "https://247wallst.com/investing/2026/12/09/warren-buffett-never-touched-his-american-express-stock-since-1995-heres-what-10000-invested-25-years-ago-is-worth-today/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T18:56:01Z"
+   "title": "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html",
+   "publisher": "Benzinga",
+   "time": "2026-12-11T04:33:33Z"
   },
   {
-   "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
-   "link": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T17:07:03Z"
+   "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
+   "link": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/",
+   "publisher": "Motley Fool",
+   "time": "2026-12-11T01:35:16Z"
   },
   {
-   "title": "Trump Tells the Fed “There Is No Inflation” Before Expected Rate Hike",
-   "link": "https://247wallst.com/investing/2026/12/09/trump-tells-the-fed-there-is-no-inflation-before-expected-rate-hike/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T16:27:01Z"
+   "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.",
+   "link": "https://www.fool.com/investing/2026/12/10/invesco-qqq-is-set-to-add-anthropic-on-dec-21-i-don-t-think-that-s-a-reason-to-buy-the-fund/",
+   "publisher": "Motley Fool",
+   "time": "2026-12-11T00:58:02Z"
   },
   {
-   "title": "Copart Stock Is 29% Off Its High at Under 20 Times Earnings. Jim Cramer Says Hold On",
-   "link": "https://247wallst.com/investing/2026/12/09/copart-stock-is-29-off-its-high-at-under-20-times-earnings-jim-cramer-says-hold-on/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T15:47:05Z"
-  },
-  {
-   "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/?src=A00220&yptr=yahoo",
-   "publisher": "Investor's Business Daily",
-   "time": "2026-12-09T21:40:46Z"
-  },
-  {
-   "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
+   "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html",
    "publisher": "MT Newswires",
-   "time": "2026-12-09T18:09:18Z"
-  },
-  {
-   "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
-   "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T15:44:07Z"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/",
-   "publisher": "24/7 Wall St.",
-   "time": "2026-12-09T15:18:47Z"
+   "time": "2026-12-10T18:16:35Z"
   }
  ],
  "ai_summary": null,
  "news_kr": [
   {
-   "title": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 |",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRSWJqcFYxRjJYbUMwbkNFNm92UEw4Vld3UEVnQnlCOTN4T3NjbHhmVVNWTTVIcnJZVkNLSnB4X0lWR1FaZmNSTFlzcm9IcVo3UHAxN3NfVzdOUExlbDFuVWxsdU9nb0ZHNnZTZnRJcE9qQ0Ra?oc=5",
-   "publisher": "연합인포맥스",
-   "time": "2026-12-10T07:18:05+00:00"
+   "title": "올해 외국인 증권투자자금 234조원 순유출…국내 증시도 급락",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BX0FzUEhST1JPdmMzVmUxdFMxeE9ldDdUeFg1amZ0cTY2cFBURFFqWi1VUDNzWHlCQXowQmZFd09wY0tyNTJneGp0TG9XbUZ0RWxnZFVyNUNwMnp6V0M1cmZTODQ5TV9jTnNNR3NHY3hvUQ?oc=5",
+   "publisher": "오피니언뉴스",
+   "time": "2026-12-11T08:20:00+00:00"
   },
   {
-   "title": "[증시 레이더] 코스피 1.71% 상승⋯美 반도체주 강세에 5,350선 회복",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjV0xFNUFGTGd1UHpTWnQ5WmNNT1p6c0Y5QWZrX3dpUHlXMjFzb25lZk1CNjNnRGI0OUJRZkhqaC1meVM1Zi1GRVg2bkFlNUdUSVZkR0hkYnBTWVFmLUFn?oc=5",
-   "publisher": "포커스온경제",
-   "time": "2026-12-10T06:54:27+00:00"
+   "title": "AI 투자 불안에 '검은 금요일' 맞은 국내 증시…코스피 5100선 붕괴",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByVG0zdktVeFRiMU5rcVBreklSZFR1aGRhMDl2ZUdjSVV5SjBJRVEtM19yaEtHdVJOQWYtLVZuXzFlejZ0OTFLRllPNV90RWJKY21wVDZ5TnZiN3Q2RlRvd1JIQmpWOXQxUGc?oc=5",
+   "publisher": "www.hidomin.com",
+   "time": "2026-12-11T07:20:58+00:00"
   },
   {
-   "title": "코스피, 장 내내 강세...코스닥, 다시 상승 전환",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMSzh1cXFoTG12aHJPQ3dBbjV0WFkxWC1rTFRPLTBPeE84YXR0czhuNndLRGxvVU5Ld2Y3XzFWeUtYbmE2aFRfbjJ4d0FYR2FJTFJGQzY1c2pKU0xXdjBFNHlIT1oyVjZPZnBQM1NmZw?oc=5",
-   "publisher": "YTN",
-   "time": "2026-12-10T05:32:00+00:00"
-  },
-  {
-   "title": "국내 증시, 코스피와 코스닥의 동반 상승으로 거래 마감",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNTd6MGtRelNZVXZTLTkwUVRHblJEaDNMMlM3U05Jc3VacW9WRkRrbEtDQzhYU2xTZzRNR0I4bUNpdkxNTWFsZy1BR1ZGajFkY2FleUFMelRoQUxOLTJwM09rUDUySW5G?oc=5",
-   "publisher": "정경시사 FOCUS",
-   "time": "2026-12-10T07:30:10+00:00"
-  },
-  {
-   "title": "'FOMC 파도' 넘었지만 … 美물가·외국인 귀환은 숙제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RcllFZEFCQXBHVDY3Yk9md00wb3BTbWhtYVZQWDhNTTE5X3JNMG9yNmJNSWlZRXVMbDVEZFNkd3M1MmJWS0lLWVBPZEx3MTFBT0E?oc=5",
+   "title": "코스피, 또 '검은 금요일'…미국발 불안에 업종 불문 하락(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZWlNsaDEzU3U2ZXpBQTBnZFo3YTRBTlJ5R1NRWXV6aTd0ODdpMENabjI4MllHeVIwRUtCazc0OWw1QVF2QmQ1R2hiUEVNcVY0R0E?oc=5",
    "publisher": "매일경제 마켓",
-   "time": "2026-12-10T08:37:47+00:00"
+   "time": "2026-12-11T07:07:01+00:00"
   },
   {
-   "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZVNTaVRfVnhwYmpNQk80bFJSX1pqMl9Wc1BQREFRLWlyUV9uUl9KUVZpY2hkYXJVZndIdXAxWG9aQnNjV0pUTXlGdXoyNHFrempYb2JnZlc3N0hJb2l3dTVIZmJSX2NUYTAwXzktV0Q3TG9R?oc=5",
-   "publisher": "연합뉴스 한민족센터",
-   "time": "2026-12-10T08:34:36+00:00"
+   "title": "코스피 75% 뛰어도 가계 돈은 국내 증시 외면 … \"세금이 길 막아\"",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZeV9Rd0dJLTF5c0ExUmJUaXN1ZEtNdUhvUFA1a1J0OE5zSThfYUduYVBzQjNNSXdEbGc1OW1ZZzNVVUFLdTM5a2hrZVJ5Um5aeVQycHkyRWl5ZWlpOF9SM050eVVDX2xnaWFDa1lvX3hCc2VJcXNrTFFvZ9IBgAFBVV95cUxNVDE4ekh4aXdRcVpiVmtuaU1UUXI1aVVOcHU3cURwaElWNF9XSVREaXR0UEt5VTdJbFctWEtsbkdVNS16YU1TN1lHZG93ZkVWQTJkWHFpV0dINHJtTmZQa2NxWmNyNVlNeW5hOG12VHV0Z0ItdDZNczUyQW1LaldUZg?oc=5",
+   "publisher": "뉴데일리 경제",
+   "time": "2026-12-11T06:31:41+00:00"
   },
   {
-   "title": "국내 증시 1% 내외 상승세 '코스피 외국인 7거래일 만에 사자'",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTDMteER4aXA2QXhIUGhmT1gydjdPYW9qLTlhVXdJZS1SMjZhWmJrR0x3Q1ZmOFcwbWNPUDRFdzE5VV9uQzVDVGtFRTdBS0Q4dXV1cGJMbTBXSVVCTkNySlBXSG1SdWdVZzBHbA?oc=5",
-   "publisher": "베이비타임즈",
-   "time": "2026-12-10T02:23:38+00:00"
+   "title": "[증시-마감] 美CPI 충격에 코스피 '와르르' 5%대 급락…2주래 최저",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmQ1VucWFXNkFDQkpfS1hCU2RoWlE2MWNqMlJOWEZRdmp5QXpKamxjYkJ5RGh2M0Q3T28xbm5SbkNlQW01ZkpmSGM4Q1NGa1dxNExjUUk4RG9tS3dZVVdTb3p3SW1fX2gzbkpWRk1Yd3k?oc=5",
+   "publisher": "연합인포맥스",
+   "time": "2026-12-11T07:06:55+00:00"
   },
   {
-   "title": "오늘의 국내 증시",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSZTFJcllrczNJSFdFTzN6YmVLcnNFQ05PWXhhUWdYblJOYlRLbjMzZVk3MU1UdzNmVjlsZ2p5LVExdDJhMS1xZ2lRN3BIMTJJUXY2bjY2MmU2V0dD?oc=5",
-   "publisher": "뉴스핌",
-   "time": "2026-12-10T00:33:00+00:00"
+   "title": "코스피 또 5%대 폭락…5000대로 밀려 2주만에 최저치",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OcllaUURJS2xhdTluMzh5UUdsMk1kMDEzdHR5YXFVSnpSTVNLdV9LLS1nWWQ5eUIxVkZ5QnZQUFlxVjc5TFpBMUtwWl9GeHQzMk13MlpscmlTcTZ4R1ljRVlTSzV4YnNk?oc=5",
+   "publisher": "강원도민일보",
+   "time": "2026-12-11T07:38:53+00:00"
+  },
+  {
+   "title": "[증시 레이더] 코스피 5.36% 급락⋯美 긴축·AI 자금난에 아시아 '검은 금요일'",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ldGR2MU5hVzMtSWk2Y0NZVm1LdE9GSFdEbmVQaE5fMmhJc2I2RGFlbVNvVWFfUEJrRWtRWDR5c2dDdjdVbExab01LaHAwak9KY1gwenZnU29wMDVWVVI0?oc=5",
+   "publisher": "포커스온경제",
+   "time": "2026-12-11T06:57:19+00:00"
+  },
+  {
+   "title": "12월 11일(금) 오후 브리핑(국내 증시)",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0RkczFJOTIxekVfT0puQV9CMWZBS2xDRUlnZVJTNmZPU2dNTXFNZkhxb3AtTFVWNzBSejh1SnExUUloOXFlSUo5bkxMbF9DRVF4SWlXYzE0a1ZPYnJGNG9DRW80TVNfekxLLU0zOXNxUlhrMWNTM3gyTkRxREx4UXl3?oc=5",
+   "publisher": "데일리바이트",
+   "time": "2026-12-11T08:31:05+00:00"
   }
  ],
- "earnings": [
-  {
-   "ticker": "COST",
-   "name": "코스트코",
-   "date": "2026-12-10",
-   "in_days": 0
-  }
- ],
+ "earnings": [],
  "geo": [
-  "북한·한반도: 48시간 기사 67건(평소 21건의 3.2배), 도발. 5일 가격 변화 원달러 -0.3%. 방산에 유리, 국내 상장주에 부담",
-  "관세·무역분쟁: 48시간 기사 55건(평소 26건의 2.2배), 무역 긴장. 5일 가격 변화 S&P500 -1.9%, 원달러 -0.3%. 경기 방어에 유리, 관세 민감·수출주·중국 노출에 부담",
-  "대만 해협: 48시간 기사 8건(평소 7건의 1.1배), 긴장 고조. 5일 가격 변화 반도체지수 -4.1%, VIX +16.4%. 방산에 유리, 반도체·중국 노출·AI 인프라에 부담",
-  "중동 정세: 48시간 기사 46건(평소 24건의 1.9배), 방향 혼재. 5일 가격 변화 WTI -2.6%, 금 +0.4%"
+  "북한·한반도: 48시간 기사 74건(평소 21건의 3.5배), 도발. 5일 가격 변화 원달러 +0.6%. 방산에 유리, 국내 상장주에 부담",
+  "중동 정세: 48시간 기사 44건(평소 25건의 1.8배), 긴장 완화. 5일 가격 변화 WTI -7.1%, 금 -0.8%. 유가 원가 부담주·국내 상장주에 유리, 정유·에너지·방산·해운·조선에 부담",
+  "미중 갈등·수출규제: 48시간 기사 15건(평소 10건의 1.5배), 갈등 완화. 5일 가격 변화 반도체지수 -12.1%. 중국 노출·반도체·관세 민감에 유리, 방산에 부담",
+  "관세·무역분쟁: 48시간 기사 58건(평소 26건의 2.3배), 방향 혼재. 5일 가격 변화 S&P500 -4.8%, 원달러 +0.6%"
  ],
- "date": "2026-12-10",
- "generated": "2026-12-10T18:56+09:00"
+ "date": "2026-12-11",
+ "generated": "2026-12-11T20:06+09:00"
 }
