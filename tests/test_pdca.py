@@ -72,6 +72,30 @@ def test_same_price_pick_is_not_recorded_twice(tmp_path, monkeypatch):
     assert len(items) == 2 and items[-1]["date"] == today and items[-1]["entry"] == 103.0
 
 
+def test_same_bar_pick_with_adjusted_price_is_not_recorded_twice(tmp_path, monkeypatch):
+    """2026-12-12 점검: 토요일 실행(12/5)과 월요일 장 전 실행(12/7)이 같은 금요일 봉(asof 12/4)으로 같은 추천을 남겼는데
+    진입가가 야후 종가 보정으로 소수점만 달라(727.1065 vs 727.08) 중복 기록 → 같은 손절이 두 번 채점됨."""
+    import pandas as pd
+    monkeypatch.setattr(common, "DATA_DIR", tmp_path)
+    today = common.now_kst().strftime("%Y-%m-%d")
+    prev = {"date": "2026-12-05", "horizon": "daily", "ticker": "MU", "name": "마이크론", "entry": 727.1065,
+            "score": 80, "setup": "x", "bench": "^GSPC", "bench_entry": 7000.0,
+            "plan": {"horizon": "daily", "hold": 5, "asof": "2026-12-04", "action": "skip", "reason": "x"}}
+    (tmp_path / "track.json").write_text(json.dumps({"items": [prev]}))
+    pk = lambda px: {"daily": {"generated": today, "all": [{"ticker": "MU", "name": "마이크론", "price": px,  # noqa: E731
+                                                            "score": 81, "setup_label": "x",
+                                                            "plan": {"action": "skip", "reason": "x"}}]}}
+    idx = pd.to_datetime(["2026-12-03", "2026-12-04"])
+    bars = pd.DataFrame({"Open": [1.0, 1.0], "High": [1.0, 1.0], "Low": [1.0, 1.0], "Close": [1.0, 1.0]}, index=idx)
+    R._update_track_record(pk(727.08), {"MU": 727.08, "^GSPC": 7001.0}, {"MU": bars})   # 같은 봉(12/4) → 건너뜀
+    assert len(json.loads((tmp_path / "track.json").read_text())["items"]) == 1
+    nxt = pd.concat([bars, pd.DataFrame({"Open": [1.0], "High": [1.0], "Low": [1.0], "Close": [1.0]},
+                                        index=pd.to_datetime(["2026-12-07"]))])
+    R._update_track_record(pk(700.0), {"MU": 700.0, "^GSPC": 6990.0}, {"MU": nxt})      # 새 봉(12/7) → 기록
+    items = json.loads((tmp_path / "track.json").read_text())["items"]
+    assert len(items) == 2 and items[-1]["entry"] == 700.0
+
+
 def test_run_divtest_records_meta_time(tmp_path, monkeypatch):
     """2026-12-05 점검: 토요일 백테스트 안에서 돈 배당 백테스트 시각이 meta.divtest에 남지 않아 11/23에 멈춰 보임."""
     monkeypatch.setattr(common, "DATA_DIR", tmp_path)

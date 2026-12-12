@@ -97,8 +97,12 @@ def _update_track_record(picks_all: dict, prices: dict, hist: dict | None = None
     # 같은 종목·기간의 직전 추천과 진입가·지수 진입가가 모두 같으면(토요일 코드 반영 실행 → 월요일 장 전 실행 등)
     # 새 정보가 없는 같은 예측이므로 다시 기록하지 않음 → 확정 승률이 중복으로 부풀거나 깎이지 않게
     last_px = {}
+    seen_asof = set()  # 2026-12-12: (기간, 종목, 분석에 쓴 마지막 봉) — forward 스냅샷(pxd)과 같은 기준으로 중복 차단
     for i in hist["items"]:
         last_px[(i["horizon"], i["ticker"])] = (i.get("entry"), i.get("bench_entry"))
+        a = (i.get("plan") or {}).get("asof")
+        if a:
+            seen_asof.add((i["horizon"], i["ticker"], a))
     for h, block in picks_all.items():
         if block.get("generated", "")[:10] != today:
             continue
@@ -110,11 +114,19 @@ def _update_track_record(picks_all: dict, prices: dict, hist: dict | None = None
             if key not in have and p.get("price"):
                 hp = (ohlc or {}).get(p["ticker"])
                 asof = hp.index[-1].strftime("%Y-%m-%d") if hp is not None and len(hp) else None
+                # 진입가가 소수점만 달라도(야후 종가 보정) 같은 봉으로 분석한 같은 예측이면 다시 기록하지 않음
+                # (토요일 전체 실행 → 월요일 장 전 실행이 금요일 봉으로 같은 추천을 두 번 남기던 문제)
+                if asof and (h, p["ticker"], asof) in seen_asof:
+                    continue
+                if asof:
+                    seen_asof.add((h, p["ticker"], asof))
                 hist["items"].append({"date": today, "horizon": h, "ticker": p["ticker"], "name": p["name"],
                                       "entry": p["price"], "score": p["score"], "setup": p.get("setup_label"),
                                       "bench": b, "bench_entry": prices.get(b),
                                       "plan": p.get("plan") or trade_mod.plan(p.get("techx"), p["price"], h,
                                                                               bool(p.get("relaxed")), p.get("stage40"), asof)})
+                if p.get("plan_ch"):
+                    hist["items"][-1]["plan_ch"] = p["plan_ch"]
     for i in hist["items"]:
         px = prices.get(i["ticker"])
         if px:
@@ -323,8 +335,11 @@ def run(job: str, demo: bool):
         for m in ("all", "us", "kr"):  # 내 매매 판단(지금 매수/기다렸다 매수/보류) — 추천 시점 자료만 사용
             for p in picks[h][m]:
                 hp = hist.get(p["ticker"])
-                p["plan"] = trade_mod.plan(p.get("techx"), p.get("price"), h, bool(p.get("relaxed")), p.get("stage40"),
-                                           hp.index[-1].strftime("%Y-%m-%d") if hp is not None and len(hp) else None)
+                asof_p = hp.index[-1].strftime("%Y-%m-%d") if hp is not None and len(hp) else None
+                p["plan"] = trade_mod.plan(p.get("techx"), p.get("price"), h, bool(p.get("relaxed")), p.get("stage40"), asof_p)
+                # 2026-12-12: 도전자 규칙(손절폭 최소 2×ATR)을 실전에서도 '그림자'로 기록·채점(화면 판단·승률에는 안 씀)
+                p["plan_ch"] = trade_mod.plan(p.get("techx"), p.get("price"), h, bool(p.get("relaxed")), p.get("stage40"),
+                                              asof_p, min_stop_atr=trade_mod.CHALLENGER_STOP_ATR)
     for blk in picks.values():  # 정세 영향·한국어 링크는 매일 최신으로 덧붙임
         for m in ("all", "us", "kr"):
             for p in blk.get(m, []):

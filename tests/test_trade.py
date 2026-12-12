@@ -180,3 +180,23 @@ def test_gap_exit_bench_compared_to_previous_close():
     assert r["why"] == "손절(갭 하락)" and r["days"] == 1
     # 시가에 사고 판 거래에 그날 지수 하락분이 초과수익으로 붙지 않아야 함
     assert abs(r["ex"] - r["ret"]) < 1e-9
+
+
+def test_shadow_challenger_scored_separately():
+    """2026-12-12: 도전자(손절폭 최소 2×ATR) 그림자 계획을 실전에서도 채점 — 실전 판단(trade)은 그대로.
+    예) 12/3 마이크론: 손절 7.6% 지점이 장중에 깨진 뒤 반등 — 손절이 넓었으면 결과가 달랐는지 실전 표본으로 확인."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    t = tx(stop=99.0, res=((110.0, "스윙 고점"),))
+    t["values"]["atr_pct"] = 2.0
+    df = bars([(100, 100.5, 99.5, 100), (100, 101, 97.5, 100), (100, 111, 99.5, 110)], start="2026-03-02")
+    item = {"date": "2026-03-02", "horizon": "daily", "ticker": "AAA", "entry": 100.0,
+            "plan": trade.plan(t, 100.0, "daily", asof="2026-03-01"),
+            "plan_ch": trade.plan(t, 100.0, "daily", asof="2026-03-01", min_stop_atr=2.0)}
+    mk = lambda x: "us"  # noqa: E731
+    trade.score_items([item], {"AAA": df}, datetime(2026, 3, 6, 12, 0, tzinfo=ZoneInfo("Asia/Seoul")), mk)
+    assert item["trade"]["why"].startswith("손절")          # 실전: 99에서 손절
+    assert item["trade_ch"]["why"] == "목표가"              # 도전자: 96 손절은 안 닿고 110 목표가
+    s = trade.summarize([item])["daily"]["challenger"]
+    assert s["shadow"]["closed"] == 1 and s["shadow"]["win_rate"] == 100.0
+    assert s["current"]["win_rate"] == 0.0 and "2×ATR" in s["text"]

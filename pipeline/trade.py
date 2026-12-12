@@ -242,7 +242,29 @@ def score_items(items: list[dict], ohlc: dict, now, market_of) -> int:
         b = complete_bars(ohlc.get(i.get("bench")), mk, now)
         i["trade"] = simulate(pl, df, start, mk, b["Close"] if b is not None and len(b) else None)
         k += 1
+    score_shadow(items, ohlc, now, market_of)
     return k
+
+
+def score_shadow(items: list[dict], ohlc: dict, now, market_of) -> None:
+    """도전자 규칙 그림자 계획(plan_ch)을 같은 방식으로 채점 → trade_ch. 실전 판단·승률(trade)에는 영향 없음."""
+    for i in items:
+        pl = i.get("plan_ch")
+        if not pl or (i.get("trade_ch") or {}).get("status") in ("closed", "unfilled", "skipped", "data_mismatch"):
+            continue
+        if pl.get("action") == "skip":
+            i["trade_ch"] = {"status": "skipped"}
+            continue
+        if (i.get("trade") or {}).get("status") == "data_mismatch":
+            i["trade_ch"] = {"status": "data_mismatch"}
+            continue
+        mk = market_of(i["ticker"])
+        df = complete_bars(ohlc.get(i["ticker"]), mk, now)
+        if df is None or not len(df):
+            continue
+        start = entry_pos(df, pl.get("asof"), i["date"], i.get("entry"))
+        b = complete_bars(ohlc.get(i.get("bench")), mk, now)
+        i["trade_ch"] = simulate(pl, df, start, mk, b["Close"] if b is not None and len(b) else None)
 
 
 def summarize(items: list[dict]) -> dict:
@@ -290,6 +312,20 @@ def summarize(items: list[dict]) -> dict:
                 fex = [f["ex"] for f in fs if f.get("ex") is not None]
                 blk[key] = {"n": len(fs), "win_rate": round(float(np.mean([f["win"] for f in fs]) * 100), 1),
                             "avg_ex": round(float(np.mean(fex)), 2) if fex else None}
+        # 도전자(손절폭 최소 2×ATR) 그림자 채점 — 그림자 계획이 있는 추천끼리 현재 규칙과 비교
+        sh = [i for i in its if i.get("plan_ch")]
+        if sh:
+            def _blk(trs, acts_):
+                cl = [t for t in trs if (t or {}).get("status") == "closed"]
+                d = {"plans": len(acts_), "skip": acts_.count("skip"), "closed": len(cl)}
+                if cl:
+                    d.update({"win_rate": round(float(np.mean([t["win"] for t in cl]) * 100), 1),
+                              "avg_ret": round(float(np.mean([t["ret"] for t in cl])), 2),
+                              "by_exit": {k: sum(t["why"].startswith(k) for t in cl) for k in ("목표가", "손절", "보유 기간")}})
+                return d
+            blk["challenger"] = {"text": CHALLENGER_TEXT,
+                                 "shadow": _blk([i.get("trade_ch") for i in sh], [i["plan_ch"]["action"] for i in sh]),
+                                 "current": _blk([i.get("trade") for i in sh], [i["plan"]["action"] for i in sh])}
         out[hz] = blk
     return out
 
