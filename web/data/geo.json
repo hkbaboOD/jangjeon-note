@@ -1,23 +1,23 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "themes": [
   {
    "key": "nk",
    "label": "북한·한반도",
-   "n": 74,
+   "n": 57,
    "base": 21.0,
-   "ratio": 3.52,
+   "ratio": 2.71,
    "level": "매우 높음",
    "heat": 1.0,
    "tone": 1.0,
-   "esc_n": 72,
+   "esc_n": 56,
    "de_n": 0,
-   "confirm": 0.39,
+   "confirm": 0.48,
    "moves": {
-    "KRW=X": 0.59
+    "KRW=X": 0.72
    },
-   "direction": 0.82,
-   "intensity": 0.818,
+   "direction": 0.84,
+   "intensity": 0.845,
    "stance": "도발",
    "up": [
     "방산"
@@ -33,37 +33,179 @@
      "time": "2026-12-10T11:59:19+00:00"
     },
     {
-     "title": "북한, 연이틀 단거리 탄도미사일 발사…\"900㎞ 이상 비행\"",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNWjYxNklDMUwyYmxOei05NHpSOG9vTE9FLTNHN00yR3MxcnRlbGRvOG5NWmlPblhUekJHWlpiajBnRkxPMXZxN2JJbHpGcmtXc0VjczIxdkk1NkFQcTFzUS1DTlJYVEE?oc=5",
-     "publisher": "연합뉴스TV",
-     "time": "2026-12-10T21:01:00+00:00"
+     "title": "북한, 연이틀 탄도미사일 도발…이번엔 극초음속 미사일 쐈다",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDZFpXY0h2ZTVraXBkQkZZQWF1RUlwSUR4eFc3NlI1WERjMVQzLXhadGlVYnZyREJiSG9ldDJvR1l2MXlndmQ3ZjRscWRYTUJ1TUd5d3h3?oc=5",
+     "publisher": "중앙일보",
+     "time": "2026-12-10T11:01:41+00:00"
     },
     {
-     "title": "한미 비핵화 협의에 北 김여정·외무성 총출동해 반발… 미사일 도발엔 '침묵'",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcnFJdDA3emd4QU1xYm1neXNoZ09QeEhkUWhXZEdXanZIUzJjTjRoVmNxQmFjWU9JTDZya3FISkJXZ2ttb0FBTzVUWVI0NGN4cmE1ZDVjeGRUNUk1UUFOZXM0LWY2VmhOckhvaExEQU9QeUXSAXNBVV95cUxNTXJxSXQwN3pneEFNcWJtZ3lzaGdPUHhIZFFoV2RHV2p2SFMyY040aFZjcUJhY1lPSUw2cmtxSEpCV2drbW9BQU81VFlSNDRjeHJhNWQ1Y3hkVDVJNVFBTmVzNC1mNlZoTnJIb2hMREFPUHlF?oc=5",
-     "publisher": "한국일보",
-     "time": "2026-12-11T07:06:00+00:00"
+     "title": "북한, 어제 이어 동해상으로 탄도미사일 발사…군 “900km 이상 비행”",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XZjhTVzN6eFBIckdFWFNOak42TE5mNGNRT2s2Qk5mNHNEN0xna1R4SmdaS1V6Znh1cmFITGQ4UmhqVHF3SWVGN2lpeDBFZnlwZWJXOHc5WmFYWW8?oc=5",
+     "publisher": "KBS 뉴스",
+     "time": "2026-12-10T11:10:10+00:00"
+    }
+   ]
+  },
+  {
+   "key": "russia",
+   "label": "러시아·우크라이나",
+   "n": 29,
+   "base": 9.0,
+   "ratio": 3.22,
+   "level": "매우 높음",
+   "heat": 1.0,
+   "tone": -0.93,
+   "esc_n": 1,
+   "de_n": 27,
+   "confirm": -0.63,
+   "moves": {
+    "BZ=F": -9.7,
+    "GC=F": -0.79
+   },
+   "direction": -0.84,
+   "intensity": -0.841,
+   "stance": "휴전 기대",
+   "up": [
+    "유가 원가 부담주"
+   ],
+   "down": [
+    "방산",
+    "정유·에너지"
+   ],
+   "headlines": [
+    {
+     "title": "트럼프, \"러시아-우크라이나 연말연초 두 차례 휴전에 푸틴 동의\"",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNb0VhenBEOWM3NEFjV0tvdE45YU9tR3RYRVBNcGpnalBPdUwzMjV2TUpWM1k1X3BHYklVYW1oVHJUblczdjlkYlZOZzRxQmZaZkF1WDJvUzFZZUI4eTA5TlRaTndKbGVOdXNj?oc=5",
+     "publisher": "news.bbsi.co.kr",
+     "time": "2026-12-12T01:18:49+00:00"
+    },
+    {
+     "title": "미 중재로 우크라전 역대 최대 포로 교환…연말·정교회 성탄절 일시 휴전도 추진",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0Q0pkQVo4RmhkdzV1c0hxWTh5NkQ5cDVfdWNzMGVLamk0cmpzVUdmbzlpUHk3UEhTa3RROE5FMFRGOHd3ai1nczRJTmtHcHE5M2dr0gFTQVVfeXFMUDRDSmRBWjhGaGR3NXVzSHFZOHk2RDlwNV91Y3MwZUtqaTRyanNVR2ZvOWlQeTdQSFNrdFE4TkUwVEY4d3dqLWdzNElOa0dwcTkzZ2s?oc=5",
+     "publisher": "VOA 한국어 홈페이지",
+     "time": "2026-12-11T20:35:32+00:00"
+    },
+    {
+     "title": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… \"전쟁 멈출 좋은 기회\"",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUpMSmw1ZGF4bEx6WVV5U2hNUEtQa2JqaGQzYzE0MzJWcWhFd245OUdsS0d2Zy1UcUdaSjFIbFV1MFMxNGRDODlDRlB1UUlTMlQyN091Y2VjdWh2N0xBZzhKd1BKMld5cVl6bVhMNVlOZlhCbmxiV3RlenNNYVU4T1dMUnBjZmJ4MDFFUXN0b2l4RXRjSllfN0FWUE0xUQ?oc=5",
+     "publisher": "조선일보",
+     "time": "2026-12-12T01:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "key": "us_china",
+   "label": "미중 갈등·수출규제",
+   "n": 29,
+   "base": 10.0,
+   "ratio": 2.9,
+   "level": "매우 높음",
+   "heat": 1.0,
+   "tone": -0.79,
+   "esc_n": 2,
+   "de_n": 17,
+   "confirm": 0.42,
+   "moves": {
+    "^SOX": -2.08
+   },
+   "direction": -0.43,
+   "intensity": -0.432,
+   "stance": "갈등 완화",
+   "up": [
+    "중국 노출",
+    "반도체",
+    "관세 민감"
+   ],
+   "down": [
+    "방산"
+   ],
+   "headlines": [
+    {
+     "title": "트럼프, 내년 1월 만료 미중 무역 휴전에 \"연장할 것\"",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UQmIzVDl5d29fbG5uQ1dqTE9kRE9ERFdFLU9naDZYLUVrNjJGanZIX25LLU12Rk9PNnA1UW44VkUySTY5b2xPdW83RkRobFFtVWU4bVhGeWNLZkMyclE?oc=5",
+     "publisher": "YTN",
+     "time": "2026-12-10T15:04:00+00:00"
+    },
+    {
+     "title": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQVRtdjVpc29FY21TME5EX1VSVXlLX3ZSRWNFbFo1V1RzN1ItQzBGMHREcXAwaHgzbzdXRFhIdm9EZVZfSmFXaXdLYXMzUFh6UXc2RmpaSjBkNjV6QjJFZDNyeGlzcHVCdjBQdC1SUHNrNkhz0gF0QVVfeXFMT05BVG12NWlzb0VjbVMwTkRfVVJVeUtfdlJFY0VsWjVXVHM3Ui1DMEYwdERxcDBoeDNvN1dEWEh2b0RlVl9KYVdpd0thczNQWHpRdzZGalpKMGQ2NXpCMkVkM3J4aXNwdUJ2MFB0LVJQc2s2SHM?oc=5",
+     "publisher": "뉴스워커",
+     "time": "2026-12-11T02:19:18+00:00"
+    },
+    {
+     "title": "트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\"",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlR1kxSUQ0OWhPekdqdld5b2lPSnUyVC1mcWFjNXRkRnpEYmI2ZC1YZzV1VHoxdF9fZzJxRjlVYzlJemhBWE1KcnVJOTZWaVlBbV9lUU5NNkNjaVXSAWBBVV95cUxOY014WHZwdzJUa2tQZFVldzRUNThsbXN1bFFyUkdNZ0NwVHhDSXd6Y003aVJYYkVTXzMtdm9RYl92S1B3V1YtcXc0cXJBTjJkMWNrTmlwcGY0M3FLeGJtd1Y?oc=5",
+     "publisher": "연합뉴스",
+     "time": "2026-12-10T14:50:41+00:00"
+    }
+   ]
+  },
+  {
+   "key": "tariff",
+   "label": "관세·무역분쟁",
+   "n": 56,
+   "base": 26.0,
+   "ratio": 2.15,
+   "level": "매우 높음",
+   "heat": 1.0,
+   "tone": -0.83,
+   "esc_n": 1,
+   "de_n": 11,
+   "confirm": 0.74,
+   "moves": {
+    "^GSPC": -3.16,
+    "KRW=X": 0.72
+   },
+   "direction": -0.42,
+   "intensity": -0.424,
+   "stance": "협상 진전",
+   "up": [
+    "관세 민감",
+    "수출주",
+    "중국 노출"
+   ],
+   "down": [
+    "경기 방어"
+   ],
+   "headlines": [
+    {
+     "title": "英, 중국 전기차 관세 인상하나…현대·기아차 빛 볼까",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNDVwRHk5M3ZVMVh6V1huWXkyY2hWX2hGb2xHWWgwUXFZTWc4cFYxemJEanRGQU9aUVFXVUZTQ2VJcjgxbmkzd051UDNLTDd3?oc=5",
+     "publisher": "문화일보",
+     "time": "2026-12-11T22:59:06+00:00"
+    },
+    {
+     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcmYyR1lHTzBwaC1jYWlxX1pWdl9Db0pGTDdCOHJGQTdQdk1XMk1qbDEwWXNHWERaN3N4emo4NEU0aXJGcm1LOWc2YXNhc3NkR21XV3dob25GaGvSAWBBVV95cUxPdWZiRWF4RXZZV1U2Ul9Ud2VGWWVBOEpBNU5fZmx5bmxYbF9ldlR1cjhIU2RpaE9URFJ5VmFZSnMwa29qd2VFWEpxbE9feUJHcEhtbVZ4czlLWjdWendQWGk?oc=5",
+     "publisher": "연합뉴스",
+     "time": "2026-12-11T15:23:02+00:00"
+    },
+    {
+     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 보조 맞추나",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQNkQ4VEExUlgyYUMzYTFsVXd2V2RGLXZkcXZfLUZaS2x6eTRXVFdsTzJFbW1yZ09lTDBoS1g1VTdNUzRHVjZXelFWUWRnV2YtQXNLN0JsTnRMTmVZOTk1SzNlZFdJMnM?oc=5",
+     "publisher": "연합뉴스TV",
+     "time": "2026-12-11T20:02:00+00:00"
     }
    ]
   },
   {
    "key": "mideast",
    "label": "중동 정세",
-   "n": 44,
-   "base": 25.0,
-   "ratio": 1.76,
+   "n": 46,
+   "base": 26.0,
+   "ratio": 1.77,
    "level": "높음",
-   "heat": 0.84,
-   "tone": -0.27,
-   "esc_n": 4,
+   "heat": 0.85,
+   "tone": -0.17,
+   "esc_n": 5,
    "de_n": 7,
-   "confirm": -0.64,
+   "confirm": -0.63,
    "moves": {
-    "CL=F": -7.12,
-    "GC=F": -0.81
+    "CL=F": -7.46,
+    "GC=F": -0.79
    },
-   "direction": -0.45,
-   "intensity": -0.38,
+   "direction": -0.4,
+   "intensity": -0.341,
    "stance": "긴장 완화",
    "up": [
     "유가 원가 부담주",
@@ -76,10 +218,10 @@
    ],
    "headlines": [
     {
-     "title": "전쟁출구 찾는 이스라엘 새 총리…트럼프와 손잡았지만 '소수연정'이 발목",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5saVBHZ1hYTUNVQmoxS3RHWk9JeGM2elpLbWdtYmUxQ2lLWjdCQzJSbl9EYUJYbUFXeFdkRVptalp6QW4xcGxpSnBxb25EczRkVFF2eV9WRkNHZGtoTnBKMHlwcUZKM1B2QTllYzA3UldKNTBq?oc=5",
-     "publisher": "조세일보",
-     "time": "2026-12-11T09:47:12+00:00"
+     "title": "네타냐후 시대 끝났지만...이란전쟁 출구 찾을까?",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oamlkT0RBSmI2RDMyXzhKVi1aRks1NVQ2RERtLUxwd3oyRnYzdDc1UVA1cUMtTW9EcUJiOUs3UFAxMG1Md2hjNG4zQ09pRFFzRmNZdHo2VWNSUTV4NlE?oc=5",
+     "publisher": "YTN",
+     "time": "2026-12-11T21:13:00+00:00"
     },
     {
      "title": "아이젠코트, 美와 '이란 핵저지' 최우선 … 중동전 변곡점 오나",
@@ -88,146 +230,58 @@
      "time": "2026-12-11T08:38:07+00:00"
     },
     {
-     "title": "이스라엘, 아이젠코트號 출범…중동분쟁 변곡점 맞나",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yanVPU3FuWWpRU1RmbXExRFFjT254VTBEb21kU3RzZW5aNDZhaWl6eHJkd0pWV1RNUEQ0MnA4WkNiTEtCRjdUUFR3NnVhR1hoVTNkSTNURmRrdw?oc=5",
-     "publisher": "한국경제",
-     "time": "2026-12-11T08:36:53+00:00"
+     "title": "전쟁출구 찾는 이스라엘 새 총리…트럼프와 손잡았지만 '소수연정'이 발목",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5saVBHZ1hYTUNVQmoxS3RHWk9JeGM2elpLbWdtYmUxQ2lLWjdCQzJSbl9EYUJYbUFXeFdkRVptalp6QW4xcGxpSnBxb25EczRkVFF2eV9WRkNHZGtoTnBKMHlwcUZKM1B2QTllYzA3UldKNTBq?oc=5",
+     "publisher": "조세일보",
+     "time": "2026-12-11T09:47:12+00:00"
     }
    ]
   },
   {
-   "key": "us_china",
-   "label": "미중 갈등·수출규제",
-   "n": 15,
-   "base": 10.0,
-   "ratio": 1.5,
-   "level": "높음",
-   "heat": 0.67,
-   "tone": -0.69,
-   "esc_n": 2,
-   "de_n": 11,
-   "confirm": 1.0,
+   "key": "taiwan",
+   "label": "대만 해협",
+   "n": 8,
+   "base": 7.0,
+   "ratio": 1.14,
+   "level": "보통",
+   "heat": 0.43,
+   "tone": 1.0,
+   "esc_n": 4,
+   "de_n": 0,
+   "confirm": 0.39,
    "moves": {
-    "^SOX": -12.07
+    "^SOX": -2.08,
+    "^VIX": 7.29
    },
-   "direction": -0.31,
-   "intensity": -0.21,
-   "stance": "갈등 완화",
+   "direction": 0.76,
+   "intensity": 0.325,
+   "stance": "긴장 고조",
    "up": [
-    "중국 노출",
-    "반도체",
-    "관세 민감"
-   ],
-   "down": [
     "방산"
    ],
-   "headlines": [
-    {
-     "title": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\"",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzTjhEQXFDdFFiOWtNWWhWemZTdkVYM1NCaGlDNDdoZ3FtMmtHRTZkM2p4akVGZ1ljWXUyc3BkM1dzWGFsRVhpbmtxUkdpc184cFpHcDdrbXdTcXPSAWBBVV95cUxNWEdfaGRXaDhnYUEyZV9EdEFNdExxaUJVVzVMLVZNVTVTc1BVX0RfX05td3pOQlBZcWtIOWdZX3hibXJ0cm5xdDNTNTZpOEFNRlZUSm1kMzdXZXJSdnpITUI?oc=5",
-     "publisher": "연합뉴스",
-     "time": "2026-12-09T15:42:05+00:00"
-    },
-    {
-     "title": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQVRtdjVpc29FY21TME5EX1VSVXlLX3ZSRWNFbFo1V1RzN1ItQzBGMHREcXAwaHgzbzdXRFhIdm9EZVZfSmFXaXdLYXMzUFh6UXc2RmpaSjBkNjV6QjJFZDNyeGlzcHVCdjBQdC1SUHNrNkhz0gF0QVVfeXFMT05BVG12NWlzb0VjbVMwTkRfVVJVeUtfdlJFY0VsWjVXVHM3Ui1DMEYwdERxcDBoeDNvN1dEWEh2b0RlVl9KYVdpd0thczNQWHpRdzZGalpKMGQ2NXpCMkVkM3J4aXNwdUJ2MFB0LVJQc2s2SHM?oc=5",
-     "publisher": "뉴스워커",
-     "time": "2026-12-11T02:19:18+00:00"
-    },
-    {
-     "title": "트럼프, 내년 1월 만료 미중 무역휴전 “연장할 것”…기간·조건은 밝히지 않았다",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZkxOSXFqZl9aeWhXOVRIaTloa1lRb1dwaktwQlktLUVsV20tV0VjeXFWLWthc1dXak00aW1ONnBrT3ctV0Y0UHZCSVdfNmI4Ry14M1ZB?oc=5",
-     "publisher": "위키트리",
-     "time": "2026-12-11T01:33:00+00:00"
-    }
-   ]
-  },
-  {
-   "key": "tariff",
-   "label": "관세·무역분쟁",
-   "n": 58,
-   "base": 25.5,
-   "ratio": 2.27,
-   "level": "매우 높음",
-   "heat": 1.0,
-   "tone": -0.41,
-   "esc_n": 5,
-   "de_n": 12,
-   "confirm": 0.7,
-   "moves": {
-    "^GSPC": -4.85,
-    "KRW=X": 0.59
-   },
-   "direction": -0.18,
-   "intensity": 0.0,
-   "stance": "방향 혼재",
-   "up": [],
-   "down": [],
-   "headlines": [
-    {
-     "title": "美, 관세로 ‘팰’ 줄만 알았지, 中을 이길 ‘패’는 안보여[북스&]",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rSnpqMmVaMElrMEMwanJDWVQyUVp5MlBzWklabGZ3TU5MMXRZSDVtMzBOaktzVEQwa1pXVE9RVzRQM0k4TWE0dkpaQ2tKUElmTGfSAVNBVV95cUxQWi03T0ZLSW03V0Q4V00wN2xUQ2pEcWV1eEVaLTliM3JJcGxpSlFMMjNUWVN6NjJqUkI3TFdQeXFELU5ya2k1RUJIV19XS0s2RWpuZw?oc=5",
-     "publisher": "서울경제",
-     "time": "2026-12-11T10:04:58+00:00"
-    },
-    {
-     "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5",
-     "publisher": "더구루",
-     "time": "2026-12-11T05:32:46+00:00"
-    },
-    {
-     "title": "트럼프, 中과 무역휴전 연장 예고…추가 관세 인상 가능성은 여전",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DazFJb3I5bkl0THFzR0VXenliU25pYy1vVTkwTncwRjR6RldsWGJpYUxtUlNCenlPbkdXNjNFQUlFcmdZR3BRdDA3MmI2TXBMU1UxRjE0dy0?oc=5",
-     "publisher": "우리경제신문",
-     "time": "2026-12-10T16:16:29+00:00"
-    }
-   ]
-  },
-  {
-   "key": "russia",
-   "label": "러시아·우크라이나",
-   "n": 10,
-   "base": 9.0,
-   "ratio": 1.11,
-   "level": "보통",
-   "heat": 0.41,
-   "tone": 0.5,
-   "esc_n": 3,
-   "de_n": 1,
-   "confirm": -0.64,
-   "moves": {
-    "BZ=F": -9.04,
-    "GC=F": -0.81
-   },
-   "direction": 0.3,
-   "intensity": 0.124,
-   "stance": "전쟁 격화",
-   "up": [
-    "방산",
-    "정유·에너지"
-   ],
    "down": [
-    "유가 원가 부담주"
+    "반도체",
+    "중국 노출",
+    "AI 인프라"
    ],
    "headlines": [
     {
-     "title": "에스토니아 외무 \"우크라·이란 전쟁 맞물려…내년 더 위험할 수도\"",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CZXRyZUJuenBacmIyQ3FWVExZYlZnYWpFMnR2cXR5bEhlUXNtUEQteGkzX04wcHNUamdxME1fS1hyNEk5aHBSZmExaEM3NGQzeXBDRFJpQWtvd21kODRFYtIBeEFVX3lxTFBrQ1dQZ3g5N2o5QWJGc2tPWXZIVTFSVXFZUEhQLUdhcXdEcEVJQ25MTFpicElONTU5LTdBb3FxRXNrMFdaQm9xQndvOVYtcVJIQ2owUlQ5TWo3RzA4VWV5REwyR0VqbHJYb052VDgtX1BuMWFlQzh2Vg?oc=5",
-     "publisher": "뉴시스",
-     "time": "2026-12-11T01:43:21+00:00"
+     "title": "美 전문가들 \"한반도·대만해협 안보 위협 연계돼 있어…美 대응능력 핵심변수\"",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sWHpXVzV0WTRINjdUQlF5OGV0ZENJVTNOYzd0R0twMjhLMmNTSzdtXzdHMGYzOTd6SVp6bTZ1VHVpZnFfclMzOWM2dG9fZkdxandIYkJBWmFvU1FLYTdxT2NrNnZ6a1VNNDN3?oc=5",
+     "publisher": "SPN 서울평양뉴스",
+     "time": "2026-12-11T22:36:47+00:00"
     },
     {
-     "title": "[우크라이나의 창] 20세기 러시아 침략사",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nSGJDWmo2dEhCUUd6S0NiM19GMnpCb1pOSHljVmtkX2hYSjJ0NUgtajFGcEJKNFN5bUpmX09pWWx4dWExZVM1eFVFSGhLWG53dWxzMW91bGduNWRRSTRyVE52VnBERThYTWM1N0dBbGI?oc=5",
-     "publisher": "인천일보",
-     "time": "2026-12-10T07:14:00+00:00"
+     "title": "美 전문가 “대만해협 분쟁 땐 한국도 개입 불가피”",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRDJWclNubUxqekZsVmdNVk5DTFJvVUlNRnRORnVYUzVqOGVIU09wUG94YmN6Y2Y1dTZfU080ZGcwaXVONC0wN0VoQ242NFFxdDJNTGloWEhpUQ?oc=5",
+     "publisher": "경북매일",
+     "time": "2026-12-11T20:41:00+00:00"
     },
     {
-     "title": "왜 끝나지 않나 봤더니... 우크라이나전의 역설",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYjJiVnNFMTd6RGRwUXdodTlnOEF5UlVBRHhjQWxpOTA5X2tWRlA1SVpuTVpndXhXb2t3eExjLThwUUkyaXNObGdnNEh2cjFJRk42RVpkX0k4bnU4UUlWNjF5bG9EMXVpYi1HTWRqbDBrVW80S1JUUXVQLUFKcUhyZGR2aE41ejJWOFHSAXRBVV95cUxOT1JldlgyelI5SnJfcUktOGpOck5xQUhqOG9TSjAwMVJ3TThkckpENF9VdDhkSWZXUlV4aUJSWFdWRGxra04tck41QUtUX0h5RG9ZUU9wZFFKOWlmZTZXdThRTGdyb081WDl2S0tZYnRzd3BBRg?oc=5",
-     "publisher": "OhmyNews",
-     "time": "2026-12-10T02:49:00+00:00"
+     "title": "\"한반도·대만해협 위기 연계 대비해야…지역집단안보체계 필요\"",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aWDFKNXVvSHFOT3ZhOXVhcV9jTFV2Qnd5SS05NkYxWlJfYUhPXzllN2h3eHAtNTZ6RHk0VV9UenJocGxjRFppUG5sSFpoY184MW5ETDdnWXQzcU3SAWBBVV95cUxPa0ljOU4tYmw5N2ZrQnhxMS1fTnY5alZtLU1mS3BxMl91LTdoYmZkLW9GMUs1SEpsZzZUXzRPQUM0b2tHVm13dkhOY2traEJvMTlNQkxXRThDTWdGVG4yRXg?oc=5",
+     "publisher": "연합뉴스",
+     "time": "2026-12-10T02:06:20+00:00"
     }
    ]
   },
@@ -239,15 +293,15 @@
    "ratio": 1.03,
    "level": "보통",
    "heat": 0.35,
-   "tone": 0.28,
-   "esc_n": 25,
-   "de_n": 14,
-   "confirm": 0.39,
+   "tone": 0.29,
+   "esc_n": 27,
+   "de_n": 15,
+   "confirm": 0.48,
    "moves": {
-    "KRW=X": 0.59
+    "KRW=X": 0.72
    },
-   "direction": 0.37,
-   "intensity": 0.129,
+   "direction": 0.44,
+   "intensity": 0.155,
    "stance": "원화 약세",
    "up": [
     "수출주"
@@ -258,22 +312,22 @@
    ],
    "headlines": [
     {
+     "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Md1d6SDRMZFp5Sm9PWVktcnBQTzZZTXltNVphRHU4b2F5a2d2amxCbmZkc2otRDlaT0xva2wwN1BCb3VQTUxhd1lVNWZfOEQyenpVOVRXcVV4YVE2RzhBctIBeEFVX3lxTFBBUnIydTJONzlRaHdONThIR3VNMkdUaVpVS2Y1Y1VlMFE4T3huVlZYbm9RUTNDTFJYQzVmXzFuMGJ3N0tyOV8wWXpCY1lWT3lKQTBreXJ5bUNpekVHMlVnNFd0bzBreUozdTYwUDNna2FpaDR3SlZQRA?oc=5",
+     "publisher": "뉴시스",
+     "time": "2026-12-11T23:00:00+00:00"
+    },
+    {
      "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIeTdjcndvTzJEci1DbllOTFBGY0ZaMUcxX05HZ2tab0x2OUJMZDAyaUVFNlg2Uk5hUjBsNlF2dWdWTnpRY2ZSSkNVT0pYS0l4UXMwSzR5ZVBOTHfSAWBBVV95cUxQS1o0VktlWE9NTWRuUHM3Mk51bDNBV05wbVFneVc1RWRhdlREeGlQV1pPTmdzNGVxRFhkWU43NzhYVXJ0dUpGb1pLdG1oaHFhOG1iNUFvYTdaaENiSlF1MWk?oc=5",
      "publisher": "연합뉴스",
      "time": "2026-12-11T07:05:35+00:00"
     },
     {
-     "title": "[속보] 원·달러 환율, 6.5원 오른 1327.7원",
+     "title": "원·달러 환율, 6.5원 오른 1327.7원",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjZINEpia3JXOHBSc2I5MEREV054QW5oc3EwODNSN3NSWmpfSUEzLWQ1VlN6N3oxdzBDNGZrVlUtVGFwTmdVLVR4Q1JNU1hVNWJpYmI2VXg4RjJnRzZ0djk0bzBOTTh1UHFZVGxKSnp2c3RLX21JRU9jNkVydG5NdzFUaUZpd9IBmgFBVV95cUxOS0NMS0dzNkE0ZzQycExnSW9xWFhSYVFiQUVOaTFocEp5TUt4SGt4cDcxV3dyQURTeDgzYkwyejY5WFlfUU1hVTRodlNxOWlJc2VEc2FJUXk2QkJQRm9GRWNJZXRQX2w5cWVkclRXaU9RV1lKb042eVJBQUpxVXZyS01CUWJ1RVVyZEJjY0NxUng3TlFOQWNZekFB?oc=5",
      "publisher": "Chosunbiz",
-     "time": "2026-12-11T06:35:00+00:00"
-    },
-    {
-     "title": "달러 강세·외국인 이탈에도 원화 선방…환율 1,200원대 갈까",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYUW13QmZOT3h0bXQ1bHZucVkxZlNKZWRqbFlkY2p3MXRwTjRlZzJZZmVUUzFtaE5HRl9Meks5MTM0Z1lrclFKOXJEZXJJcTJkOUE?oc=5",
-     "publisher": "매일경제 마켓",
-     "time": "2026-12-11T08:59:01+00:00"
+     "time": "2026-12-11T07:03:00+00:00"
     }
    ]
   },
@@ -281,16 +335,16 @@
    "key": "fed",
    "label": "연준·금리",
    "n": 100,
-   "base": 94.0,
-   "ratio": 1.06,
+   "base": 95.5,
+   "ratio": 1.05,
    "level": "보통",
-   "heat": 0.38,
+   "heat": 0.36,
    "tone": 0.65,
-   "esc_n": 56,
-   "de_n": 12,
-   "confirm": -0.72,
+   "esc_n": 61,
+   "de_n": 13,
+   "confirm": -0.69,
    "moves": {
-    "^TNX": -2.9
+    "^TNX": -2.77
    },
    "direction": 0.07,
    "intensity": 0.0,
@@ -299,91 +353,44 @@
    "down": [],
    "headlines": [
     {
-     "title": "월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\" |",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ITm1NV2pPNUlUUXpnZHY3dDl1aUR3TDRDV3hYdTlFbmtOZG1TSWRjZEF6dzVESEphTFEtUHo2aDlqeXNLc01KUVo3dF9rT2FMdDZuS0lrdE02VmtwUUIyeF92ZlBrQkN1RU1QVlU1elh4YmND?oc=5",
-     "publisher": "연합인포맥스",
-     "time": "2026-12-11T03:03:14+00:00"
+     "title": "“읽고 지웠다”… 트럼프 ‘금리 인하’ 이메일 무시한 연준 이사",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPa3NCWE1uTGZybVRtSklnV0E5RFNRTHdBWk1zRnRlZExnRWhYM09Kb0VwMnV2am9WenBsWTdMdFZYcE5xMDRkT1dwX0pCcjB3?oc=5",
+     "publisher": "문화일보",
+     "time": "2026-12-12T00:06:43+00:00"
     },
     {
-     "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
-     "publisher": "MBC 뉴스",
-     "time": "2026-12-09T19:09:24+00:00"
+     "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tM0tzV3pRWTBQN1FWQnVrNlNhajdMdmZLblNxazQzaUdwWTRGWUdyNzhlWVBWZTlucUNwQVctMW5EVkx3T29odUJYQTNiOGkyMjkzY3A3eF8?oc=5",
+     "publisher": "네이버페이 머니스토리",
+     "time": "2026-12-12T01:37:10+00:00"
     },
     {
-     "title": "미 증시, 연준의 추가 금리 인상 두 차례 견딜까…UBS 분석",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lMk9Ec29KSUpHMF9fQ25LVFEyc1I3VTlVWXhvYXI2Z0ZoWE4xN29TbnV2bV91b0Q2cngtYzBtN0dtb0ZMVEFReTFDUHZmYlZtSXVxWWpnMTZuU0llakI4T0VKSzVZMEV3ZUxwbWRoaEg?oc=5",
-     "publisher": "Investing.com 한국어",
-     "time": "2026-12-11T10:42:00+00:00"
-    }
-   ]
-  },
-  {
-   "key": "taiwan",
-   "label": "대만 해협",
-   "n": 4,
-   "base": 7.0,
-   "ratio": 0.57,
-   "level": "낮음",
-   "heat": 0.05,
-   "tone": 1.0,
-   "esc_n": 3,
-   "de_n": 0,
-   "confirm": 0.97,
-   "moves": {
-    "^SOX": -12.07,
-    "^VIX": 18.87
-   },
-   "direction": 0.99,
-   "intensity": 0.049,
-   "stance": "긴장 고조",
-   "up": [
-    "방산"
-   ],
-   "down": [
-    "반도체",
-    "중국 노출"
-   ],
-   "headlines": [
-    {
-     "title": "\"한반도·대만해협 위기 연계 대비해야…지역집단안보체계 필요\"",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aWDFKNXVvSHFOT3ZhOXVhcV9jTFV2Qnd5SS05NkYxWlJfYUhPXzllN2h3eHAtNTZ6RHk0VV9UenJocGxjRFppUG5sSFpoY184MW5ETDdnWXQzcU3SAWBBVV95cUxPa0ljOU4tYmw5N2ZrQnhxMS1fTnY5alZtLU1mS3BxMl91LTdoYmZkLW9GMUs1SEpsZzZUXzRPQUM0b2tHVm13dkhOY2traEJvMTlNQkxXRThDTWdGVG4yRXg?oc=5",
-     "publisher": "연합뉴스",
-     "time": "2026-12-10T02:06:20+00:00"
-    },
-    {
-     "title": "오상민 도박 - 유니콘 슬롯 먹튀",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGci1nbUdGTXlxSmNoVTFORlRnamFhdWNrMEVVVnUzY3VydEJxNkpjT3RTa1Y5Ty1YWFZxTmNKUi04NXkyei1jS2hTemgxamZ0NDhPbXg0N0QxbVQtd201eXkzZ2VQN1J5?oc=5",
-     "publisher": "oquefazercuritiba.com.br",
-     "time": "2026-12-10T21:43:55+00:00"
-    },
-    {
-     "title": "한반도·대만해협 위기 묶어 대응할 안보망 제안",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3TnMxWUItU1dpdkRCNFVUWUN1QnFaYTdrNnhKOF9KdVQyY29zcGc5SFdnVGhTcmhOZjN6aGgzZ25GOEtub2VYa3dsOA?oc=5",
-     "publisher": "재경일보",
-     "time": "2026-12-10T02:35:38+00:00"
+     "title": "월러 연준 이사 \"트럼프 금리인하 이메일, 읽고 바로 지웠다\"",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sYTJ4RnR2cnYxeGVneGVIMjcyMzB6R3M3clhRSEdxUTRRWnlYMGx0ZG1XRmJHTl9EdjJnSnNLaTc2RG10czQ1Y2d4b2xKQ2wyWmhWWTktemw5eDZTeEpGT1RHS2s?oc=5",
+     "publisher": "서울경제TV",
+     "time": "2026-12-11T23:38:02+00:00"
     }
    ]
   }
  ],
  "impact": {
-  "china": 0.185,
-  "semis": 0.087,
-  "tariff": 0.063,
-  "defense": 0.271,
-  "export": 0.077,
-  "oil_up": -0.33,
-  "oil_down": 0.279,
-  "shipping": -0.152,
-  "korea": -0.453,
-  "ai": -0.015
+  "china": 0.397,
+  "tariff": 0.554,
+  "defense": -0.558,
+  "export": 0.347,
+  "defensive": -0.127,
+  "oil_up": -0.677,
+  "oil_down": 0.615,
+  "shipping": -0.136,
+  "korea": -0.485,
+  "ai": -0.098
  },
- "generated": "2026-12-11T20:06+09:00",
+ "generated": "2026-12-12T10:54+09:00",
  "summary": [
-  "북한·한반도: 48시간 기사 74건(평소 21건의 3.5배), 도발. 5일 가격 변화 원달러 +0.6%. 방산에 유리, 국내 상장주에 부담",
-  "중동 정세: 48시간 기사 44건(평소 25건의 1.8배), 긴장 완화. 5일 가격 변화 WTI -7.1%, 금 -0.8%. 유가 원가 부담주·국내 상장주에 유리, 정유·에너지·방산·해운·조선에 부담",
-  "미중 갈등·수출규제: 48시간 기사 15건(평소 10건의 1.5배), 갈등 완화. 5일 가격 변화 반도체지수 -12.1%. 중국 노출·반도체·관세 민감에 유리, 방산에 부담",
-  "관세·무역분쟁: 48시간 기사 58건(평소 26건의 2.3배), 방향 혼재. 5일 가격 변화 S&P500 -4.8%, 원달러 +0.6%"
+  "북한·한반도: 48시간 기사 57건(평소 21건의 2.7배), 도발. 5일 가격 변화 원달러 +0.7%. 방산에 유리, 국내 상장주에 부담",
+  "러시아·우크라이나: 48시간 기사 29건(평소 9건의 3.2배), 휴전 기대. 5일 가격 변화 브렌트 -9.7%, 금 -0.8%. 유가 원가 부담주에 유리, 방산·정유·에너지에 부담",
+  "미중 갈등·수출규제: 48시간 기사 29건(평소 10건의 2.9배), 갈등 완화. 5일 가격 변화 반도체지수 -2.1%. 중국 노출·반도체·관세 민감에 유리, 방산에 부담",
+  "관세·무역분쟁: 48시간 기사 56건(평소 26건의 2.1배), 협상 진전. 5일 가격 변화 S&P500 -3.2%, 원달러 +0.7%. 관세 민감·수출주·중국 노출에 유리, 경기 방어에 부담"
  ],
  "tag_ko": {
   "semis": "반도체",

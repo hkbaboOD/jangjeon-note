@@ -390,7 +390,14 @@
   "bench_entry": 7619.3798828125,
   "promise": 93.5,
   "vol_ratio": 1.13,
-  "slope": 5.76
+  "slope": 5.76,
+  "final": {
+   "ret": -6.84,
+   "ex": 0.42,
+   "days": 20,
+   "closed": "2026-12-11",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-12",
@@ -403,7 +410,14 @@
   "bench_entry": 7619.3798828125,
   "promise": 68.9,
   "vol_ratio": 0.66,
-  "slope": -0.64
+  "slope": -0.64,
+  "final": {
+   "ret": 9.34,
+   "ex": 16.6,
+   "days": 20,
+   "closed": "2026-12-11",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-12",
@@ -416,7 +430,14 @@
   "bench_entry": 7619.3798828125,
   "promise": 60.0,
   "vol_ratio": 0.83,
-  "slope": 8.54
+  "slope": 8.54,
+  "final": {
+   "ret": -19.63,
+   "ex": -12.37,
+   "days": 20,
+   "closed": "2026-12-11",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-12",
@@ -429,7 +450,14 @@
   "bench_entry": 7619.3798828125,
   "promise": 63.5,
   "vol_ratio": 1.31,
-  "slope": -1.15
+  "slope": -1.15,
+  "final": {
+   "ret": -13.93,
+   "ex": -6.66,
+   "days": 20,
+   "closed": "2026-12-11",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-13",
@@ -2147,5 +2175,57 @@
   "promise": 56.6,
   "vol_ratio": 0.78,
   "slope": 2.31
+ },
+ {
+  "date": "2026-12-12",
+  "ticker": "MSFT",
+  "name": "마이크로소프트",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 439.75,
+  "bench_entry": 7066.169921875,
+  "promise": 65.8,
+  "vol_ratio": 0.92,
+  "slope": 1.51
+ },
+ {
+  "date": "2026-12-12",
+  "ticker": "PM",
+  "name": "필립모리스 인터내셔널",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 179.41000366210938,
+  "bench_entry": 7066.169921875,
+  "promise": 64.9,
+  "vol_ratio": 0.85,
+  "slope": 0.19
+ },
+ {
+  "date": "2026-12-12",
+  "ticker": "CVX",
+  "name": "셰브론",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 198.4199981689453,
+  "bench_entry": 7066.169921875,
+  "promise": 64.1,
+  "vol_ratio": 0.84,
+  "slope": 1.11
+ },
+ {
+  "date": "2026-12-12",
+  "ticker": "XOM",
+  "name": "엑슨모빌",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 152.52000427246094,
+  "bench_entry": 7066.169921875,
+  "promise": 61.8,
+  "vol_ratio": 0.84,
+  "slope": 0.57
  }
 ]
