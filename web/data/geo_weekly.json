@@ -1,78 +1,59 @@
 {
- "week": "2026-12-05",
+ "week": "2026-12-12",
  "items": [
   {
-   "title": "오픈AI 매출 정체 보도에 AI·반도체주 급락, 코스피 5% 하락",
-   "text": "월스트리트저널이 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 3분기 말과 비슷하고 내부 4분기 목표보다 약 20% 낮다고 보도하면서 AI 인프라 투자 회수 우려가 커졌습니다. 12월 4일 코스피는 5.01% 내린 5,241.55, 코스닥은 5.92% 내린 711.39로 마감했고 외국인이 코스피에서 약 1조 3,383억 원을 순매도했으며 양 시장에 매도 사이드카가 발동됐습니다.",
-   "impact": "반도체·AI 관련 종목(삼성전자·SK하이닉스 등)과 외국인 수급 민감 종목 부담",
+   "title": "AI 자금 조달 우려로 반도체·AI 관련주 급락, 코스피 5% 넘게 하락",
+   "text": "12/11 코스피는 5,064.32로 5.36%(286.77포인트) 내렸고 외국인이 2조6,920억원을 순매도했으며 코스닥도 3.53% 내렸습니다. 미국에서는 Nscale이 앤트로픽 관련 데이터센터 공사를 자금 조달 때까지 멈췄다는 소식 뒤 12/10 엔비디아가 5% 넘게, 네비우스가 10% 가까이 내렸습니다.",
+   "impact": "반도체·AI 밸류체인(SK하이닉스·삼성전자·마이크론·엔비디아·TSMC) 변동성 확대",
    "sources": [
     {
-     "name": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20261204000949"
+     "name": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121116050456854"
     },
     {
-     "name": "서울신문",
-     "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"
+     "name": "Vista Partners",
+     "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
     }
    ]
   },
   {
-   "title": "미 반도체주 급락 — 엔비디아 분기보고서 제출 지연 보도",
-   "text": "12월 4일 미국장에서 엔비디아가 분기보고서(10-Q) 제출을 미룰 수 있다는 세마포 보도(작성 시점 미확인)가 나오며 엔비디아 −8.2%, 오라클 −9.5%, 브로드컴 −7.9%, AMD −7.8%를 기록했습니다. S&P500은 1.5%, 나스닥은 2.6% 내렸습니다.",
-   "impact": "미국 반도체·AI 인프라 종목(마이크론·엔비디아 등)과 국내 반도체 동반 부담",
+   "title": "연준 기준금리 0.25%p 인상(4.00~4.25%), 원/달러 1,320원대 상승",
+   "text": "연준은 12/9 만장일치(12-0)로 기준금리를 4.00~4.25%로 올리며 물가가 여전히 높다고 밝혔고, 2027년 두 차례 추가 인상을 전망했습니다. 원/달러 환율은 12/10 1,321.2원, 12/11 6.5원 오른 1,327.7원(주간 거래)을 기록했습니다.",
+   "impact": "금리 민감 성장주·외국인 수급 부담, 수출주 환율 영향",
    "sources": [
     {
-     "name": "FX Broker Trust",
-     "url": "https://www.fxbrokertrust.com/insights/us-stocks-recap-weak-jobs-report-chip-selloff-gold-rebounds"
+     "name": "뉴욕 연은(FOMC 성명)",
+     "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
+    },
+    {
+     "name": "데일리안",
+     "url": "https://www.dailian.co.kr/news/view/1726414/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-65%EC%9B%90-%EC%98%A4%EB%A5%B8-13277%EC%9B%90-2026"
     }
    ]
   },
   {
-   "title": "미국 11월 고용 6천 명 감소, 12월 9일 연준 회의 앞둬",
-   "text": "11월 비농업 고용은 6,000명 줄어 예상치(+8만 6천 명)를 밑돌았고 9·10월 수치도 하향 수정됐으며 실업률은 4.0%(전월 4.1%), 시간당 임금은 전년 대비 3.0% 올랐습니다. 연준은 10월 기준금리를 3.75~4.00%로 동결하면서 2명이 인상에 투표했고, 12월 9일 회의에서는 0.25%p 인상이 예상된다는 보도가 이어졌습니다. 고용 발표 뒤 미 10년물 금리는 6bp 내린 5.01%, 금값은 54달러 오른 3,787달러였습니다.",
-   "impact": "금리 민감주(성장주·리츠·고배당주)와 달러·원 환율 변동",
+   "title": "미 하원 이란 전쟁권한 결의 통과·호르무즈 통행 증가로 유가 6% 급락",
+   "text": "미 하원은 12/10 의회 승인 없는 이란 교전 중단을 요구하는 결의를 213대 208로 통과시켰고, 6월 양해각서 이후 협상은 멈춘 채 공격은 이어지고 있습니다. 12/11 WTI 1월물은 호르무즈 해협 유조선 통행 증가 등으로 5.98% 내린 77.01달러로 8월 초 이후 최저였습니다.",
+   "impact": "정유·에너지(엑슨모빌·코노코필립스·S-Oil) 부담",
    "sources": [
     {
-     "name": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+     "name": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/12/11/house-iran-war-powers-vote-213-208"
     },
     {
-     "name": "Coinpaper",
-     "url": "https://coinpaper.com/39511/two-december-events-could-determine-whether-the-us-stock-market-ends-2026-in-recovery"
-    },
-    {
-     "name": "FX Broker Trust",
-     "url": "https://www.fxbrokertrust.com/insights/us-stocks-recap-weak-jobs-report-chip-selloff-gold-rebounds"
+     "name": "Vista Partners",
+     "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
     }
    ]
   },
   {
-   "title": "미국, 14개 교역국 신규 관세 제안·의견 수렴 일정 공개, 관세 환급 집단소송",
-   "text": "미 무역대표부(USTR)는 3월 시작한 조사 결과로 중국·EU·인도·베트남 등 14개 교역국에 최고 35% 관세를 제안했고, 1월 5일까지 의견을 받고 1월 25일부터 공청회를 엽니다(아직 시행 전). 이와 별도로 수입업체들이 법원이 위법 판단한 무역법 122조 10% 관세(2~7월 부과)의 환급 약 310억 달러를 요구하는 집단소송을 국제무역법원에 냈습니다.",
-   "impact": "수출 비중 큰 업종(자동차·화학·소비재)과 중국·베트남 생산 노출 종목",
+   "title": "북한, 김정은 방중 직후 동해로 발사체 발사",
+   "text": "합동참모본부는 북한이 12/9 동해 쪽으로 미상 발사체를 최소 1발 쏘았다고 밝혔습니다. 김정은 위원장이 첫 중국 국빈 방문에서 돌아온 지 며칠 만입니다.",
+   "impact": "국내 증시 심리·방산주",
    "sources": [
     {
-     "name": "KCHA News",
-     "url": "https://kchanews.com/2026/12/03/u-s-proposes-new-tariffs-on-14-trading-partners/"
-    },
-    {
-     "name": "Anadolu(aNews)",
-     "url": "https://www.anews.com.tr/world/2026/12/03/us-businesses-seek-31b-in-tariff-refunds-in-fresh-challenge-to-trump-administration"
-    }
-   ]
-  },
-  {
-   "title": "코스피 주 초 4거래일 연속 상승 후 급반락, 원·달러 1,320원대",
-   "text": "12월 1일 코스피는 외국인 9,250억 원 순매수로 1.21% 오른 5,284.58에 마감해 4거래일 연속 올랐지만 상승 종목 비율은 40%대에 그쳤습니다. 원·달러 환율은 12월 1일 1,326.1원, 12월 4일 1,322.7원이었습니다.",
-   "impact": "대형 반도체 쏠림 장세 — 지수와 개별 종목 성과 차이 확대",
-   "sources": [
-    {
-     "name": "머니투데이방송(MTN)",
-     "url": "https://news.mtn.co.kr/article/2026120116031682780"
-    },
-    {
-     "name": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20261204000949"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says"
     }
    ]
   }
