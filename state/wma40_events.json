@@ -627,7 +627,14 @@
   "bench_entry": 5241.66015625,
   "promise": 59.1,
   "vol_ratio": 0.4,
-  "slope": 0.38
+  "slope": 0.38,
+  "final": {
+   "ret": -4.83,
+   "ex": -2.72,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-17",
@@ -2227,5 +2234,18 @@
   "promise": 61.8,
   "vol_ratio": 0.84,
   "slope": 0.57
+ },
+ {
+  "date": "2026-12-14",
+  "ticker": "326030.KS",
+  "name": "SK바이오팜",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-14",
+  "entry": 89600.0,
+  "bench_entry": 5131.240234375,
+  "promise": 66.7,
+  "vol_ratio": 0.38,
+  "slope": -1.9
  }
 ]
