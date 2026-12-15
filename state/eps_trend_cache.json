@@ -4,8 +4,8 @@
    "0q": {
     "current": 2.91853,
     "7daysAgo": 2.91173,
-    "30daysAgo": 2.91493,
-    "60daysAgo": 2.91006,
+    "30daysAgo": 2.91173,
+    "60daysAgo": 2.90188,
     "90daysAgo": 2.90471,
     "currency": null,
     "methodology": null
@@ -13,8 +13,8 @@
    "+1q": {
     "current": 2.14766,
     "7daysAgo": 2.15037,
-    "30daysAgo": 2.15211,
-    "60daysAgo": 2.23433,
+    "30daysAgo": 2.15037,
+    "60daysAgo": 2.231,
     "90daysAgo": 2.23749,
     "currency": null,
     "methodology": null
@@ -22,70 +22,70 @@
    "0y": {
     "current": 9.43394,
     "7daysAgo": 9.42944,
-    "30daysAgo": 9.37225,
-    "60daysAgo": 9.60042,
-    "90daysAgo": 9.58769,
+    "30daysAgo": 9.42944,
+    "60daysAgo": 9.59083,
+    "90daysAgo": 9.59571,
     "currency": null,
     "methodology": null
    },
    "+1y": {
     "current": 10.5986,
     "7daysAgo": 10.59913,
-    "30daysAgo": 10.52199,
-    "60daysAgo": 10.82977,
-    "90daysAgo": 10.82262,
+    "30daysAgo": 10.59799,
+    "60daysAgo": 10.84199,
+    "90daysAgo": 10.83463,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:42.363831"
+  "_fetched": "2026-12-15T15:40:04.403229"
  },
  "MSFT": {
   "v": {
    "0q": {
-    "current": 4.85284,
-    "7daysAgo": 4.85492,
+    "current": 4.85298,
+    "7daysAgo": 4.85284,
     "30daysAgo": 4.85575,
-    "60daysAgo": 4.82324,
-    "90daysAgo": 4.82878,
+    "60daysAgo": 4.82101,
+    "90daysAgo": 4.82158,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 4.94097,
-    "7daysAgo": 4.93718,
+    "current": 4.94078,
+    "7daysAgo": 4.94097,
     "30daysAgo": 4.93676,
-    "60daysAgo": 4.88657,
-    "90daysAgo": 4.88323,
+    "60daysAgo": 4.89161,
+    "90daysAgo": 4.88963,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 20.08407,
+    "current": 20.08393,
     "7daysAgo": 20.08407,
     "30daysAgo": 20.07073,
-    "60daysAgo": 19.76064,
-    "90daysAgo": 19.75306,
+    "60daysAgo": 19.77839,
+    "90daysAgo": 19.75972,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 24.26357,
+    "current": 24.26348,
     "7daysAgo": 24.26357,
     "30daysAgo": 24.22599,
-    "60daysAgo": 23.67408,
-    "90daysAgo": 23.57298,
+    "60daysAgo": 23.72118,
+    "90daysAgo": 23.59268,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:42.649641"
+  "_fetched": "2026-12-15T15:40:04.689146"
  },
  "NVDA": {
   "v": {
    "0q": {
     "current": 2.86706,
-    "7daysAgo": 2.87956,
+    "7daysAgo": 2.86984,
     "30daysAgo": 2.75911,
     "60daysAgo": 2.74622,
     "90daysAgo": 2.74328,
@@ -93,8 +93,8 @@
     "methodology": null
    },
    "+1q": {
-    "current": 3.30079,
-    "7daysAgo": 3.31593,
+    "current": 3.29979,
+    "7daysAgo": 3.30414,
     "30daysAgo": 3.20662,
     "60daysAgo": 3.20003,
     "90daysAgo": 3.17003,
@@ -103,7 +103,7 @@
    },
    "0y": {
     "current": 9.64922,
-    "7daysAgo": 9.65616,
+    "7daysAgo": 9.65001,
     "30daysAgo": 9.33406,
     "60daysAgo": 9.31242,
     "90daysAgo": 9.30687,
@@ -111,8 +111,8 @@
     "methodology": null
    },
    "+1y": {
-    "current": 16.64136,
-    "7daysAgo": 16.65438,
+    "current": 16.62243,
+    "7daysAgo": 16.61801,
     "30daysAgo": 15.86091,
     "60daysAgo": 15.9146,
     "90daysAgo": 15.61489,
@@ -120,89 +120,89 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:42.934605"
+  "_fetched": "2026-12-15T15:40:04.978063"
  },
  "GOOGL": {
   "v": {
    "0q": {
-    "current": 3.1886,
-    "7daysAgo": 3.19133,
+    "current": 3.18694,
+    "7daysAgo": 3.19081,
     "30daysAgo": 3.19964,
-    "60daysAgo": 3.34407,
+    "60daysAgo": 3.33624,
     "90daysAgo": 3.33883,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.31957,
-    "7daysAgo": 3.33221,
+    "current": 3.31956,
+    "7daysAgo": 3.32246,
     "30daysAgo": 3.33263,
-    "60daysAgo": 3.4416,
+    "60daysAgo": 3.39722,
     "90daysAgo": 3.40486,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 19.53501,
-    "7daysAgo": 19.53874,
+    "current": 19.53363,
+    "7daysAgo": 19.53757,
     "30daysAgo": 19.56086,
-    "60daysAgo": 20.6101,
+    "60daysAgo": 20.58563,
     "90daysAgo": 20.60974,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 14.88784,
-    "7daysAgo": 14.89708,
+    "current": 14.88879,
+    "7daysAgo": 14.89227,
     "30daysAgo": 14.96933,
-    "60daysAgo": 14.97785,
+    "60daysAgo": 15.04601,
     "90daysAgo": 14.89817,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:43.221972"
+  "_fetched": "2026-12-15T15:40:05.264324"
  },
  "AMZN": {
   "v": {
    "0q": {
-    "current": 2.39473,
+    "current": 2.39428,
     "7daysAgo": 2.39515,
     "30daysAgo": 2.39969,
-    "60daysAgo": 2.43746,
+    "60daysAgo": 2.4416,
     "90daysAgo": 2.4407,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.30258,
-    "7daysAgo": 2.30108,
+    "current": 2.3004,
+    "7daysAgo": 2.30331,
     "30daysAgo": 2.29664,
-    "60daysAgo": 2.36427,
+    "60daysAgo": 2.36191,
     "90daysAgo": 2.36458,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 12.79622,
+    "current": 12.79585,
     "7daysAgo": 12.79864,
-    "30daysAgo": 12.79924,
-    "60daysAgo": 12.9114,
+    "30daysAgo": 12.80189,
+    "60daysAgo": 12.9191,
     "90daysAgo": 12.91697,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 10.69209,
-    "7daysAgo": 10.67048,
-    "30daysAgo": 10.69329,
-    "60daysAgo": 10.55353,
+    "current": 10.69057,
+    "7daysAgo": 10.6722,
+    "30daysAgo": 10.69553,
+    "60daysAgo": 10.5688,
     "90daysAgo": 10.52931,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:43.507701"
+  "_fetched": "2026-12-15T15:40:05.561516"
  },
  "META": {
   "v": {
@@ -243,30 +243,30 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:43.793996"
+  "_fetched": "2026-12-15T15:40:05.860760"
  },
  "AVGO": {
   "v": {
    "0q": {
-    "current": 4.26081,
+    "current": 4.26137,
     "7daysAgo": 4.08578,
     "30daysAgo": 4.08779,
-    "60daysAgo": 4.07938,
+    "60daysAgo": 4.08301,
     "90daysAgo": 4.07566,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 4.62099,
-    "7daysAgo": 4.45971,
+    "current": 4.62332,
+    "7daysAgo": 4.46566,
     "30daysAgo": 4.47971,
-    "60daysAgo": 4.46513,
+    "60daysAgo": 4.46915,
     "90daysAgo": 4.46027,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 19.75731,
+    "current": 19.76337,
     "7daysAgo": 19.30612,
     "30daysAgo": 19.39767,
     "60daysAgo": 19.36619,
@@ -275,16 +275,16 @@
     "methodology": null
    },
    "+1y": {
-    "current": 30.68667,
-    "7daysAgo": 30.18911,
-    "30daysAgo": 30.36103,
-    "60daysAgo": 30.273,
+    "current": 30.68706,
+    "7daysAgo": 30.15424,
+    "30daysAgo": 30.50431,
+    "60daysAgo": 30.36495,
     "90daysAgo": 30.29366,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:44.082758"
+  "_fetched": "2026-12-15T15:40:06.151917"
  },
  "TSM": {
   "v": {
@@ -292,17 +292,17 @@
     "current": 5.1641,
     "7daysAgo": 5.1641,
     "30daysAgo": 5.1641,
-    "60daysAgo": 4.96547,
-    "90daysAgo": 4.96788,
+    "60daysAgo": 5.1641,
+    "90daysAgo": 4.96547,
     "currency": null,
     "methodology": null
    },
    "+1q": {
     "current": 5.21602,
-    "7daysAgo": 5.19402,
+    "7daysAgo": 5.21602,
     "30daysAgo": 5.19402,
-    "60daysAgo": 4.96747,
-    "90daysAgo": 4.95592,
+    "60daysAgo": 5.19402,
+    "90daysAgo": 4.96747,
     "currency": null,
     "methodology": null
    },
@@ -310,27 +310,27 @@
     "current": 17.50426,
     "7daysAgo": 17.50426,
     "30daysAgo": 17.50426,
-    "60daysAgo": 16.92658,
-    "90daysAgo": 16.89017,
+    "60daysAgo": 17.45968,
+    "90daysAgo": 16.92658,
     "currency": null,
     "methodology": null
    },
    "+1y": {
     "current": 23.41529,
-    "7daysAgo": 23.38529,
+    "7daysAgo": 23.41529,
     "30daysAgo": 23.38529,
-    "60daysAgo": 21.91887,
-    "90daysAgo": 21.77452,
+    "60daysAgo": 23.00206,
+    "90daysAgo": 21.91887,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:44.368430"
+  "_fetched": "2026-12-15T15:40:06.440719"
  },
  "MU": {
   "v": {
    "0q": {
-    "current": 38.36483,
+    "current": 38.44403,
     "7daysAgo": 38.26467,
     "30daysAgo": 38.29128,
     "60daysAgo": 38.27861,
@@ -339,7 +339,7 @@
     "methodology": null
    },
    "+1q": {
-    "current": 42.30781,
+    "current": 42.24422,
     "7daysAgo": 42.1501,
     "30daysAgo": 42.24979,
     "60daysAgo": 42.24048,
@@ -348,7 +348,7 @@
     "methodology": null
    },
    "0y": {
-    "current": 175.5143,
+    "current": 175.04932,
     "7daysAgo": 175.28944,
     "30daysAgo": 175.4103,
     "60daysAgo": 175.42442,
@@ -357,7 +357,7 @@
     "methodology": null
    },
    "+1y": {
-    "current": 203.1113,
+    "current": 203.72305,
     "7daysAgo": 204.91415,
     "30daysAgo": 207.76048,
     "60daysAgo": 206.89381,
@@ -366,12 +366,12 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:44.656894"
+  "_fetched": "2026-12-15T15:40:06.734292"
  },
  "AMD": {
   "v": {
    "0q": {
-    "current": 2.93078,
+    "current": 2.93236,
     "7daysAgo": 2.93078,
     "30daysAgo": 2.92794,
     "60daysAgo": 2.65307,
@@ -389,7 +389,7 @@
     "methodology": null
    },
    "0y": {
-    "current": 8.08363,
+    "current": 8.08494,
     "7daysAgo": 8.08682,
     "30daysAgo": 8.08438,
     "60daysAgo": 7.61007,
@@ -398,7 +398,7 @@
     "methodology": null
    },
    "+1y": {
-    "current": 17.6388,
+    "current": 17.64064,
     "7daysAgo": 17.60615,
     "30daysAgo": 17.69068,
     "60daysAgo": 15.81579,
@@ -407,48 +407,48 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:44.949551"
+  "_fetched": "2026-12-15T15:40:07.032401"
  },
  "QCOM": {
   "v": {
    "0q": {
     "current": 2.25456,
-    "7daysAgo": 2.25514,
-    "30daysAgo": 2.26991,
-    "60daysAgo": 2.27231,
-    "90daysAgo": 2.27222,
+    "7daysAgo": 2.25456,
+    "30daysAgo": 2.25648,
+    "60daysAgo": 2.26991,
+    "90daysAgo": 2.27231,
     "currency": null,
     "methodology": null
    },
    "+1q": {
     "current": 2.26307,
-    "7daysAgo": 2.26479,
-    "30daysAgo": 2.31411,
-    "60daysAgo": 2.31611,
-    "90daysAgo": 2.31433,
+    "7daysAgo": 2.26307,
+    "30daysAgo": 2.26692,
+    "60daysAgo": 2.31411,
+    "90daysAgo": 2.31611,
     "currency": null,
     "methodology": null
    },
    "0y": {
     "current": 9.62328,
-    "7daysAgo": 9.62373,
-    "30daysAgo": 10.14111,
-    "60daysAgo": 10.17842,
-    "90daysAgo": 10.19928,
+    "7daysAgo": 9.62328,
+    "30daysAgo": 9.64039,
+    "60daysAgo": 10.17195,
+    "90daysAgo": 10.18577,
     "currency": null,
     "methodology": null
    },
    "+1y": {
     "current": 12.14303,
-    "7daysAgo": 12.1817,
-    "30daysAgo": 12.84954,
-    "60daysAgo": 12.9303,
-    "90daysAgo": 13.00622,
+    "7daysAgo": 12.14303,
+    "30daysAgo": 12.2067,
+    "60daysAgo": 12.88943,
+    "90daysAgo": 12.95421,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:45.238323"
+  "_fetched": "2026-12-15T15:40:07.339136"
  },
  "INTC": {
   "v": {
@@ -456,7 +456,7 @@
     "current": 0.24892,
     "7daysAgo": 0.24892,
     "30daysAgo": 0.24895,
-    "60daysAgo": 0.4317,
+    "60daysAgo": 0.43559,
     "90daysAgo": 0.42739,
     "currency": null,
     "methodology": null
@@ -465,7 +465,7 @@
     "current": 0.27067,
     "7daysAgo": 0.26889,
     "30daysAgo": 0.26978,
-    "60daysAgo": 0.39294,
+    "60daysAgo": 0.40036,
     "90daysAgo": 0.38464,
     "currency": null,
     "methodology": null
@@ -474,22 +474,22 @@
     "current": 1.48572,
     "7daysAgo": 1.48572,
     "30daysAgo": 1.48664,
-    "60daysAgo": 1.52147,
+    "60daysAgo": 1.52805,
     "90daysAgo": 1.51462,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 1.79134,
+    "current": 1.79401,
     "7daysAgo": 1.78829,
     "30daysAgo": 1.79046,
-    "60daysAgo": 2.08252,
+    "60daysAgo": 2.10491,
     "90daysAgo": 2.04479,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:45.530763"
+  "_fetched": "2026-12-15T15:40:07.628444"
  },
  "ASML": {
   "v": {
@@ -512,33 +512,33 @@
     "methodology": null
    },
    "0y": {
-    "current": 41.37124,
-    "7daysAgo": 41.38058,
+    "current": 41.45844,
+    "7daysAgo": 41.37124,
     "30daysAgo": 41.38058,
-    "60daysAgo": 38.34441,
-    "90daysAgo": 38.1896,
+    "60daysAgo": 40.56399,
+    "90daysAgo": 38.18959,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 56.9816,
-    "7daysAgo": 56.94492,
+    "current": 57.1042,
+    "7daysAgo": 56.9816,
     "30daysAgo": 56.94492,
-    "60daysAgo": 51.73157,
-    "90daysAgo": 51.70991,
+    "60daysAgo": 55.33477,
+    "90daysAgo": 51.72218,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:45.820167"
+  "_fetched": "2026-12-15T15:40:07.922254"
  },
  "AMAT": {
   "v": {
    "0q": {
     "current": 4.36824,
     "7daysAgo": 4.37039,
-    "30daysAgo": 4.22597,
-    "60daysAgo": 4.21072,
+    "30daysAgo": 4.35575,
+    "60daysAgo": 4.22531,
     "90daysAgo": 4.19781,
     "currency": null,
     "methodology": null
@@ -546,14 +546,14 @@
    "+1q": {
     "current": 4.64637,
     "7daysAgo": 4.64851,
-    "30daysAgo": 4.5298,
-    "60daysAgo": 4.50273,
+    "30daysAgo": 4.64135,
+    "60daysAgo": 4.51731,
     "90daysAgo": 4.49356,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 19.40226,
+    "current": 19.40198,
     "7daysAgo": 19.28089,
     "30daysAgo": 19.16862,
     "60daysAgo": 18.5995,
@@ -562,7 +562,7 @@
     "methodology": null
    },
    "+1y": {
-    "current": 24.93668,
+    "current": 24.89535,
     "7daysAgo": 24.76466,
     "30daysAgo": 24.98457,
     "60daysAgo": 23.61404,
@@ -571,7 +571,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:46.109598"
+  "_fetched": "2026-12-15T15:40:08.210755"
  },
  "LRCX": {
   "v": {
@@ -579,7 +579,7 @@
     "current": 2.34941,
     "7daysAgo": 2.34941,
     "30daysAgo": 2.34922,
-    "60daysAgo": 2.30883,
+    "60daysAgo": 2.31167,
     "90daysAgo": 2.30683,
     "currency": null,
     "methodology": null
@@ -588,7 +588,7 @@
     "current": 2.47898,
     "7daysAgo": 2.48013,
     "30daysAgo": 2.47891,
-    "60daysAgo": 2.42016,
+    "60daysAgo": 2.42265,
     "90daysAgo": 2.41856,
     "currency": null,
     "methodology": null
@@ -597,7 +597,7 @@
     "current": 9.65622,
     "7daysAgo": 9.65557,
     "30daysAgo": 9.65346,
-    "60daysAgo": 9.47081,
+    "60daysAgo": 9.47647,
     "90daysAgo": 9.46911,
     "currency": null,
     "methodology": null
@@ -606,13 +606,13 @@
     "current": 12.21254,
     "7daysAgo": 12.2511,
     "30daysAgo": 12.26311,
-    "60daysAgo": 11.75877,
+    "60daysAgo": 11.76569,
     "90daysAgo": 11.65184,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:46.400827"
+  "_fetched": "2026-12-15T15:40:08.517255"
  },
  "KLAC": {
   "v": {
@@ -620,7 +620,7 @@
     "current": 1.4492,
     "7daysAgo": 1.4492,
     "30daysAgo": 1.44921,
-    "60daysAgo": 1.36195,
+    "60daysAgo": 1.35935,
     "90daysAgo": 1.36058,
     "currency": null,
     "methodology": null
@@ -644,7 +644,7 @@
     "methodology": null
    },
    "+1y": {
-    "current": 7.09214,
+    "current": 7.07518,
     "7daysAgo": 7.11015,
     "30daysAgo": 7.09884,
     "60daysAgo": 6.74039,
@@ -653,7 +653,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:46.688293"
+  "_fetched": "2026-12-15T15:40:08.808187"
  },
  "ADBE": {
   "v": {
@@ -685,80 +685,80 @@
     "methodology": null
    },
    "+1y": {
-    "current": 30.88033,
-    "7daysAgo": 30.9952,
+    "current": 30.80575,
+    "7daysAgo": 30.95851,
     "30daysAgo": 30.9952,
-    "60daysAgo": 31.22594,
-    "90daysAgo": 31.42003,
+    "60daysAgo": 31.20372,
+    "90daysAgo": 31.38146,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:46.979526"
+  "_fetched": "2026-12-15T15:40:09.096384"
  },
  "CRM": {
   "v": {
    "0q": {
-    "current": 3.42888,
-    "7daysAgo": 3.45861,
+    "current": 3.42843,
+    "7daysAgo": 3.42805,
     "30daysAgo": 3.55693,
-    "60daysAgo": 3.5562,
+    "60daysAgo": 3.55791,
     "90daysAgo": 3.55202,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.80218,
-    "7daysAgo": 3.7992,
+    "current": 3.80462,
+    "7daysAgo": 3.80218,
     "30daysAgo": 3.76547,
-    "60daysAgo": 3.76841,
+    "60daysAgo": 3.76664,
     "90daysAgo": 3.76686,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 17.28948,
-    "7daysAgo": 17.26696,
+    "current": 17.29009,
+    "7daysAgo": 17.27213,
     "30daysAgo": 16.75484,
     "60daysAgo": 16.7558,
-    "90daysAgo": 16.69556,
+    "90daysAgo": 16.69624,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 16.0997,
-    "7daysAgo": 16.12104,
+    "current": 16.10291,
+    "7daysAgo": 16.12797,
     "30daysAgo": 16.01523,
     "60daysAgo": 16.02297,
-    "90daysAgo": 16.00817,
+    "90daysAgo": 16.02113,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:47.271254"
+  "_fetched": "2026-12-15T15:40:09.383601"
  },
  "ORCL": {
   "v": {
    "0q": {
-    "current": 1.88956,
-    "7daysAgo": 1.88999,
-    "30daysAgo": 1.89,
-    "60daysAgo": 1.8933,
-    "90daysAgo": 1.89225,
+    "current": 2.06462,
+    "7daysAgo": 2.02053,
+    "30daysAgo": 2.02056,
+    "60daysAgo": 2.02243,
+    "90daysAgo": 2.02198,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.02122,
-    "7daysAgo": 2.02078,
-    "30daysAgo": 2.02081,
-    "60daysAgo": 2.02263,
-    "90daysAgo": 2.0213,
+    "current": 2.18012,
+    "7daysAgo": 2.30643,
+    "30daysAgo": 2.30643,
+    "60daysAgo": 2.30205,
+    "90daysAgo": 2.30324,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 8.15156,
+    "current": 8.17949,
     "7daysAgo": 8.15047,
     "30daysAgo": 8.15047,
     "60daysAgo": 8.14059,
@@ -767,23 +767,23 @@
     "methodology": null
    },
    "+1y": {
-    "current": 11.03991,
+    "current": 10.89771,
     "7daysAgo": 11.05881,
     "30daysAgo": 11.05881,
-    "60daysAgo": 10.99899,
-    "90daysAgo": 10.98401,
+    "60daysAgo": 10.99155,
+    "90daysAgo": 10.99386,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:47.557876"
+  "_fetched": "2026-12-15T15:40:09.671800"
  },
  "CSCO": {
   "v": {
    "0q": {
     "current": 1.34579,
     "7daysAgo": 1.34579,
-    "30daysAgo": 1.22801,
+    "30daysAgo": 1.34606,
     "60daysAgo": 1.23062,
     "90daysAgo": 1.23212,
     "currency": null,
@@ -792,7 +792,7 @@
    "+1q": {
     "current": 1.34126,
     "7daysAgo": 1.34126,
-    "30daysAgo": 1.25276,
+    "30daysAgo": 1.34036,
     "60daysAgo": 1.25307,
     "90daysAgo": 1.25309,
     "currency": null,
@@ -801,7 +801,7 @@
    "0y": {
     "current": 5.47566,
     "7daysAgo": 5.47566,
-    "30daysAgo": 5.14447,
+    "30daysAgo": 5.50353,
     "60daysAgo": 5.14597,
     "90daysAgo": 5.14263,
     "currency": null,
@@ -810,96 +810,96 @@
    "+1y": {
     "current": 6.04935,
     "7daysAgo": 6.04935,
-    "30daysAgo": 5.62693,
-    "60daysAgo": 5.62092,
+    "30daysAgo": 6.00651,
+    "60daysAgo": 5.62203,
     "90daysAgo": 5.60226,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:47.843935"
+  "_fetched": "2026-12-15T15:40:09.961482"
  },
  "IBM": {
   "v": {
    "0q": {
-    "current": 4.62972,
-    "7daysAgo": 4.62568,
+    "current": 4.6238,
+    "7daysAgo": 4.6299,
     "30daysAgo": 4.62568,
-    "60daysAgo": 4.61643,
+    "60daysAgo": 4.61538,
     "90daysAgo": 4.60169,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.14682,
-    "7daysAgo": 2.14728,
+    "current": 2.14739,
+    "7daysAgo": 2.14682,
     "30daysAgo": 2.14728,
-    "60daysAgo": 2.14062,
+    "60daysAgo": 2.14478,
     "90daysAgo": 2.13895,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 12.41637,
+    "current": 12.41195,
     "7daysAgo": 12.41639,
     "30daysAgo": 12.42378,
-    "60daysAgo": 12.31285,
+    "60daysAgo": 12.31243,
     "90daysAgo": 12.32077,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 13.25228,
-    "7daysAgo": 13.24268,
+    "current": 13.25921,
+    "7daysAgo": 13.24308,
     "30daysAgo": 13.23863,
-    "60daysAgo": 13.15241,
+    "60daysAgo": 13.15408,
     "90daysAgo": 13.16241,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:48.129567"
+  "_fetched": "2026-12-15T15:40:10.257233"
  },
  "TXN": {
   "v": {
    "0q": {
-    "current": 2.62037,
+    "current": 2.62078,
     "7daysAgo": 2.62037,
     "30daysAgo": 2.62037,
-    "60daysAgo": 2.28002,
+    "60daysAgo": 2.28485,
     "90daysAgo": 2.28002,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.61968,
+    "current": 2.62105,
     "7daysAgo": 2.61968,
     "30daysAgo": 2.61695,
-    "60daysAgo": 2.26287,
+    "60daysAgo": 2.27207,
     "90daysAgo": 2.26287,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 9.05591,
-    "7daysAgo": 9.05576,
+    "current": 9.05663,
+    "7daysAgo": 9.05591,
     "30daysAgo": 9.05576,
-    "60daysAgo": 8.50349,
+    "60daysAgo": 8.51695,
     "90daysAgo": 8.50803,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 11.59545,
-    "7daysAgo": 11.58989,
-    "30daysAgo": 11.55494,
-    "60daysAgo": 10.13289,
+    "current": 11.59656,
+    "7daysAgo": 11.59545,
+    "30daysAgo": 11.57938,
+    "60daysAgo": 10.18324,
     "90daysAgo": 10.1005,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:48.415614"
+  "_fetched": "2026-12-15T15:40:10.583535"
  },
  "JPM": {
   "v": {
@@ -940,7 +940,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:48.703013"
+  "_fetched": "2026-12-15T15:40:10.872107"
  },
  "BAC": {
   "v": {
@@ -981,15 +981,15 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:48.990281"
+  "_fetched": "2026-12-15T15:40:11.196621"
  },
  "WFC": {
   "v": {
    "0q": {
     "current": 1.8587,
-    "7daysAgo": 1.86441,
+    "7daysAgo": 1.86465,
     "30daysAgo": 1.86388,
-    "60daysAgo": 1.89205,
+    "60daysAgo": 1.86199,
     "90daysAgo": 1.86312,
     "currency": null,
     "methodology": null
@@ -998,31 +998,31 @@
     "current": 1.78974,
     "7daysAgo": 1.79236,
     "30daysAgo": 1.78653,
-    "60daysAgo": 1.75435,
+    "60daysAgo": 1.77476,
     "90daysAgo": 1.75705,
     "currency": null,
     "methodology": null
    },
    "0y": {
     "current": 7.33326,
-    "7daysAgo": 7.34171,
+    "7daysAgo": 7.33807,
     "30daysAgo": 7.34156,
-    "60daysAgo": 7.33811,
+    "60daysAgo": 7.33647,
     "90daysAgo": 7.30505,
     "currency": null,
     "methodology": null
    },
    "+1y": {
     "current": 8.05897,
-    "7daysAgo": 8.04818,
+    "7daysAgo": 8.05909,
     "30daysAgo": 8.05513,
-    "60daysAgo": 8.05251,
+    "60daysAgo": 8.04856,
     "90daysAgo": 7.96259,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:49.278626"
+  "_fetched": "2026-12-15T15:40:11.482753"
  },
  "GS": {
   "v": {
@@ -1063,7 +1063,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:49.569079"
+  "_fetched": "2026-12-15T15:40:11.773636"
  },
  "MS": {
   "v": {
@@ -1104,7 +1104,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:49.857955"
+  "_fetched": "2026-12-15T15:40:12.064437"
  },
  "V": {
   "v": {
@@ -1145,15 +1145,15 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:50.144333"
+  "_fetched": "2026-12-15T15:40:12.351004"
  },
  "MA": {
   "v": {
    "0q": {
-    "current": 5.11144,
-    "7daysAgo": 5.11319,
-    "30daysAgo": 5.11666,
-    "60daysAgo": 5.17067,
+    "current": 5.10935,
+    "7daysAgo": 5.1119,
+    "30daysAgo": 5.11389,
+    "60daysAgo": 5.17731,
     "90daysAgo": 5.17032,
     "currency": null,
     "methodology": null
@@ -1168,25 +1168,25 @@
     "methodology": null
    },
    "0y": {
-    "current": 20.05559,
-    "7daysAgo": 20.0583,
-    "30daysAgo": 20.05991,
-    "60daysAgo": 19.93029,
+    "current": 20.05398,
+    "7daysAgo": 20.0573,
+    "30daysAgo": 20.05789,
+    "60daysAgo": 19.9366,
     "90daysAgo": 19.93029,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 23.19687,
-    "7daysAgo": 23.18946,
-    "30daysAgo": 23.16243,
-    "60daysAgo": 23.03455,
+    "current": 23.18772,
+    "7daysAgo": 23.18779,
+    "30daysAgo": 23.1648,
+    "60daysAgo": 23.06417,
     "90daysAgo": 23.02481,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:50.432364"
+  "_fetched": "2026-12-15T15:40:12.638814"
  },
  "PYPL": {
   "v": {
@@ -1227,7 +1227,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:50.717768"
+  "_fetched": "2026-12-15T15:40:12.927418"
  },
  "BRK-B": {
   "v": {
@@ -1268,97 +1268,97 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:51.002366"
+  "_fetched": "2026-12-15T15:40:13.224843"
  },
  "UNH": {
   "v": {
    "0q": {
-    "current": 2.27046,
+    "current": 2.26959,
     "7daysAgo": 2.26915,
-    "30daysAgo": 2.26306,
-    "60daysAgo": 2.10253,
-    "90daysAgo": 2.13627,
+    "30daysAgo": 2.27275,
+    "60daysAgo": 2.25056,
+    "90daysAgo": 2.11888,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 8.1859,
+    "current": 8.18414,
     "7daysAgo": 8.18169,
     "30daysAgo": 8.16815,
-    "60daysAgo": 8.12892,
+    "60daysAgo": 8.19815,
     "90daysAgo": 8.12298,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 20.6075,
+    "current": 20.60676,
     "7daysAgo": 20.60601,
-    "30daysAgo": 20.59138,
-    "60daysAgo": 19.86738,
+    "30daysAgo": 20.51936,
+    "60daysAgo": 20.52205,
     "90daysAgo": 19.81226,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 23.45884,
+    "current": 23.45847,
     "7daysAgo": 23.45686,
-    "30daysAgo": 23.28611,
-    "60daysAgo": 22.61019,
-    "90daysAgo": 22.43537,
+    "30daysAgo": 23.33072,
+    "60daysAgo": 23.13776,
+    "90daysAgo": 22.54557,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:51.291511"
+  "_fetched": "2026-12-15T15:40:13.511414"
  },
  "JNJ": {
   "v": {
    "0q": {
-    "current": 2.52426,
-    "7daysAgo": 2.86387,
+    "current": 2.41551,
+    "7daysAgo": 2.01,
     "30daysAgo": 2.91505,
-    "60daysAgo": 2.93906,
-    "90daysAgo": 3.025,
+    "60daysAgo": 2.92505,
+    "90daysAgo": 2.968,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.65838,
-    "7daysAgo": 2.67588,
-    "30daysAgo": 2.67529,
-    "60daysAgo": 2.84427,
+    "current": 2.64359,
+    "7daysAgo": 2.67463,
+    "30daysAgo": 2.67387,
+    "60daysAgo": 2.71272,
     "90daysAgo": 2.775,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 10.71319,
-    "7daysAgo": 10.99565,
+    "current": 10.5941,
+    "7daysAgo": 10.2425,
     "30daysAgo": 11.11973,
-    "60daysAgo": 11.06794,
-    "90daysAgo": 11.076,
+    "60daysAgo": 11.11961,
+    "90daysAgo": 11.065,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 11.29035,
-    "7daysAgo": 11.56501,
+    "current": 11.2851,
+    "7daysAgo": 11.56196,
     "30daysAgo": 11.6224,
-    "60daysAgo": 12.31916,
-    "90daysAgo": 12.45,
+    "60daysAgo": 11.70643,
+    "90daysAgo": 12.285,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:51.576864"
+  "_fetched": "2026-12-15T15:40:13.797817"
  },
  "PFE": {
   "v": {
    "0q": {
-    "current": 0.68172,
+    "current": 0.68228,
     "7daysAgo": 0.68172,
     "30daysAgo": 0.69049,
-    "60daysAgo": 0.70415,
+    "60daysAgo": 0.70554,
     "90daysAgo": 0.70821,
     "currency": null,
     "methodology": null
@@ -1367,72 +1367,72 @@
     "current": 0.7025,
     "7daysAgo": 0.7025,
     "30daysAgo": 0.6975,
-    "60daysAgo": 0.67857,
+    "60daysAgo": 0.67714,
     "90daysAgo": 0.67,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 3.04873,
+    "current": 3.04917,
     "7daysAgo": 3.04873,
-    "30daysAgo": 3.04886,
-    "60daysAgo": 2.96391,
+    "30daysAgo": 3.05146,
+    "60daysAgo": 2.95983,
     "90daysAgo": 2.97662,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 2.94013,
+    "current": 2.93597,
     "7daysAgo": 2.95222,
-    "30daysAgo": 2.94454,
-    "60daysAgo": 2.8872,
+    "30daysAgo": 2.94829,
+    "60daysAgo": 2.88608,
     "90daysAgo": 2.897,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:51.862564"
+  "_fetched": "2026-12-15T15:40:14.080308"
  },
  "MRK": {
   "v": {
    "0q": {
-    "current": 1.7452,
+    "current": 1.74468,
     "7daysAgo": 1.7452,
     "30daysAgo": 1.75794,
-    "60daysAgo": 1.95132,
+    "60daysAgo": 1.95763,
     "90daysAgo": 1.95469,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.12889,
+    "current": 2.12778,
     "7daysAgo": 2.12889,
     "30daysAgo": 2.12889,
-    "60daysAgo": 2.16,
+    "60daysAgo": 2.15333,
     "90daysAgo": 2.20833,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 2.7901,
+    "current": 2.78973,
     "7daysAgo": 2.78767,
     "30daysAgo": 2.77993,
-    "60daysAgo": 2.68741,
+    "60daysAgo": 2.6598,
     "90daysAgo": 2.74515,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 8.9214,
+    "current": 8.91102,
     "7daysAgo": 8.95594,
     "30daysAgo": 8.98097,
-    "60daysAgo": 9.3193,
+    "60daysAgo": 9.32141,
     "90daysAgo": 9.55054,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:52.149784"
+  "_fetched": "2026-12-15T15:40:14.372107"
  },
  "ABBV": {
   "v": {
@@ -1458,27 +1458,27 @@
     "current": 13.98647,
     "7daysAgo": 13.98424,
     "30daysAgo": 13.98182,
-    "60daysAgo": 13.96625,
+    "60daysAgo": 13.96107,
     "90daysAgo": 14.00854,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 16.2271,
+    "current": 16.23469,
     "7daysAgo": 16.22362,
     "30daysAgo": 16.1962,
-    "60daysAgo": 16.21769,
+    "60daysAgo": 16.21435,
     "90daysAgo": 16.26754,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:52.436465"
+  "_fetched": "2026-12-15T15:40:14.660719"
  },
  "LLY": {
   "v": {
    "0q": {
-    "current": 11.27061,
+    "current": 11.25324,
     "7daysAgo": 11.25731,
     "30daysAgo": 11.22021,
     "60daysAgo": 10.09501,
@@ -1487,7 +1487,7 @@
     "methodology": null
    },
    "+1q": {
-    "current": 10.86429,
+    "current": 10.795,
     "7daysAgo": 10.93667,
     "30daysAgo": 10.93667,
     "60daysAgo": 10.08667,
@@ -1496,33 +1496,33 @@
     "methodology": null
    },
    "0y": {
-    "current": 35.67907,
-    "7daysAgo": 35.48566,
+    "current": 35.62291,
+    "7daysAgo": 35.57463,
     "30daysAgo": 35.3865,
-    "60daysAgo": 35.18924,
-    "90daysAgo": 36.70815,
+    "60daysAgo": 35.21534,
+    "90daysAgo": 36.72815,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 50.9492,
-    "7daysAgo": 51.08293,
+    "current": 51.05136,
+    "7daysAgo": 50.81938,
     "30daysAgo": 50.64068,
-    "60daysAgo": 47.56679,
-    "90daysAgo": 47.24285,
+    "60daysAgo": 47.4758,
+    "90daysAgo": 47.31582,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:52.723740"
+  "_fetched": "2026-12-15T15:40:14.946289"
  },
  "AMGN": {
   "v": {
    "0q": {
-    "current": 5.606,
-    "7daysAgo": 5.60526,
-    "30daysAgo": 5.63804,
-    "60daysAgo": 5.80893,
+    "current": 5.60859,
+    "7daysAgo": 5.606,
+    "30daysAgo": 5.6433,
+    "60daysAgo": 5.77594,
     "90daysAgo": 5.80226,
     "currency": null,
     "methodology": null
@@ -1537,25 +1537,25 @@
     "methodology": null
    },
    "0y": {
-    "current": 23.55362,
+    "current": 23.55538,
     "7daysAgo": 23.55299,
-    "30daysAgo": 23.50548,
-    "60daysAgo": 23.03515,
+    "30daysAgo": 23.5286,
+    "60daysAgo": 23.01071,
     "90daysAgo": 23.04171,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 25.17523,
-    "7daysAgo": 25.1733,
-    "30daysAgo": 25.00573,
-    "60daysAgo": 24.48379,
+    "current": 25.18052,
+    "7daysAgo": 25.17477,
+    "30daysAgo": 25.04794,
+    "60daysAgo": 24.51066,
     "90daysAgo": 24.40275,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:53.010913"
+  "_fetched": "2026-12-15T15:40:15.232239"
  },
  "CVS": {
   "v": {
@@ -1596,54 +1596,54 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:53.299967"
+  "_fetched": "2026-12-15T15:40:15.524502"
  },
  "XOM": {
   "v": {
    "0q": {
-    "current": 4.06916,
-    "7daysAgo": 4.09489,
-    "30daysAgo": 4.07358,
-    "60daysAgo": 3.35712,
+    "current": 4.05087,
+    "7daysAgo": 4.12458,
+    "30daysAgo": 4.08955,
+    "60daysAgo": 3.40024,
     "90daysAgo": 3.05607,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.51525,
-    "7daysAgo": 3.54158,
-    "30daysAgo": 3.42686,
-    "60daysAgo": 2.95356,
+    "current": 3.5073,
+    "7daysAgo": 3.58768,
+    "30daysAgo": 3.52021,
+    "60daysAgo": 3.00919,
     "90daysAgo": 2.8268,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 13.65367,
-    "7daysAgo": 13.68409,
-    "30daysAgo": 13.66168,
-    "60daysAgo": 12.4919,
+    "current": 13.60492,
+    "7daysAgo": 13.70009,
+    "30daysAgo": 13.68833,
+    "60daysAgo": 12.5419,
     "90daysAgo": 11.73861,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 12.29804,
-    "7daysAgo": 12.38853,
-    "30daysAgo": 12.45608,
-    "60daysAgo": 11.45978,
+    "current": 12.29652,
+    "7daysAgo": 12.38519,
+    "30daysAgo": 12.53566,
+    "60daysAgo": 11.60296,
     "90daysAgo": 10.75521,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:53.586444"
+  "_fetched": "2026-12-15T15:40:15.812556"
  },
  "CVX": {
   "v": {
    "0q": {
-    "current": 5.59997,
-    "7daysAgo": 5.63535,
+    "current": 5.5995,
+    "7daysAgo": 5.66826,
     "30daysAgo": 5.65259,
     "60daysAgo": 5.07322,
     "90daysAgo": 4.06828,
@@ -1651,8 +1651,8 @@
     "methodology": null
    },
    "+1q": {
-    "current": 4.68039,
-    "7daysAgo": 4.71393,
+    "current": 4.68616,
+    "7daysAgo": 4.77418,
     "30daysAgo": 4.6911,
     "60daysAgo": 4.16286,
     "90daysAgo": 3.4246,
@@ -1660,8 +1660,8 @@
     "methodology": null
    },
    "0y": {
-    "current": 18.36309,
-    "7daysAgo": 18.39295,
+    "current": 18.36217,
+    "7daysAgo": 18.41253,
     "30daysAgo": 18.27622,
     "60daysAgo": 17.2169,
     "90daysAgo": 16.13476,
@@ -1669,8 +1669,8 @@
     "methodology": null
    },
    "+1y": {
-    "current": 16.45514,
-    "7daysAgo": 16.50473,
+    "current": 16.48014,
+    "7daysAgo": 16.44858,
     "30daysAgo": 16.52701,
     "60daysAgo": 15.23023,
     "90daysAgo": 13.47184,
@@ -1678,138 +1678,138 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:53.873534"
+  "_fetched": "2026-12-15T15:40:16.099868"
  },
  "COP": {
   "v": {
    "0q": {
-    "current": 3.54705,
-    "7daysAgo": 3.60508,
-    "30daysAgo": 3.54504,
-    "60daysAgo": 3.01956,
-    "90daysAgo": 2.62027,
+    "current": 3.54209,
+    "7daysAgo": 3.57639,
+    "30daysAgo": 3.62908,
+    "60daysAgo": 3.15664,
+    "90daysAgo": 2.66526,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 3.02417,
-    "7daysAgo": 3.11584,
-    "30daysAgo": 3.10369,
-    "60daysAgo": 2.66966,
+    "current": 3.01025,
+    "7daysAgo": 3.08594,
+    "30daysAgo": 3.17569,
+    "60daysAgo": 2.81109,
     "90daysAgo": 2.42294,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 11.94463,
-    "7daysAgo": 11.96859,
-    "30daysAgo": 11.86042,
-    "60daysAgo": 10.93944,
+    "current": 11.91814,
+    "7daysAgo": 11.98002,
+    "30daysAgo": 11.96394,
+    "60daysAgo": 11.13384,
     "90daysAgo": 10.42171,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 11.14112,
-    "7daysAgo": 11.4346,
-    "30daysAgo": 11.37318,
-    "60daysAgo": 10.05067,
-    "90daysAgo": 9.5559,
+    "current": 11.02515,
+    "7daysAgo": 11.3842,
+    "30daysAgo": 11.49661,
+    "60daysAgo": 10.3422,
+    "90daysAgo": 9.5582,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:54.159805"
+  "_fetched": "2026-12-15T15:40:16.387609"
  },
  "SLB": {
   "v": {
    "0q": {
-    "current": 0.74487,
+    "current": 0.74367,
     "7daysAgo": 0.74487,
     "30daysAgo": 0.74487,
-    "60daysAgo": 0.77068,
+    "60daysAgo": 0.76137,
     "90daysAgo": 0.78657,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 0.6447,
+    "current": 0.64204,
     "7daysAgo": 0.6447,
     "30daysAgo": 0.64316,
-    "60daysAgo": 0.66511,
-    "90daysAgo": 0.66995,
+    "60daysAgo": 0.66254,
+    "90daysAgo": 0.66663,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 2.45216,
+    "current": 2.4518,
     "7daysAgo": 2.45216,
     "30daysAgo": 2.45216,
-    "60daysAgo": 2.48274,
+    "60daysAgo": 2.47182,
     "90daysAgo": 2.50268,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 3.06733,
+    "current": 3.0763,
     "7daysAgo": 3.06733,
     "30daysAgo": 3.07816,
-    "60daysAgo": 3.17225,
+    "60daysAgo": 3.15853,
     "90daysAgo": 3.19839,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:54.447257"
+  "_fetched": "2026-12-15T15:40:16.688564"
  },
  "NEE": {
   "v": {
    "0q": {
-    "current": 0.57677,
-    "7daysAgo": 0.5726,
+    "current": 0.55685,
+    "7daysAgo": 0.57677,
     "30daysAgo": 0.57344,
-    "60daysAgo": 0.62142,
+    "60daysAgo": 0.62309,
     "90daysAgo": 0.62337,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 1.10083,
+    "current": 1.09972,
     "7daysAgo": 1.10083,
     "30daysAgo": 1.08972,
-    "60daysAgo": 1.06893,
+    "60daysAgo": 1.07116,
     "90daysAgo": 1.0663,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 4.02412,
+    "current": 4.0227,
     "7daysAgo": 4.02412,
     "30daysAgo": 4.02862,
-    "60daysAgo": 4.03704,
+    "60daysAgo": 4.03404,
     "90daysAgo": 4.05215,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 4.37092,
+    "current": 4.36932,
     "7daysAgo": 4.37092,
     "30daysAgo": 4.37527,
-    "60daysAgo": 4.37634,
+    "60daysAgo": 4.37316,
     "90daysAgo": 4.39474,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:54.732819"
+  "_fetched": "2026-12-15T15:40:16.984571"
  },
  "DUK": {
   "v": {
    "0q": {
     "current": 1.42614,
     "7daysAgo": 1.42614,
-    "30daysAgo": 1.47147,
-    "60daysAgo": 1.54078,
+    "30daysAgo": 1.45569,
+    "60daysAgo": 1.54118,
     "90daysAgo": 1.54962,
     "currency": null,
     "methodology": null
@@ -1817,8 +1817,8 @@
    "+1q": {
     "current": 1.94436,
     "7daysAgo": 1.94325,
-    "30daysAgo": 1.94289,
-    "60daysAgo": 1.93895,
+    "30daysAgo": 1.94436,
+    "60daysAgo": 1.93845,
     "90daysAgo": 1.9844,
     "currency": null,
     "methodology": null
@@ -1826,8 +1826,8 @@
    "0y": {
     "current": 6.75752,
     "7daysAgo": 6.75752,
-    "30daysAgo": 6.74196,
-    "60daysAgo": 6.71194,
+    "30daysAgo": 6.74311,
+    "60daysAgo": 6.71602,
     "90daysAgo": 6.70844,
     "currency": null,
     "methodology": null
@@ -1835,55 +1835,55 @@
    "+1y": {
     "current": 7.17749,
     "7daysAgo": 7.17613,
-    "30daysAgo": 7.16564,
-    "60daysAgo": 7.16761,
+    "30daysAgo": 7.16598,
+    "60daysAgo": 7.16833,
     "90daysAgo": 7.17232,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:55.019432"
+  "_fetched": "2026-12-15T15:40:17.272819"
  },
  "SO": {
   "v": {
    "0q": {
     "current": 0.34448,
-    "7daysAgo": 0.37334,
-    "30daysAgo": 0.31,
-    "60daysAgo": 0.54178,
+    "7daysAgo": 0.32902,
+    "30daysAgo": 0.40215,
+    "60daysAgo": 0.46715,
     "90daysAgo": 0.50424,
     "currency": null,
     "methodology": null
    },
    "+1q": {
     "current": 1.32436,
-    "7daysAgo": 1.32983,
-    "30daysAgo": 1.34096,
-    "60daysAgo": 1.33326,
+    "7daysAgo": 1.32436,
+    "30daysAgo": 1.33483,
+    "60daysAgo": 1.33286,
     "90daysAgo": 1.33212,
     "currency": null,
     "methodology": null
    },
    "0y": {
     "current": 4.69529,
-    "7daysAgo": 4.69447,
-    "30daysAgo": 4.63055,
-    "60daysAgo": 4.5891,
+    "7daysAgo": 4.68609,
+    "30daysAgo": 4.62962,
+    "60daysAgo": 4.59249,
     "90daysAgo": 4.58869,
     "currency": null,
     "methodology": null
    },
    "+1y": {
     "current": 4.95406,
-    "7daysAgo": 4.9501,
-    "30daysAgo": 4.9345,
-    "60daysAgo": 4.92321,
+    "7daysAgo": 4.95167,
+    "30daysAgo": 4.93376,
+    "60daysAgo": 4.92312,
     "90daysAgo": 4.92431,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:55.304389"
+  "_fetched": "2026-12-15T15:40:17.558604"
  },
  "PG": {
   "v": {
@@ -1891,46 +1891,46 @@
     "current": 1.81167,
     "7daysAgo": 1.81167,
     "30daysAgo": 1.81471,
-    "60daysAgo": 1.88215,
+    "60daysAgo": 1.8813,
     "90daysAgo": 1.88086,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 1.63673,
+    "current": 1.63555,
     "7daysAgo": 1.63673,
     "30daysAgo": 1.63487,
-    "60daysAgo": 1.65523,
+    "60daysAgo": 1.6548,
     "90daysAgo": 1.65774,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 6.99873,
+    "current": 6.9973,
     "7daysAgo": 6.9973,
     "30daysAgo": 6.97953,
-    "60daysAgo": 6.97842,
+    "60daysAgo": 6.97768,
     "90daysAgo": 6.97974,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 7.44165,
+    "current": 7.44015,
     "7daysAgo": 7.43765,
     "30daysAgo": 7.41518,
-    "60daysAgo": 7.39652,
+    "60daysAgo": 7.39576,
     "90daysAgo": 7.3998,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:55.589617"
+  "_fetched": "2026-12-15T15:40:17.844234"
  },
  "KO": {
   "v": {
    "0q": {
     "current": 0.60729,
-    "7daysAgo": 0.60807,
+    "7daysAgo": 0.60729,
     "30daysAgo": 0.60091,
     "60daysAgo": 0.59554,
     "90daysAgo": 0.59561,
@@ -1938,8 +1938,8 @@
     "methodology": null
    },
    "+1q": {
-    "current": 0.88918,
-    "7daysAgo": 0.8916,
+    "current": 0.88841,
+    "7daysAgo": 0.88911,
     "30daysAgo": 0.89071,
     "60daysAgo": 0.89494,
     "90daysAgo": 0.89628,
@@ -1948,41 +1948,41 @@
    },
    "0y": {
     "current": 3.34886,
-    "7daysAgo": 3.34942,
+    "7daysAgo": 3.34886,
     "30daysAgo": 3.34038,
-    "60daysAgo": 3.30282,
+    "60daysAgo": 3.30305,
     "90daysAgo": 3.30148,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 3.53258,
-    "7daysAgo": 3.53483,
-    "30daysAgo": 3.52779,
-    "60daysAgo": 3.52475,
+    "current": 3.53219,
+    "7daysAgo": 3.53218,
+    "30daysAgo": 3.52895,
+    "60daysAgo": 3.52486,
     "90daysAgo": 3.52638,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:55.875720"
+  "_fetched": "2026-12-15T15:40:18.135566"
  },
  "PEP": {
   "v": {
    "0q": {
     "current": 2.24042,
-    "7daysAgo": 2.24085,
+    "7daysAgo": 2.24042,
     "30daysAgo": 2.23796,
-    "60daysAgo": 2.43088,
+    "60daysAgo": 2.23973,
     "90daysAgo": 2.43651,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 1.6007,
-    "7daysAgo": 1.60177,
+    "current": 1.59903,
+    "7daysAgo": 1.6007,
     "30daysAgo": 1.60177,
-    "60daysAgo": 1.65188,
+    "60daysAgo": 1.60177,
     "90daysAgo": 1.66206,
     "currency": null,
     "methodology": null
@@ -1991,63 +1991,63 @@
     "current": 8.39796,
     "7daysAgo": 8.39797,
     "30daysAgo": 8.40868,
-    "60daysAgo": 8.39346,
+    "60daysAgo": 8.39604,
     "90daysAgo": 8.55878,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 8.59113,
+    "current": 8.58822,
     "7daysAgo": 8.59139,
     "30daysAgo": 8.62229,
-    "60daysAgo": 8.68665,
+    "60daysAgo": 8.63872,
     "90daysAgo": 8.97539,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:56.162210"
+  "_fetched": "2026-12-15T15:40:18.424580"
  },
  "WMT": {
   "v": {
    "0q": {
-    "current": 0.77534,
+    "current": 0.77686,
     "7daysAgo": 0.77534,
-    "30daysAgo": 0.78616,
-    "60daysAgo": 0.78526,
-    "90daysAgo": 0.78541,
+    "30daysAgo": 0.78522,
+    "60daysAgo": 0.78596,
+    "90daysAgo": 0.78451,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 0.73436,
-    "7daysAgo": 0.73527,
-    "30daysAgo": 0.73902,
+    "current": 0.73325,
+    "7daysAgo": 0.73436,
+    "30daysAgo": 0.73527,
     "60daysAgo": 0.73858,
-    "90daysAgo": 0.73232,
+    "90daysAgo": 0.73812,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 2.88814,
-    "7daysAgo": 2.88668,
-    "30daysAgo": 2.88493,
-    "60daysAgo": 2.88578,
-    "90daysAgo": 2.88498,
+    "current": 2.88962,
+    "7daysAgo": 2.88814,
+    "30daysAgo": 2.88338,
+    "60daysAgo": 2.88592,
+    "90daysAgo": 2.88686,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 3.22668,
-    "7daysAgo": 3.22599,
-    "30daysAgo": 3.22645,
-    "60daysAgo": 3.22545,
-    "90daysAgo": 3.23066,
+    "current": 3.22645,
+    "7daysAgo": 3.22668,
+    "30daysAgo": 3.22183,
+    "60daysAgo": 3.22354,
+    "90daysAgo": 3.23019,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:56.447007"
+  "_fetched": "2026-12-15T15:40:18.720743"
  },
  "COST": {
   "v": {
@@ -2061,34 +2061,34 @@
     "methodology": null
    },
    "+1q": {
-    "current": 5.37286,
+    "current": 5.34079,
     "7daysAgo": 5.45461,
     "30daysAgo": 5.47181,
-    "60daysAgo": 5.46879,
-    "90daysAgo": 5.40883,
+    "60daysAgo": 5.46837,
+    "90daysAgo": 5.40824,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 22.82832,
-    "7daysAgo": 22.83483,
+    "current": 22.84323,
+    "7daysAgo": 22.79557,
     "30daysAgo": 22.83331,
-    "60daysAgo": 22.79348,
+    "60daysAgo": 22.80428,
     "90daysAgo": 22.67209,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 25.05363,
-    "7daysAgo": 25.15865,
+    "current": 24.95032,
+    "7daysAgo": 25.1115,
     "30daysAgo": 25.09935,
-    "60daysAgo": 25.06122,
+    "60daysAgo": 25.06884,
     "90daysAgo": 24.90843,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:56.732456"
+  "_fetched": "2026-12-15T15:40:19.022684"
  },
  "HD": {
   "v": {
@@ -2129,130 +2129,130 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:57.017405"
+  "_fetched": "2026-12-15T15:40:19.310489"
  },
  "MCD": {
   "v": {
    "0q": {
-    "current": 3.17491,
-    "7daysAgo": 3.17068,
+    "current": 3.17472,
+    "7daysAgo": 3.1726,
     "30daysAgo": 3.17397,
-    "60daysAgo": 3.29402,
-    "90daysAgo": 3.30187,
+    "60daysAgo": 3.2929,
+    "90daysAgo": 3.3019,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 2.97884,
+    "current": 2.97984,
     "7daysAgo": 2.97884,
     "30daysAgo": 2.97508,
-    "60daysAgo": 3.00676,
-    "90daysAgo": 3.0262,
+    "60daysAgo": 3.00454,
+    "90daysAgo": 3.0294,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 12.93963,
-    "7daysAgo": 12.93596,
-    "30daysAgo": 12.93982,
-    "60daysAgo": 12.89544,
-    "90daysAgo": 12.92523,
+    "current": 12.93997,
+    "7daysAgo": 12.93763,
+    "30daysAgo": 12.93883,
+    "60daysAgo": 12.8948,
+    "90daysAgo": 12.92374,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 13.64426,
-    "7daysAgo": 13.64071,
-    "30daysAgo": 13.66271,
-    "60daysAgo": 13.76586,
-    "90daysAgo": 13.97417,
+    "current": 13.64694,
+    "7daysAgo": 13.64233,
+    "30daysAgo": 13.65366,
+    "60daysAgo": 13.76211,
+    "90daysAgo": 13.9782,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:57.304088"
+  "_fetched": "2026-12-15T15:40:19.600095"
  },
  "NKE": {
   "v": {
    "0q": {
-    "current": 0.37418,
+    "current": 0.37319,
     "7daysAgo": 0.37013,
-    "30daysAgo": 0.36884,
+    "30daysAgo": 0.36806,
     "60daysAgo": 0.37622,
-    "90daysAgo": 0.523,
+    "90daysAgo": 0.51737,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 0.2498,
+    "current": 0.24864,
     "7daysAgo": 0.25458,
-    "30daysAgo": 0.25235,
+    "30daysAgo": 0.25206,
     "60daysAgo": 0.26205,
-    "90daysAgo": 0.43007,
+    "90daysAgo": 0.42994,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 1.25284,
+    "current": 1.24995,
     "7daysAgo": 1.25432,
-    "30daysAgo": 1.2522,
-    "60daysAgo": 1.27654,
-    "90daysAgo": 1.71125,
+    "30daysAgo": 1.25147,
+    "60daysAgo": 1.26478,
+    "90daysAgo": 1.70317,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 1.3115,
+    "current": 1.29638,
     "7daysAgo": 1.34055,
-    "30daysAgo": 1.51851,
-    "60daysAgo": 1.64603,
-    "90daysAgo": 2.2099,
+    "30daysAgo": 1.51554,
+    "60daysAgo": 1.61659,
+    "90daysAgo": 2.20157,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:57.588774"
+  "_fetched": "2026-12-15T15:40:19.888387"
  },
  "DIS": {
   "v": {
    "0q": {
-    "current": 2.08438,
+    "current": 2.08819,
     "7daysAgo": 2.0676,
     "30daysAgo": 1.96625,
-    "60daysAgo": 1.95232,
+    "60daysAgo": 1.96466,
     "90daysAgo": 1.91384,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 1.84198,
+    "current": 1.84148,
     "7daysAgo": 1.82798,
     "30daysAgo": 1.84588,
-    "60daysAgo": 1.8317,
+    "60daysAgo": 1.84604,
     "90daysAgo": 1.82396,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 7.62225,
+    "current": 7.62373,
     "7daysAgo": 7.60558,
-    "30daysAgo": 7.49845,
-    "60daysAgo": 7.47302,
-    "90daysAgo": 7.47183,
+    "30daysAgo": 7.49183,
+    "60daysAgo": 7.48956,
+    "90daysAgo": 7.48264,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 8.58066,
+    "current": 8.5822,
     "7daysAgo": 8.56374,
-    "30daysAgo": 8.38852,
-    "60daysAgo": 8.29264,
-    "90daysAgo": 8.28667,
+    "30daysAgo": 8.37462,
+    "60daysAgo": 8.34223,
+    "90daysAgo": 8.3022,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:57.873725"
+  "_fetched": "2026-12-15T15:40:20.173933"
  },
  "CAT": {
   "v": {
@@ -2260,7 +2260,7 @@
     "current": 6.45128,
     "7daysAgo": 6.45799,
     "30daysAgo": 6.45799,
-    "60daysAgo": 6.9177,
+    "60daysAgo": 6.99539,
     "90daysAgo": 6.91633,
     "currency": null,
     "methodology": null
@@ -2277,23 +2277,23 @@
    "0y": {
     "current": 27.02311,
     "7daysAgo": 27.02847,
-    "30daysAgo": 27.13921,
-    "60daysAgo": 27.19997,
+    "30daysAgo": 27.02847,
+    "60daysAgo": 27.33042,
     "90daysAgo": 27.18657,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 32.14586,
+    "current": 32.10511,
     "7daysAgo": 32.16057,
     "30daysAgo": 32.1774,
-    "60daysAgo": 32.41743,
+    "60daysAgo": 32.58861,
     "90daysAgo": 32.37734,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:58.160647"
+  "_fetched": "2026-12-15T15:40:20.462398"
  },
  "DE": {
   "v": {
@@ -2301,7 +2301,7 @@
     "current": 2.90144,
     "7daysAgo": 2.93581,
     "30daysAgo": 3.26516,
-    "60daysAgo": 3.25643,
+    "60daysAgo": 3.26516,
     "90daysAgo": 3.30055,
     "currency": null,
     "methodology": null
@@ -2310,7 +2310,7 @@
     "current": 6.00697,
     "7daysAgo": 6.04635,
     "30daysAgo": 7.1489,
-    "60daysAgo": 7.16631,
+    "60daysAgo": 7.1489,
     "90daysAgo": 7.10352,
     "currency": null,
     "methodology": null
@@ -2320,12 +2320,12 @@
     "7daysAgo": 19.56954,
     "30daysAgo": 22.88922,
     "60daysAgo": 22.88467,
-    "90daysAgo": 22.66943,
+    "90daysAgo": 22.69128,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 26.37444,
+    "current": 26.47444,
     "7daysAgo": 26.51444,
     "30daysAgo": 28.63885,
     "60daysAgo": 28.63885,
@@ -2334,7 +2334,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:58.445468"
+  "_fetched": "2026-12-15T15:40:20.759165"
  },
  "HON": {
   "v": {
@@ -2343,7 +2343,7 @@
     "7daysAgo": 2.45048,
     "30daysAgo": 2.45048,
     "60daysAgo": 2.41379,
-    "90daysAgo": 2.43608,
+    "90daysAgo": 2.43208,
     "currency": null,
     "methodology": null
    },
@@ -2351,8 +2351,8 @@
     "current": 2.10864,
     "7daysAgo": 2.11108,
     "30daysAgo": 2.11108,
-    "60daysAgo": 2.14017,
-    "90daysAgo": 2.18939,
+    "60daysAgo": 2.13876,
+    "90daysAgo": 2.19501,
     "currency": null,
     "methodology": null
    },
@@ -2361,7 +2361,7 @@
     "7daysAgo": 8.41766,
     "30daysAgo": 8.41766,
     "60daysAgo": 8.29891,
-    "90daysAgo": 8.31046,
+    "90daysAgo": 8.30699,
     "currency": null,
     "methodology": null
    },
@@ -2369,13 +2369,13 @@
     "current": 9.87451,
     "7daysAgo": 9.87567,
     "30daysAgo": 9.87567,
-    "60daysAgo": 9.82209,
-    "90daysAgo": 9.95118,
+    "60daysAgo": 9.81581,
+    "90daysAgo": 9.93901,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:58.730635"
+  "_fetched": "2026-12-15T15:40:21.046060"
  },
  "GE": {
   "v": {
@@ -2416,16 +2416,16 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:59.019141"
+  "_fetched": "2026-12-15T15:40:21.331380"
  },
  "LMT": {
   "v": {
    "0q": {
     "current": 8.21355,
-    "7daysAgo": 8.21269,
-    "30daysAgo": 8.42741,
-    "60daysAgo": 8.58385,
-    "90daysAgo": 8.58406,
+    "7daysAgo": 8.21355,
+    "30daysAgo": 8.21269,
+    "60daysAgo": 8.5412,
+    "90daysAgo": 8.58385,
     "currency": null,
     "methodology": null
    },
@@ -2441,23 +2441,23 @@
    "0y": {
     "current": 30.61807,
     "7daysAgo": 30.61807,
-    "30daysAgo": 30.62124,
-    "60daysAgo": 30.44434,
-    "90daysAgo": 30.45803,
+    "30daysAgo": 30.62244,
+    "60daysAgo": 30.41749,
+    "90daysAgo": 30.48053,
     "currency": null,
     "methodology": null
    },
    "+1y": {
     "current": 33.3356,
     "7daysAgo": 33.3356,
-    "30daysAgo": 33.31303,
-    "60daysAgo": 32.74399,
-    "90daysAgo": 32.72715,
+    "30daysAgo": 33.29566,
+    "60daysAgo": 32.72926,
+    "90daysAgo": 32.75615,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:59.305804"
+  "_fetched": "2026-12-15T15:40:21.619026"
  },
  "RTX": {
   "v": {
@@ -2498,7 +2498,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:59.592052"
+  "_fetched": "2026-12-15T15:40:21.910310"
  },
  "NOC": {
   "v": {
@@ -2539,7 +2539,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:41:59.878067"
+  "_fetched": "2026-12-15T15:40:22.203688"
  },
  "UPS": {
   "v": {
@@ -2580,15 +2580,15 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:00.166856"
+  "_fetched": "2026-12-15T15:40:22.493042"
  },
  "VZ": {
   "v": {
    "0q": {
-    "current": 1.15257,
+    "current": 1.15279,
     "7daysAgo": 1.15257,
     "30daysAgo": 1.15257,
-    "60daysAgo": 1.15354,
+    "60daysAgo": 1.15751,
     "90daysAgo": 1.1479,
     "currency": null,
     "methodology": null
@@ -2603,42 +2603,42 @@
     "methodology": null
    },
    "0y": {
-    "current": 5.05988,
-    "7daysAgo": 5.0551,
+    "current": 5.06004,
+    "7daysAgo": 5.06029,
     "30daysAgo": 5.0551,
-    "60daysAgo": 5.0246,
+    "60daysAgo": 5.01787,
     "90daysAgo": 5.01203,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 5.30964,
-    "7daysAgo": 5.30617,
+    "current": 5.30862,
+    "7daysAgo": 5.3066,
     "30daysAgo": 5.30617,
-    "60daysAgo": 5.27771,
+    "60daysAgo": 5.27189,
     "90daysAgo": 5.28049,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:00.456847"
+  "_fetched": "2026-12-15T15:40:22.792163"
  },
  "T": {
   "v": {
    "0q": {
-    "current": 0.54099,
+    "current": 0.54046,
     "7daysAgo": 0.54037,
     "30daysAgo": 0.54038,
-    "60daysAgo": 0.5276,
+    "60daysAgo": 0.52822,
     "90daysAgo": 0.52508,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 0.6122,
+    "current": 0.61331,
     "7daysAgo": 0.61338,
     "30daysAgo": 0.61344,
-    "60daysAgo": 0.60078,
+    "60daysAgo": 0.60189,
     "90daysAgo": 0.60309,
     "currency": null,
     "methodology": null
@@ -2647,104 +2647,104 @@
     "current": 2.40107,
     "7daysAgo": 2.40016,
     "30daysAgo": 2.39539,
-    "60daysAgo": 2.33763,
+    "60daysAgo": 2.3385,
     "90daysAgo": 2.33771,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 2.58972,
+    "current": 2.58971,
     "7daysAgo": 2.59794,
     "30daysAgo": 2.5958,
-    "60daysAgo": 2.56855,
+    "60daysAgo": 2.57045,
     "90daysAgo": 2.56372,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:00.747439"
+  "_fetched": "2026-12-15T15:40:23.085109"
  },
  "005930.KS": {
   "v": {
    "0q": {
-    "current": 16447.191,
+    "current": 16447.146,
     "7daysAgo": 16616.555,
-    "30daysAgo": 16804.852,
+    "30daysAgo": 16832.633,
     "60daysAgo": 14859.798,
     "90daysAgo": 15162.597,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 17132.531,
+    "current": 16977.156,
     "7daysAgo": 17192.906,
     "30daysAgo": 17394.355,
     "60daysAgo": 16022.605,
-    "90daysAgo": 15874.388,
+    "90daysAgo": 15833.566,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 47394.06,
+    "current": 47394.066,
     "7daysAgo": 47580.74,
-    "30daysAgo": 47649.953,
+    "30daysAgo": 47629.215,
     "60daysAgo": 47591.51,
     "90daysAgo": 48246.15,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 75705.87,
+    "current": 75393.29,
     "7daysAgo": 76634.74,
-    "30daysAgo": 77714.164,
+    "30daysAgo": 78031.84,
     "60daysAgo": 71857.195,
-    "90daysAgo": 70409.984,
+    "90daysAgo": 70506.51,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:01.034733"
+  "_fetched": "2026-12-15T15:40:23.380968"
  },
  "000660.KS": {
   "v": {
    "0q": {
-    "current": 119034.58,
+    "current": 118053.94,
     "7daysAgo": 118318.305,
-    "30daysAgo": 119654.21,
+    "30daysAgo": 118605.54,
     "60daysAgo": 99437.125,
     "90daysAgo": 99170.79,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 119824.56,
+    "current": 117903.06,
     "7daysAgo": 119519.98,
     "30daysAgo": 120469.516,
     "60daysAgo": 106031.516,
-    "90daysAgo": 105747.72,
+    "90daysAgo": 105956.516,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 358875.5,
+    "current": 358591.6,
     "7daysAgo": 358826.8,
-    "30daysAgo": 358984.6,
+    "30daysAgo": 359053.47,
     "60daysAgo": 354197.5,
     "90daysAgo": 351751.12,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 533090.6,
+    "current": 529541.7,
     "7daysAgo": 536147.7,
-    "30daysAgo": 538273.6,
+    "30daysAgo": 537848.2,
     "60daysAgo": 466735.6,
-    "90daysAgo": 469005.62,
+    "90daysAgo": 469405.72,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:01.320872"
+  "_fetched": "2026-12-15T15:40:23.676990"
  },
  "373220.KS": {
   "v": {
@@ -2785,7 +2785,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:01.620290"
+  "_fetched": "2026-12-15T15:40:23.966617"
  },
  "207940.KS": {
   "v": {
@@ -2826,89 +2826,89 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:01.907499"
+  "_fetched": "2026-12-15T15:40:24.251758"
  },
  "005380.KS": {
   "v": {
    "0q": {
-    "current": 5716.2324,
-    "7daysAgo": 6269.347,
-    "30daysAgo": 6464.759,
-    "60daysAgo": 8257.784,
-    "90daysAgo": 8258.13,
+    "current": 5240.796,
+    "7daysAgo": 5716.2324,
+    "30daysAgo": 6269.347,
+    "60daysAgo": 6464.759,
+    "90daysAgo": 8257.784,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 9327.34,
-    "7daysAgo": 7543.17,
-    "30daysAgo": 8719.38,
-    "60daysAgo": 9736.21,
-    "90daysAgo": 9855.71,
+    "current": 8318.13,
+    "7daysAgo": 9327.34,
+    "30daysAgo": 9327.34,
+    "60daysAgo": 7725.88,
+    "90daysAgo": 9736.21,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 35658.63,
-    "7daysAgo": 35962.203,
-    "30daysAgo": 36832.254,
-    "60daysAgo": 41527.676,
-    "90daysAgo": 42016.49,
+    "current": 35595.04,
+    "7daysAgo": 35658.63,
+    "30daysAgo": 36585.676,
+    "60daysAgo": 40302.816,
+    "90daysAgo": 41882.56,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 40024.957,
-    "7daysAgo": 40368.055,
-    "30daysAgo": 42124.242,
-    "60daysAgo": 47508.95,
-    "90daysAgo": 48570.316,
+    "current": 39823.98,
+    "7daysAgo": 40024.957,
+    "30daysAgo": 41093.766,
+    "60daysAgo": 45439.387,
+    "90daysAgo": 48208.03,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:02.193563"
+  "_fetched": "2026-12-15T15:40:24.537196"
  },
  "000270.KS": {
   "v": {
    "0q": {
-    "current": 3823.7534,
+    "current": 3709.281,
     "7daysAgo": 3848.6685,
     "30daysAgo": 3838.6594,
-    "60daysAgo": 4685.474,
+    "60daysAgo": 4482.811,
     "90daysAgo": 5138.2754,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 4275.21,
+    "current": 4235.683,
     "7daysAgo": 4339.9966,
     "30daysAgo": 4339.9966,
-    "60daysAgo": 4821.39,
+    "60daysAgo": 4728.723,
     "90daysAgo": 5508.0,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 18033.719,
-    "7daysAgo": 18035.701,
-    "30daysAgo": 18111.107,
-    "60daysAgo": 21218.291,
-    "90daysAgo": 21835.502,
+    "current": 18017.348,
+    "7daysAgo": 18037.283,
+    "30daysAgo": 17979.102,
+    "60daysAgo": 20999.549,
+    "90daysAgo": 21717.035,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 18775.096,
-    "7daysAgo": 18853.656,
-    "30daysAgo": 19756.143,
-    "60daysAgo": 22667.01,
-    "90daysAgo": 23766.928,
+    "current": 18761.89,
+    "7daysAgo": 18772.83,
+    "30daysAgo": 19394.486,
+    "60daysAgo": 22262.89,
+    "90daysAgo": 23536.328,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:02.481596"
+  "_fetched": "2026-12-15T15:40:24.827483"
  },
  "068270.KS": {
   "v": {
@@ -2949,7 +2949,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:02.769966"
+  "_fetched": "2026-12-15T15:40:25.118232"
  },
  "035420.KS": {
   "v": {
@@ -2990,7 +2990,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:03.056624"
+  "_fetched": "2026-12-15T15:40:25.404544"
  },
  "035720.KS": {
   "v": {
@@ -3031,7 +3031,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:03.344483"
+  "_fetched": "2026-12-15T15:40:25.693644"
  },
  "105560.KS": {
   "v": {
@@ -3072,7 +3072,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:03.630886"
+  "_fetched": "2026-12-15T15:40:25.988643"
  },
  "055550.KS": {
   "v": {
@@ -3113,7 +3113,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:03.918336"
+  "_fetched": "2026-12-15T15:40:26.273872"
  },
  "086790.KS": {
   "v": {
@@ -3154,7 +3154,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:04.206876"
+  "_fetched": "2026-12-15T15:40:26.558353"
  },
  "316140.KS": {
   "v": {
@@ -3195,7 +3195,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:04.493354"
+  "_fetched": "2026-12-15T15:40:26.860000"
  },
  "005490.KS": {
   "v": {
@@ -3236,7 +3236,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:04.784682"
+  "_fetched": "2026-12-15T15:40:27.151641"
  },
  "051910.KS": {
   "v": {
@@ -3277,7 +3277,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:05.072117"
+  "_fetched": "2026-12-15T15:40:27.439695"
  },
  "006400.KS": {
   "v": {
@@ -3300,66 +3300,66 @@
     "methodology": null
    },
    "0y": {
-    "current": 10960.401,
+    "current": 11052.802,
     "7daysAgo": 10696.398,
     "30daysAgo": 10662.377,
-    "60daysAgo": 10403.324,
-    "90daysAgo": 9819.8545,
+    "60daysAgo": 10239.361,
+    "90daysAgo": 9564.917,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 17395.33,
+    "current": 17551.76,
     "7daysAgo": 17386.312,
     "30daysAgo": 17744.143,
-    "60daysAgo": 18297.545,
-    "90daysAgo": 18538.846,
+    "60daysAgo": 18212.328,
+    "90daysAgo": 18567.541,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:05.362085"
+  "_fetched": "2026-12-15T15:40:27.749272"
  },
  "012330.KS": {
   "v": {
    "0q": {
-    "current": 12633.884,
+    "current": 12546.006,
     "7daysAgo": 13665.114,
-    "30daysAgo": 14618.792,
-    "60daysAgo": 12076.5205,
+    "30daysAgo": 13665.114,
+    "60daysAgo": 11833.273,
     "90daysAgo": 12144.363,
     "currency": null,
     "methodology": null
    },
    "+1q": {
-    "current": 12027.9,
+    "current": 12006.53,
     "7daysAgo": 12035.417,
-    "30daysAgo": 12228.943,
-    "60daysAgo": 12442.047,
+    "30daysAgo": 12035.417,
+    "60daysAgo": 12284.047,
     "90daysAgo": 13184.323,
     "currency": null,
     "methodology": null
    },
    "0y": {
-    "current": 41820.234,
-    "7daysAgo": 40537.617,
-    "30daysAgo": 41584.246,
-    "60daysAgo": 45907.633,
-    "90daysAgo": 46589.062,
+    "current": 41801.426,
+    "7daysAgo": 40634.44,
+    "30daysAgo": 40965.445,
+    "60daysAgo": 45533.008,
+    "90daysAgo": 46454.027,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 48158.516,
-    "7daysAgo": 47923.383,
-    "30daysAgo": 48681.1,
-    "60daysAgo": 51793.5,
-    "90daysAgo": 52899.46,
+    "current": 48054.63,
+    "7daysAgo": 47924.69,
+    "30daysAgo": 48305.297,
+    "60daysAgo": 51045.57,
+    "90daysAgo": 52682.816,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:05.648172"
+  "_fetched": "2026-12-15T15:40:28.063425"
  },
  "028260.KS": {
   "v": {
@@ -3400,7 +3400,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:05.935814"
+  "_fetched": "2026-12-15T15:40:28.363638"
  },
  "032830.KS": {
   "v": {
@@ -3441,7 +3441,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:06.220229"
+  "_fetched": "2026-12-15T15:40:28.664540"
  },
  "000810.KS": {
   "v": {
@@ -3482,7 +3482,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:06.508758"
+  "_fetched": "2026-12-15T15:40:28.969838"
  },
  "017670.KS": {
   "v": {
@@ -3523,7 +3523,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:06.798652"
+  "_fetched": "2026-12-15T15:40:29.256227"
  },
  "030200.KS": {
   "v": {
@@ -3564,7 +3564,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:07.084565"
+  "_fetched": "2026-12-15T15:40:29.544845"
  },
  "033780.KS": {
   "v": {
@@ -3605,7 +3605,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:07.371837"
+  "_fetched": "2026-12-15T15:40:29.831666"
  },
  "015760.KS": {
   "v": {
@@ -3646,7 +3646,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:07.661527"
+  "_fetched": "2026-12-15T15:40:30.120929"
  },
  "096770.KS": {
   "v": {
@@ -3671,23 +3671,23 @@
    "0y": {
     "current": 28864.639,
     "7daysAgo": 28975.469,
-    "30daysAgo": 28449.32,
-    "60daysAgo": 21060.828,
-    "90daysAgo": 16840.164,
+    "30daysAgo": 28975.469,
+    "60daysAgo": 21984.398,
+    "90daysAgo": 18630.16,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 12480.744,
+    "current": 13247.493,
     "7daysAgo": 12091.333,
-    "30daysAgo": 12200.063,
-    "60daysAgo": 10168.266,
-    "90daysAgo": 8662.023,
+    "30daysAgo": 12091.333,
+    "60daysAgo": 10676.554,
+    "90daysAgo": 9859.565,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:07.949156"
+  "_fetched": "2026-12-15T15:40:30.406969"
  },
  "010950.KS": {
   "v": {
@@ -3728,7 +3728,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:08.237695"
+  "_fetched": "2026-12-15T15:40:30.698889"
  },
  "009540.KS": {
   "v": {
@@ -3769,7 +3769,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:08.524805"
+  "_fetched": "2026-12-15T15:40:30.985223"
  },
  "329180.KS": {
   "v": {
@@ -3810,7 +3810,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:08.810015"
+  "_fetched": "2026-12-15T15:40:31.272590"
  },
  "012450.KS": {
   "v": {
@@ -3851,7 +3851,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:09.095843"
+  "_fetched": "2026-12-15T15:40:31.567922"
  },
  "047810.KS": {
   "v": {
@@ -3892,7 +3892,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:09.385031"
+  "_fetched": "2026-12-15T15:40:31.854056"
  },
  "064350.KS": {
   "v": {
@@ -3933,7 +3933,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:09.670368"
+  "_fetched": "2026-12-15T15:40:32.140974"
  },
  "034020.KS": {
   "v": {
@@ -3956,7 +3956,7 @@
     "methodology": null
    },
    "0y": {
-    "current": 513.4631,
+    "current": 511.7714,
     "7daysAgo": 513.46625,
     "30daysAgo": 507.39838,
     "60daysAgo": 605.0113,
@@ -3965,7 +3965,7 @@
     "methodology": null
    },
    "+1y": {
-    "current": 957.02936,
+    "current": 952.1712,
     "7daysAgo": 957.0196,
     "30daysAgo": 953.7129,
     "60daysAgo": 1035.6649,
@@ -3974,7 +3974,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:09.956701"
+  "_fetched": "2026-12-15T15:40:32.425161"
  },
  "003550.KS": {
   "v": {
@@ -4015,7 +4015,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:10.245633"
+  "_fetched": "2026-12-15T15:40:32.712026"
  },
  "066570.KS": {
   "v": {
@@ -4038,25 +4038,25 @@
     "methodology": null
    },
    "0y": {
-    "current": 11871.038,
+    "current": 11786.858,
     "7daysAgo": 11891.954,
     "30daysAgo": 11891.954,
     "60daysAgo": 11976.099,
-    "90daysAgo": 13739.272,
+    "90daysAgo": 13767.186,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 15987.38,
+    "current": 16082.4795,
     "7daysAgo": 16154.9,
     "30daysAgo": 16154.9,
     "60daysAgo": 17108.611,
-    "90daysAgo": 16648.41,
+    "90daysAgo": 16778.33,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:10.537565"
+  "_fetched": "2026-12-15T15:40:33.000814"
  },
  "009150.KS": {
   "v": {
@@ -4079,25 +4079,25 @@
     "methodology": null
    },
    "0y": {
-    "current": 22665.6,
+    "current": 22596.787,
     "7daysAgo": 22665.6,
-    "30daysAgo": 22610.416,
+    "30daysAgo": 22567.701,
     "60daysAgo": 21021.803,
     "90daysAgo": 20594.068,
     "currency": null,
     "methodology": null
    },
    "+1y": {
-    "current": 50911.668,
+    "current": 51180.375,
     "7daysAgo": 50911.668,
-    "30daysAgo": 49391.184,
+    "30daysAgo": 50276.832,
     "60daysAgo": 43608.863,
     "90daysAgo": 42728.086,
     "currency": null,
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:10.827246"
+  "_fetched": "2026-12-15T15:40:33.295621"
  },
  "018260.KS": {
   "v": {
@@ -4138,7 +4138,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:11.114617"
+  "_fetched": "2026-12-15T15:40:33.580433"
  },
  "011200.KS": {
   "v": {
@@ -4179,7 +4179,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:11.402979"
+  "_fetched": "2026-12-15T15:40:33.864970"
  },
  "138040.KS": {
   "v": {
@@ -4220,7 +4220,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:11.695150"
+  "_fetched": "2026-12-15T15:40:34.155384"
  },
  "024110.KS": {
   "v": {
@@ -4261,7 +4261,7 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:11.987524"
+  "_fetched": "2026-12-15T15:40:34.442185"
  },
  "247540.KQ": {
   "v": {
@@ -4302,10 +4302,10 @@
     "methodology": null
    }
   },
-  "_fetched": "2026-12-14T09:42:12.275261"
+  "_fetched": "2026-12-15T15:40:34.730314"
  },
  "SCHD": {
   "v": null,
-  "_fetched": "2026-12-14T09:42:12.633967"
+  "_fetched": "2026-12-15T15:40:35.095421"
  }
 }

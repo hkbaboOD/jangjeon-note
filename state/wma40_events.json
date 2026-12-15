@@ -510,7 +510,14 @@
   "bench_entry": 7592.39990234375,
   "promise": 93.2,
   "vol_ratio": 1.59,
-  "slope": 5.72
+  "slope": 5.72,
+  "final": {
+   "ret": -7.42,
+   "ex": 0.59,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-13",
@@ -523,7 +530,14 @@
   "bench_entry": 7592.39990234375,
   "promise": 69.2,
   "vol_ratio": 0.67,
-  "slope": -0.66
+  "slope": -0.66,
+  "final": {
+   "ret": 5.7,
+   "ex": 13.71,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-13",
@@ -536,7 +550,14 @@
   "bench_entry": 7592.39990234375,
   "promise": 60.4,
   "vol_ratio": 1.45,
-  "slope": 1.21
+  "slope": 1.21,
+  "final": {
+   "ret": -11.25,
+   "ex": -3.24,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-13",
@@ -549,7 +570,14 @@
   "bench_entry": 7592.39990234375,
   "promise": 59.9,
   "vol_ratio": 0.99,
-  "slope": 8.52
+  "slope": 8.52,
+  "final": {
+   "ret": -19.59,
+   "ex": -11.58,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-13",
@@ -562,7 +590,14 @@
   "bench_entry": 7592.39990234375,
   "promise": 63.7,
   "vol_ratio": 1.42,
-  "slope": -1.2
+  "slope": -1.2,
+  "final": {
+   "ret": -13.13,
+   "ex": -5.12,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-14",
@@ -575,7 +610,14 @@
   "bench_entry": 7561.669921875,
   "promise": 93.1,
   "vol_ratio": 1.11,
-  "slope": 5.65
+  "slope": 5.65,
+  "final": {
+   "ret": -4.97,
+   "ex": 2.66,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-14",
@@ -588,7 +630,14 @@
   "bench_entry": 7561.669921875,
   "promise": 68.2,
   "vol_ratio": 0.7,
-  "slope": -0.59
+  "slope": -0.59,
+  "final": {
+   "ret": 2.67,
+   "ex": 10.3,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-14",
@@ -601,7 +650,14 @@
   "bench_entry": 7561.669921875,
   "promise": 56.1,
   "vol_ratio": 0.89,
-  "slope": 1.09
+  "slope": 1.09,
+  "final": {
+   "ret": -13.99,
+   "ex": -6.35,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-14",
@@ -614,7 +670,14 @@
   "bench_entry": 7561.669921875,
   "promise": 63.4,
   "vol_ratio": 1.19,
-  "slope": -1.18
+  "slope": -1.18,
+  "final": {
+   "ret": -13.81,
+   "ex": -6.18,
+   "days": 20,
+   "closed": "2026-12-14",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-16",
@@ -647,7 +710,14 @@
   "bench_entry": 5028.72998046875,
   "promise": 76.8,
   "vol_ratio": 0.76,
-  "slope": -3.02
+  "slope": -3.02,
+  "final": {
+   "ret": -3.32,
+   "ex": -2.52,
+   "days": 20,
+   "closed": "2026-12-15",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-17",
@@ -660,7 +730,14 @@
   "bench_entry": 5028.72998046875,
   "promise": 59.0,
   "vol_ratio": 0.87,
-  "slope": 0.37
+  "slope": 0.37,
+  "final": {
+   "ret": -6.8,
+   "ex": -6.01,
+   "days": 20,
+   "closed": "2026-12-15",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-17",
@@ -2247,5 +2324,31 @@
   "promise": 66.7,
   "vol_ratio": 0.38,
   "slope": -1.9
+ },
+ {
+  "date": "2026-12-16",
+  "ticker": "COP",
+  "name": "코노코필립스",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-15",
+  "entry": 125.16000366210938,
+  "bench_entry": 6956.27001953125,
+  "promise": 65.7,
+  "vol_ratio": 0.85,
+  "slope": 1.3
+ },
+ {
+  "date": "2026-12-16",
+  "ticker": "TXN",
+  "name": "텍사스 인스트루먼트",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-15",
+  "entry": 263.2250061035156,
+  "bench_entry": 6956.27001953125,
+  "promise": 57.0,
+  "vol_ratio": 0.47,
+  "slope": 2.69
  }
 ]

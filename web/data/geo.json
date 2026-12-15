@@ -1,24 +1,24 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "themes": [
   {
    "key": "russia",
    "label": "러시아·우크라이나",
    "n": 38,
-   "base": 9.0,
-   "ratio": 4.22,
+   "base": 9.5,
+   "ratio": 4.0,
    "level": "매우 높음",
    "heat": 1.0,
-   "tone": -0.38,
-   "esc_n": 9,
-   "de_n": 20,
-   "confirm": -0.81,
+   "tone": -0.93,
+   "esc_n": 1,
+   "de_n": 27,
+   "confirm": -0.87,
    "moves": {
-    "BZ=F": -6.79,
-    "GC=F": -1.87
+    "BZ=F": -9.2,
+    "GC=F": -2.25
    },
-   "direction": -0.51,
-   "intensity": -0.51,
+   "direction": -0.91,
+   "intensity": -0.913,
    "stance": "휴전 기대",
    "up": [
     "유가 원가 부담주"
@@ -29,118 +29,67 @@
    ],
    "headlines": [
     {
-     "title": "푸틴·트럼프, 우크라이나 '연말연시 휴전' 제안… 젤렌스키도 긍정 화답",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oSkNGc2JWZkZtZ0FDZnFxOEh5Wm9zdjgyZTE1SnkySWJzTnlsMmlLaEFhZmx6VEZGNDJ6N183QXM2eFFuSm95MkRSWTRabXBlQ09wNG1RNFAxUVQzOEMwZ0UyUDJpeEw1VlE?oc=5",
-     "publisher": "www.cn-insight.kr",
-     "time": "2026-12-13T21:57:40+00:00"
+     "title": "러시아, 연말연초 6일 휴전 발표···푸틴 측근 “우크라이나 재건 위해 미국과 공동기금 구상 제안”",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtRm9UbGRhTVhoVTNxQVgwdnd5VmNLczJocEZXR1hoV09SbmZ3TUJRdmVyQVNYM2tDVUkzOGU2ZmVhYlJLdXJVNDVrNzl3UVlzV0I4VGd4X2J3Z9IBX0FVX3lxTE9qSTZyZDI5Mk5fWXlQZDhCYnpNWVBUQkg1RXM4SEtQa3NsUXQwUWxrZU1lTFAzb0l6X2pXWjhsUzBZaks4a0pIclZDQlBadFZyZlhib0p5aHZJZTlHd0tZ?oc=5",
+     "publisher": "경향신문",
+     "time": "2026-12-15T06:37:00+00:00"
     },
     {
-     "title": "러시아·우크라이나, 성탄절 휴전 발표에도 날짜 '엇갈려'…긴장 여전",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUmtPOXhVbHAtNzhmUVJHV3c5WHpuTEU4b0hIdHg3S3hPYVRFZFBEVktSZWo3N1ZsYXMtTGtTbWhRWERWN0J5XzNuOTJrSVpQclZIbXEyeWlBVUVpTlNVNw?oc=5",
-     "publisher": "KBC광주방송",
-     "time": "2026-12-12T13:35:01+00:00"
+     "title": "푸틴, G20서 “우크라 침공 아냐” 강변…휴전 기간 6일? 9일?",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51U29jdk1XWXRJLXV2cF9pSy1SQ1ZWcVVBLXFadGxkQjVsQjBSNm9iRnp5MXFocXJQa1czVG43MnJhMVZjdVBwSHpNYkFCQy02bEJhNVE4RExuRTA?oc=5",
+     "publisher": "KBS 뉴스",
+     "time": "2026-12-14T21:11:00+00:00"
     },
     {
-     "title": "우크라이나-러시아, 연말연시 휴전에 합의",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PN0VqcmpiYXVMS3B3OHdhRU8yNnlDNXNkZ2ZyTWFnMDdsM1k3azdoalRMT2ZWRHVya0hPREQ3LWpWenpaenRhLVNBR3RZYUh1ZHlGOFJQZFdBbHZZc04yakpKaTJPOE45OWlqcm1B?oc=5",
-     "publisher": "OBS경인TV",
-     "time": "2026-12-12T10:56:15+00:00"
+     "title": "G20 정상들, 관세·분쟁 해법 놓고 온도 차…우크라 성탄절 휴전 발표",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTcFN3aVhrU1Zkek8xUDIwQUxMbWRhMmZEMWZuSGp5OFNvTnI5aHUwQU9hV0VOcFVWMnJ2ZnRabGV5Y1JtMUIzNmEwYWNpRVhB0gFTQVVfeXFMT3Mxamg2SGpoYVF5Nm5Ed2dITXJZNF93Q2RITnJLaFNtWW5OLUJTOGxTT1FYR2UySERKWFk3MkllYUFfenJvaGZBTWRQSkcwb19BVjQ?oc=5",
+     "publisher": "VOA 한국어 홈페이지",
+     "time": "2026-12-14T20:51:47+00:00"
     }
    ]
   },
   {
-   "key": "mideast",
-   "label": "중동 정세",
-   "n": 45,
-   "base": 26.0,
-   "ratio": 1.73,
+   "key": "nk",
+   "label": "북한·한반도",
+   "n": 31,
+   "base": 21.0,
+   "ratio": 1.48,
    "level": "높음",
-   "heat": 0.82,
-   "tone": -0.43,
-   "esc_n": 4,
-   "de_n": 10,
-   "confirm": -0.69,
+   "heat": 0.65,
+   "tone": 0.14,
+   "esc_n": 12,
+   "de_n": 9,
+   "confirm": 1.0,
    "moves": {
-    "CL=F": -4.49,
-    "GC=F": -1.87
+    "KRW=X": 2.2
    },
-   "direction": -0.56,
-   "intensity": -0.457,
-   "stance": "긴장 완화",
+   "direction": 0.4,
+   "intensity": 0.259,
+   "stance": "도발",
    "up": [
-    "유가 원가 부담주",
-    "국내 상장주"
-   ],
-   "down": [
-    "정유·에너지",
-    "방산",
-    "해운·조선"
-   ],
-   "headlines": [
-    {
-     "title": "트럼프, 내주 아이젠코트 이스라엘 총리와 첫 회동…이란戰 분수령 될까",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CU1FJWnJBNGdHSE5BR0E4RXJFaVBhdkJwMTJBM3hZVE9XazhzVXAtNUxhZzJpdkRMcnltUmVPd1d1NmxZbzBrMVdGb2l1Qi1ITTE3dGwwQmk3b0NvLU1rY2VLNl9McjFya3dr0gFvQVVfeXFMUENwUDdjM20tV1F2c1JrNGpkRndYamZNdlRBMXFBbDd3WmNqUjlPMHJldm42NUI1dmE2T295SkNibWQ2X3lGTGw4QnUxd3lCa2pXNGYtNXByR0dTXzRDNEhiU0wxYktCcnJGZ2FOLVln?oc=5",
-     "publisher": "자유일보",
-     "time": "2026-12-14T06:45:00+00:00"
-    },
-    {
-     "title": "트럼프 “이란 공세로 끝낼 수도”…美의회와 정면충돌",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzSmpXWFpNdzFtczgzdkRXZkE4eElBRGZ3d2l3X1NNT3p6OFBZTlJQcTQzUkM1SDI0bnNYV0tIVVBxa2ltVW1faTFQTWxKUFM3U0JFY2J0OXYzVzlkNkN5ZU1lVHZKVUtJRGc?oc=5",
-     "publisher": "OBC 뉴스",
-     "time": "2026-12-14T07:10:49+00:00"
-    },
-    {
-     "title": "이스라엘 새 총리도 ‘우익’… 연정 과제 산적, 중동 정세 바꾸긴 어려울 듯",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04TDRENU1kUkFfek1vbnZ4Tjl5aWIyU2Z6a1BJeVNOWVhMWnZuYmVSTGlqTnFCbFpTSi1LNzN5c29kQVZRMTdCZC05YTh6SkVOX0VZSVZhdUFFQnN6MEJ3bVBNQTdJZFlaR2c?oc=5",
-     "publisher": "www.cn-insight.kr",
-     "time": "2026-12-13T22:28:57+00:00"
-    }
-   ]
-  },
-  {
-   "key": "us_china",
-   "label": "미중 갈등·수출규제",
-   "n": 36,
-   "base": 10.5,
-   "ratio": 3.43,
-   "level": "매우 높음",
-   "heat": 1.0,
-   "tone": -0.56,
-   "esc_n": 4,
-   "de_n": 14,
-   "confirm": 0.42,
-   "moves": {
-    "^SOX": -2.08
-   },
-   "direction": -0.29,
-   "intensity": -0.294,
-   "stance": "갈등 완화",
-   "up": [
-    "중국 노출",
-    "반도체",
-    "관세 민감"
-   ],
-   "down": [
     "방산"
    ],
+   "down": [
+    "국내 상장주"
+   ],
    "headlines": [
     {
-     "title": "미·중회담 앞 USTR 대표 “바이든, 韓기업 中반도체 증설 허용” 비판…대중 수출통제 재확인",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16NHJZMkhSSnpSQ3BwVllMb3Qxcmpka1VlUmQtaDROYnBmNVJrelRjZEI1dUJFWkItc2trVVJkRGxFU2M5WUVsVmlmWXJrOWh2OWNqaXFRVmtlLTZieGdUN3ZB?oc=5",
-     "publisher": "미주중앙일보",
-     "time": "2026-12-14T01:55:00+00:00"
+     "title": "북한, 日 홋카이도에 핵도발 왜?…G20 와중에 주변국 위협",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRWxzWFpTb01QalEzTmtuLVJMYXg4TF9HZTJ4TDZ0TUV3ZEdMdnQyN3dsZGhhZzBTZFluYUJTdmhaNUlJQVVYV0doM0JQbHJ5VVlFTGlSYnB4UQ?oc=5",
+     "publisher": "파이낸셜뉴스",
+     "time": "2026-12-15T06:40:06+00:00"
     },
     {
-     "title": "美 \"中 보복 위협에도 반도체 수출통제 고수…국가안보가 우선\"",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uOEhaTTBhVEM0ZFJrdUU3T20zbE1iRGJ1TGd4Y0ZYc0FYb2pydUQtUjRNbURabjl4N1RER3RIaTFnaGwzLUpia0wtTkhwd1BZRmVDOHo3MGRGdnFu?oc=5",
-     "publisher": "뉴스핌",
-     "time": "2026-12-13T21:20:00+00:00"
+     "title": "[당위성과 추진 전략 1-④] 북한의 NLL 무력화 시도… 서해의 국지적 충돌은 전면전으로 번질 것인가",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mcmcwTll2blVjSi01a0g2bm5TNjlsaWRqVTA0emJZREtPc1Z2QjhyZTl3REE1alJTUVIzRUhybDVHWElhZ1BwaU1ENGJ1VXBIYjhWWFVpUUhOUW83QmJoS3M5bFpjR09NYWwwRQ?oc=5",
+     "publisher": "샌드타임즈",
+     "time": "2026-12-15T08:41:00+00:00"
     },
     {
-     "title": "미중 관세 휴전 연장 기대 속 반도체 견제…삼성·SK, G20 촉각",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUWNxYTF2SHdlZVo2NFBWSVBKTFY4TEIyVkZIcEdzOVhDNmlldko2WTZBOVIwVmRqY2Fqa3MyalhQOFphTzhTRExFZllYR256NUhBV2hWeHlONHljMDlCLQ?oc=5",
-     "publisher": "뉴스토마토",
-     "time": "2026-12-14T02:50:14+00:00"
+     "title": "軍 \"규정 따라 'DMZ 북한 지뢰 도발' 부상장병 전상심사 유예한 것\"",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14QkJZVFZoeHAwVmZSTjN0T0JuSlRSZm1rdjhOT21qOEQ2cGNNOXcxX0UzaUlkbjdkVXd1YlVacy1Eajd4VGFQRUZvd3dLSjFPLXMxeVhGb1VDbTVIYkJTbtIBeEFVX3lxTE9zbmE0cV9CSl9LZ3lvNTlWb1Jjbk9HYmRvTjVvclZMcnBFVnVFTFBHelhHckF0eGllVGxBVV9GejNMY2cxR0JxaUM1YzNIOG90Nm9YT3FaeF96N1piOXd1VFNQeEd6bTcxQTRkUzlJRExDMER3Q3g4bQ?oc=5",
+     "publisher": "뉴시스",
+     "time": "2026-12-15T05:18:09+00:00"
     }
    ]
   },
@@ -155,13 +104,13 @@
    "tone": 1.0,
    "esc_n": 4,
    "de_n": 0,
-   "confirm": 0.16,
+   "confirm": 0.35,
    "moves": {
-    "^SOX": -2.08,
-    "^VIX": -1.98
+    "^SOX": -0.17,
+    "^VIX": 13.33
    },
-   "direction": 0.66,
-   "intensity": 0.285,
+   "direction": 0.74,
+   "intensity": 0.318,
    "stance": "긴장 고조",
    "up": [
     "방산"
@@ -173,150 +122,22 @@
    ],
    "headlines": [
     {
-     "title": "[안보칼럼] 대만해협과 한반도 위기, 전작권 전환보다 동맹 신뢰가 우선",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13bTF5Zm9GUml1N2stNlVCOEwzN2pRN0ZqVG5UY1RjOC03dm9ySGxGbTFSVDllcGlKRjF6SW5sWEV2Q1RQUnl1cFJhRjU2V1k5ZkhKZG5NM0h2MEZlS0VGZDlhQlVBZnl5T2c?oc=5",
-     "publisher": "천지일보",
-     "time": "2026-12-13T08:48:19+00:00"
+     "title": "다카이치, 시진핑 면전서 쓴소리…\"핵심광물 규제, 세계경제 위협\"",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wYUZWcXFsNHl0VXlMZnJoZ084cE9QSG5QSHJxVzVzUnpUQWRUWHliUFJaaDd0LU4yYWFsVVdPOFFOaExYZHgxWmZtQlkzWV9iaDlGbUpsb3BQbGUxM1p1VnNIZGpCVERr0gFuQVVfeXFMUFpzZzR5T2tNVXNvOV9hLW5JZnhudjhYenVWSHVFVHVlYmRqVnpJVFhkUnNSTDluLWlqdjhmeDh6S3RoMjN3VEZQOGlOZWdCYk1VVnBLRGR1ZHZzTEsza0swaVktcXJQT2d4d2ZCZ1E?oc=5",
+     "publisher": "머니투데이",
+     "time": "2026-12-15T02:41:25+00:00"
+    },
+    {
+     "title": "[정국진단] 김민석 특파원 \"2027년, 중국이 대만 침공 군사력 완성할 원년\"",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mTkY5RmoyUm9laWl3eVdodVVHUWQ3d1pMX2lialVZV1FHOFNsRGpNSk9vWjFOWEYxZ01aQ0podEFjWGxQbUdUcENCT1AxZ3pIdFZxaXBiX3p6MTJH?oc=5",
+     "publisher": "뉴스핌",
+     "time": "2026-12-14T21:08:00+00:00"
     },
     {
      "title": "中 군사 위협, 대만의 자신감은 어디서 나오나",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tTmF5b3U4dHF6cHFWbVdXQTZmVUVDdkVjN3JJVGx2UjQzVl9aZEIwWmNrZDUwVUswT2hVVHp1OGxrZzA0ZVlCcEFpTTF4d2kxTHBJMnRWWkREZkZTT2Zzc1NR?oc=5",
      "publisher": "매일신문",
      "time": "2026-12-14T04:43:33+00:00"
-    },
-    {
-     "title": "한반도·대만해협 동시 분쟁 우려…미국 무기 비축량과 드론 생산능력이 안보 변수",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YMkw5dWFYbUc4c2lrVkktUnVqOTJRUnpLanhpZVNIZWdZOVVqTG1zUHBZT1dJWjhSRXlJOE5aTGZ3N2pCUXRlbHFRbHhFSm92YVZwWUNEQ1ZIS21qcDhkTnFodEc?oc=5",
-     "publisher": "드론매거진 뉴스",
-     "time": "2026-12-14T00:38:27+00:00"
-    }
-   ]
-  },
-  {
-   "key": "nk",
-   "label": "북한·한반도",
-   "n": 25,
-   "base": 21.0,
-   "ratio": 1.19,
-   "level": "보통",
-   "heat": 0.46,
-   "tone": 0.25,
-   "esc_n": 10,
-   "de_n": 6,
-   "confirm": 0.55,
-   "moves": {
-    "KRW=X": 0.83
-   },
-   "direction": 0.34,
-   "intensity": 0.156,
-   "stance": "도발",
-   "up": [
-    "방산"
-   ],
-   "down": [
-    "국내 상장주"
-   ],
-   "headlines": [
-    {
-     "title": "홍익표 통일장관 후보자, 기존 통일부 기조에 ‘신중’…“북한은 ‘적국’” – RFA 자유아시아방송",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWtJRHVqT3NEZjBNWUxJUU82LXRVYmJ1NzM4dHNkV2M3V0s4X2ZIM3JQeURtRlVWcDFiQXhTV1VRM3dWZXBNQlYtdHNzZXNreXU2dU5ubER0U3R4Y1FnQ1VCRHFkTHdZaVplUHotR0Z1TEdjV3NkTF80enREQm85YTlhdG9Ydw?oc=5",
-     "publisher": "Radio Free Asia",
-     "time": "2026-12-14T08:16:27+00:00"
-    },
-    {
-     "title": "[단독] DMZ ‘북한 지뢰 도발’ 결론 내고도… 부상 장병 ‘전상’ 심사 착수 안 했다",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GOVhqWVRmbi1JRU5hQ0hpcDlxZkdhRWx5TEJZU3ZmX3VpV2RZOVJiTndSOEZmbVdJa0ZTTkN3SmJPcG5NT3VrYVc5S2hWQVBnQnFscjNZZ1ZFUXZ3RUlvSEhQZjBvMG5ORWNmNDJPdlhNYWk2RUJDSXdHelRlUQ?oc=5",
-     "publisher": "서울신문",
-     "time": "2026-12-14T09:11:11+00:00"
-    },
-    {
-     "title": "'평화적 두 국가론' 놓고 여야 충돌 … 野 \"북한 주장에 동조하는 격\"",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DSXVWZDFaSWk1aE9JMklacHQ4LTgxYnFGMU9HNTVDYnVZcUpmTnBjQXIzZjF4QnFLZ0drdU9paU1rUXdyRm1sX2pQbVpXcjM3YzVtNEdHVG1RdXgxVXZlQmRZZnA1LVRCNzN1SElrNGVsS0FKMEw0Q0lyVdIBgAFBVV95cUxPMEJqWWhpbHRNdGFtLTFBYjJVUjE2ekxGM3pMZ1JELVZEYVUyV0x5Y3ViWHdxcDdRN1lsVEVSSmtzVFVnNWMyZVVtVHI4dUlYdFVsandIYW1JMEw5aGd0bFFPODVJU3ZPRk45ZXVNUjNwaGFldUpDWTR1ZmNnQU1abw?oc=5",
-     "publisher": "뉴데일리",
-     "time": "2026-12-14T05:34:13+00:00"
-    }
-   ]
-  },
-  {
-   "key": "tariff",
-   "label": "관세·무역분쟁",
-   "n": 44,
-   "base": 26.5,
-   "ratio": 1.66,
-   "level": "높음",
-   "heat": 0.77,
-   "tone": -0.33,
-   "esc_n": 3,
-   "de_n": 6,
-   "confirm": 0.78,
-   "moves": {
-    "^GSPC": -3.16,
-    "KRW=X": 0.83
-   },
-   "direction": -0.12,
-   "intensity": 0.0,
-   "stance": "방향 혼재",
-   "up": [],
-   "down": [],
-   "headlines": [
-    {
-     "title": "美알루미늄 프리미엄 한 달 새 18% 급락…트럼프 관세 완화 기대감",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81eWREc2F4SXRlQ0RCUnk2dlVIeGRETXVoRlU2ZmN2cEhXX185ajlpX0U0UkFmOWx1Q0pCR3VtLWozVnhwN1J3bDAzbmlwUWcwdmtfSlJnYTRmWTFFaWxRbnE4dw?oc=5",
-     "publisher": "더구루",
-     "time": "2026-12-13T23:54:02+00:00"
-    },
-    {
-     "title": "이 대통령 “핵연료 농축, 빠른 시간 안에 최종 결론 이를 것”",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MRG94RlVWMXhDSU9BNlJJSnVDaEhNbHlJVVBKbV9YdHpQckNQUnlaZzBRRlczdFRFU3J0ODdUVVUwT2ZSVlc4MmhBWHdjWExfRmxaMEY3U3o4c2ZhV2hB?oc=5",
-     "publisher": "경향신문",
-     "time": "2026-12-14T04:44:00+00:00"
-    },
-    {
-     "title": "李대통령 \"한미 관세 합의 지켜질 것…알래스카 LNG는 '검토 착수' 합의\"",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HMGVLWEtBYVIzck51cmZva2x0VGJQUmsxN1dWaFBuTDVqbHBYSDkzanhOMXRNOHZLQ2IyTldYa1hyd2JZOGFXemZRSC1WVHFTTUJaZGgxOHFLMUZM?oc=5",
-     "publisher": "뉴스핌",
-     "time": "2026-12-14T05:46:00+00:00"
-    }
-   ]
-  },
-  {
-   "key": "fed",
-   "label": "연준·금리",
-   "n": 100,
-   "base": 97.5,
-   "ratio": 1.03,
-   "level": "보통",
-   "heat": 0.35,
-   "tone": 0.55,
-   "esc_n": 52,
-   "de_n": 15,
-   "confirm": -0.69,
-   "moves": {
-    "^TNX": -2.77
-   },
-   "direction": 0.04,
-   "intensity": 0.0,
-   "stance": "방향 혼재",
-   "up": [],
-   "down": [],
-   "headlines": [
-    {
-     "title": "[2027년 美 통화정책·금리·달러] 모든 건 연준에 달렸다",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVGU4UjJMY1ZFMmdfb2hPeHF2aXZFUHFRMzZfWHphb3NoVkZHSkhoY0FPZ2R2dkNUT1FaQnJkNUl4bjhJSXU2dU91ZUlEeGRic21NVVNVdzRMaUhQdXFNTlBiZlNqclpucW5BcWF0Nl8?oc=5",
-     "publisher": "연합인포맥스",
-     "time": "2026-12-14T03:00:05+00:00"
-    },
-    {
-     "title": "美 연준 금리 두 번 올렸는데…10년물 국채금리는 되레 하락",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Q2VZMVFVUVNXSzRYUHNZSTFCU0MtNnVkZnN1YXE1dzFTRFQwZzhJczBfcHFIRXpCS2xULV9PWU5WYWFJNWpRckwzY2ZoZGRWSEZPYi1YcFlIYlhpV2paa9IBeEFVX3lxTE04TlVsVzk0VXczUlloMFRYSW9XdUozSjJpVFItQjBYaTBia3lsQl9yeFhENlNKcGZzelVkLU5vY2lZTkFtNTR4ZHdvVUlLSkFDMEU0NmFFNEhNZy0wZHdPaF94b21xSU9nOXJvbjg2RE5yLTRwSmtmVw?oc=5",
-     "publisher": "뉴시스",
-     "time": "2026-12-14T04:45:48+00:00"
-    },
-    {
-     "title": "[ETF 특징주] 비트코인 펀드 연준 금리 인상 뒤 자금 '썰물'",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5YnVoUWJaYk1xSWdDMFRpNTFZNS0zaXFzbUl0dmNnc245MmJfZVBSWXJsLWVKWjByNWdsdC0tcjR1M3l1Q2FwWFF6cWIxMUZUWlAzX3ZOYVpVOTJf?oc=5",
-     "publisher": "뉴스핌",
-     "time": "2026-12-14T07:27:00+00:00"
     }
    ]
   },
@@ -324,16 +145,187 @@
    "key": "fx",
    "label": "환율(원화)",
    "n": 100,
-   "base": 99.5,
-   "ratio": 1.01,
+   "base": 100.0,
+   "ratio": 1.0,
+   "level": "보통",
+   "heat": 0.33,
+   "tone": 0.16,
+   "esc_n": 32,
+   "de_n": 23,
+   "confirm": 1.0,
+   "moves": {
+    "KRW=X": 2.2
+   },
+   "direction": 0.83,
+   "intensity": 0.275,
+   "stance": "원화 약세",
+   "up": [
+    "수출주"
+   ],
+   "down": [
+    "유가 원가 부담주",
+    "국내 상장주"
+   ],
+   "headlines": [
+    {
+     "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5",
+     "publisher": "연합뉴스",
+     "time": "2026-12-15T07:13:48+00:00"
+    },
+    {
+     "title": "원·달러 환율 22.1원 올라…11거래일 만에 장중 1340원대",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UHozZmY2blNIdE9nSk02TDlRZnVHanVhNWEwdjdZNno0SkxjT1R1ZFNHLTYyZndrdHVTVkk3TWEtSUEzVTZ3YWpLdTJLb2NqZ2JnM1lpT3BPam5NS1RmN0FyZXdBbVE?oc=5",
+     "publisher": "강원도민일보",
+     "time": "2026-12-15T07:36:40+00:00"
+    },
+    {
+     "title": "[속보] 원·달러 환율, 22.1원 오른 1344.4원",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmd6bU1kTk5JV1laLThRZ0pfM1RJMnJUUFFkQXdiSjhyWm4wWjZ3dmpYaXlVMDFZVUJ3QU8tSERKQ2lKOXd0aXFKcFI5bkR5Sk0teEs1S01Cc0FQQkw2Z2x3bmlHMjVmTGJUY3YxM3NfYy1fczd5NGVmN1ZOOXV0bjlabF96Z9IBmgFBVV95cUxOd3EzamJhamNXcjMwNGV6b1ItU3NrYmJBZmFpRHJjMzBmOFI2eXJzWkJNZGY0LVRIWFhsOXlQSjBsZExWVl8zZUlwQi1NckZMa3N3Z3hDU3M0VWxiX2FSWW1xLVNsWE9qcTFiZHFRMVdscU92cmNjbHlpVGN5WENFdWtlTW16NkJURE4tNEFGaWIxakdCUFA4bzZB?oc=5",
+     "publisher": "Chosunbiz",
+     "time": "2026-12-15T06:36:00+00:00"
+    }
+   ]
+  },
+  {
+   "key": "us_china",
+   "label": "미중 갈등·수출규제",
+   "n": 38,
+   "base": 11.5,
+   "ratio": 3.3,
+   "level": "매우 높음",
+   "heat": 1.0,
+   "tone": -0.18,
+   "esc_n": 7,
+   "de_n": 10,
+   "confirm": 0.03,
+   "moves": {
+    "^SOX": -0.17
+   },
+   "direction": -0.1,
+   "intensity": 0.0,
+   "stance": "방향 혼재",
+   "up": [],
+   "down": [],
+   "headlines": [
+    {
+     "title": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQcFQ5cTZNQ3ZYOE8waEdSYld2bmlvaFFrNjI2eWNvanhZSHVwU1VqUTkyNjBIZmhGM01pYjYyeG1KTHJiZTNVUHM1ODc5S3hZZzhrZHlLa3NkS243M21VWTh2TlZuc3lwUlhwV2tRZW1reGJNS1E?oc=5",
+     "publisher": "YTN",
+     "time": "2026-12-15T09:05:00+00:00"
+    },
+    {
+     "title": "대중 반도체 수출 허용 시사? 미중 회담 앞둔 트럼프 \"칩 통제 어려운 일\"",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpS0tvR2hwSlBUTG82c3NUU0pEWkI2MXpEajRnVENwNE9KZzQ3UUI2RzJBZnJ0clFNbDd3S0JRSFc5emxYWHVLc0dfdWFBU3JxbERSZDZ1Wll4aklRTHlWMS03OTVQY1dpZ3RwMWx30gFzQVVfeXFMUG5zeWxoUUg1Q3FRTHdhcHpTcVNxenhKVm5kUTA0NjluNWlTRHJZa3pBQml3djJDTUFWeThjNVY3bEhrQjBYNVY0aWxVR29sdTJ6UlJDNGo1V2RLTmptOUlvQmpidUswa0hCVnlncmpjRXRnNA?oc=5",
+     "publisher": "한국일보",
+     "time": "2026-12-15T07:52:00+00:00"
+    },
+    {
+     "title": "ASML, 미중 수출규제 갈등에 휘말려…G20서 논의 전망",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXR3QydkxuMjZUdFdSeDF4LTlCdTM1YTJsU2gybDd3djBxeWFEZFVzcXNPd0xhQkN0SXNJeXZvWHFMdGJ6VGhFaDNKMA?oc=5",
+     "publisher": "Daum",
+     "time": "2026-12-15T06:35:06+00:00"
+    }
+   ]
+  },
+  {
+   "key": "mideast",
+   "label": "중동 정세",
+   "n": 50,
+   "base": 26.0,
+   "ratio": 1.92,
+   "level": "높음",
+   "heat": 0.95,
+   "tone": 0.26,
+   "esc_n": 12,
+   "de_n": 7,
+   "confirm": -0.87,
+   "moves": {
+    "CL=F": -7.01,
+    "GC=F": -2.25
+   },
+   "direction": 0.02,
+   "intensity": 0.0,
+   "stance": "방향 혼재",
+   "up": [],
+   "down": [],
+   "headlines": [
+    {
+     "title": "중동 전쟁 후 생필품값 더 자주 오른다, 한국은행이 내년까지 인상 이어질 것으로 본 이유는? 🛒",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jSlNZUHVvZmduQi1QcHc4LU4zLUotenVCc09Ub3ZBTWpPTllTSkhHN2VSOTdXVjB3dVNIWWdZc0o1M0pvc05WRlBPR002dXNXUlhR?oc=5",
+     "publisher": "뉴닉",
+     "time": "2026-12-15T09:50:58+00:00"
+    },
+    {
+     "title": "국제유가, 중동 긴장에도 공급과잉 전망에 강보합…WTI 0.4%↑",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpWE1QWXhPWlg2QkMwdVhzaklLN2ZIRDBHN20wSndYX24wbWlrb2pqNEU4M1d6RDFBTFdpZ1FzWXp1R1k1WTJZQXVvYUtycUJITlZCb3lXTDFlb3fSAWBBVV95cUxQLUowbDgxdjVNZGJyMDl4bXY3ZVVORUJtbEF6cDlaNEVVRVpwMXJkQjhGaFdXa3M3VEhzZk9vOG5RakhQYWtzdEhLU3Qtb0l2MkVDYzgwQnJIaTBOTEZSZWY?oc=5",
+     "publisher": "연합뉴스",
+     "time": "2026-12-14T21:05:10+00:00"
+    },
+    {
+     "title": "[국제유가] 중동발 공급 불안에도 제한적 반등",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SOTNiR3BTN1ozY0hJMFNKMU5NckE5cUtDaDlVU3F2VTRqcGtXLWF4ZXJfOUstZjZqNEVRLWVNUDNBSmduTUx0UWFUQ3FZZS05eTE3R1cxcVp1MUdRQThLcXBLNDM3SVJXazlDLUtHU1o?oc=5",
+     "publisher": "신아일보",
+     "time": "2026-12-14T23:19:23+00:00"
+    }
+   ]
+  },
+  {
+   "key": "tariff",
+   "label": "관세·무역분쟁",
+   "n": 42,
+   "base": 28.0,
+   "ratio": 1.5,
+   "level": "높음",
+   "heat": 0.67,
+   "tone": -0.14,
+   "esc_n": 3,
+   "de_n": 4,
+   "confirm": 1.0,
+   "moves": {
+    "^GSPC": -4.15,
+    "KRW=X": 2.2
+   },
+   "direction": 0.02,
+   "intensity": 0.0,
+   "stance": "방향 혼재",
+   "up": [],
+   "down": [],
+   "headlines": [
+    {
+     "title": "방미길 오른 산업장관...관세 압박에 \"오해 풀어야\"",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DZGlLTDc3UUd1V1pDZ3cwUXBCVTNUazN4NW4wcFZ3c1lCdjFYN3BXRTdjY0RvbGh1ck5QaFVrV09WZFgzcXZIdmtKOFJGNlZ1cnhqWmEyNEFZZk5NUEZEMkxLWHVCdmRQQlpOeXRhTndqMzhuQnc?oc=5",
+     "publisher": "YTN",
+     "time": "2026-12-15T10:07:00+00:00"
+    },
+    {
+     "title": "김정관, 美 관세 인상 압박에 \"오해 풀 것\"… '중국 견제 유탄'도 과제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTU1sNHh0Y0JfSjdHbm5BYXB1UUUtWUtYcng0bGEtbG1COUhhOXB5alptY2k3Y0hoUWV4Ni1LUnNvbWd6a1FpTzVRVXhCV3RIUVFVaWU3ZW9YT2dGZEhVNGNkTWlpNmgwS0JFR2lR0gFzQVVfeXFMTVlNRGxjaWdpaWtWTG9mV05BMzZIcEFXaGNnTXh1X2F1MlgtWVlNX2NIUlJDdkNWaG1lTVJLYk5iMUNibHFuQklEaGpFUzZHUWJEY1BELW9IVHVobEtDUmJjdkV2OS1Ienc0YzRnTHl0Q0QxRQ?oc=5",
+     "publisher": "한국일보",
+     "time": "2026-12-15T08:08:00+00:00"
+    },
+    {
+     "title": "김정관, 美 관세 인상 가능성에 “오해한 부분 풀어야”",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBseVp5MHFxN2tWTmxBbnBMNHlwdkFtd3QxempSY1lZZHpXeHhRZF9Jb3JIc0VOVllYOHpQNWx0V3B1ZmtBc0VYeDhCOTJDSm04Y09WdEprNTNKQQ?oc=5",
+     "publisher": "브릿지경제",
+     "time": "2026-12-15T05:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "key": "fed",
+   "label": "연준·금리",
+   "n": 100,
+   "base": 98.5,
+   "ratio": 1.02,
    "level": "보통",
    "heat": 0.34,
-   "tone": -0.27,
-   "esc_n": 19,
-   "de_n": 33,
-   "confirm": 0.55,
+   "tone": 0.6,
+   "esc_n": 56,
+   "de_n": 14,
+   "confirm": -0.69,
    "moves": {
-    "KRW=X": 0.83
+    "^TNX": -2.78
    },
    "direction": 0.06,
    "intensity": 0.0,
@@ -342,42 +334,42 @@
    "down": [],
    "headlines": [
     {
-     "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SzBWSGhUcjRaX1V4RG9yQlhXSzY5bkJxalhyR0hZSjBGelA5dWd3d3ZjNmdZVTFXS3pLSzdHRkdzZmtzbHRFU2NzNmRqcndUTk91UWpuUDY3RWM?oc=5",
-     "publisher": "연합뉴스",
-     "time": "2026-12-14T06:57:10+00:00"
+     "title": "AI 의심·금리 인상 우려...장중 한때 5천선 붕괴",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtLTZwdkppS3JJRGxSM3BCaWRXdERKYVZtQjZyNFhyR2kwbXl6SWJWWEVOdWEydVo5NlhBeWIyWW1Qd0NuWDRXQ0E0TXZSVkVYRzg4TWo1bFpCZFFwRDNJTENQOWhieUZaSXEwbXU0ejlXcWVsQWc?oc=5",
+     "publisher": "YTN",
+     "time": "2026-12-15T09:38:00+00:00"
     },
     {
-     "title": "[속보] 원·달러 환율, 5.4원 내린 1322.3원",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkJFUzVHWHJMd2hmN3lWRUNpNUxqZFU4bGlkbEh1MTVZeHU4Zml5dnNKd1RtejM5QUNtTmE2bUNnVE1URFJIZ0pPTE5Oc2FId3VwNWwwRGtLZnF2TEFzUUQweDZqYTYtX282aDlNcTNQb2VfNTZPX2gwT1pCR0duYTZZQWkzQdIBmgFBVV95cUxQZ0dFeG04V2t3eFBLUEVycVBIYXJlS2JDSWktTlBpbUNvejF5YUc4N3VXWmxIWFZQS0lBYjNzSEFPWFJyNlAtTFh5dE1VVmdYakx2alIyQnppOS1zSDFORk9zd19OVGsxVlBXaEtuTG0ycXF5YU5ZTDhFNk81cGtVWnB4dnhSMDUxNzk1LVpPT3VyY1doLUt6ZE9B?oc=5",
-     "publisher": "Chosunbiz",
-     "time": "2026-12-14T06:39:00+00:00"
+     "title": "미 달러화 21개월 만에 최고치…연준 추가 금리 인상 전망·AI 불안 영향",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55UUhEMmNSWW5ReHNob2JSdzFtV2Qtc1VWWE8tdGloOURLZWFrSWtnTDlmc21pTlFCOG95SGp5Zm9WQjl6eG9sbUpfb1hJRUdPSGZSUFF1V25yM3h1OG5Vc2cyZzFRME0?oc=5",
+     "publisher": "강원도민일보",
+     "time": "2026-12-15T00:11:30+00:00"
     },
     {
-     "title": "글로벌 강달러 국면, 누적되는 달러/원 상승 압력",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84UUx4NTZfMEN1WWZ3ZUtLbWN3eU41NGd4REVEOHpDbjNXSGRmWURMeHdHWU55LUU0Skd6aXFhX1BybWRlRE9VeVR3RmdzYnloMjFsRXk2eHRXOWtVcmdZaTVR?oc=5",
-     "publisher": "KB Think",
-     "time": "2026-12-14T04:34:26+00:00"
+     "title": "연준이 금리를 올렸는데 미국 10년물은 왜 4.86%로 내려왔을까",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLXFxRzBYeERhTFdINE5lTHJHNWZITWc0dkVPckpPMFhxUE9aLTFCWi1MYWhPQVlwcmtkSzNDcXJ3UVg2bTlRd1MyU0FaM0FVeTNCc3hlRFltSTlfZWkyTUF3STdWNjhCZWNHV0NxZ0tEZjlZR0g1WW9PUHJqT09zNVRndGM4eE4xdUNJWEVqSDM?oc=5",
+     "publisher": "네이버 프리미엄콘텐츠",
+     "time": "2026-12-15T02:35:00+00:00"
     }
    ]
   }
  ],
  "impact": {
-  "china": 0.151,
-  "semis": -0.052,
-  "tariff": 0.088,
-  "defense": -0.623,
-  "oil_up": -0.661,
-  "oil_down": 0.661,
-  "shipping": -0.183,
-  "ai": -0.085
+  "china": -0.159,
+  "semis": -0.254,
+  "defense": -0.593,
+  "export": 0.165,
+  "oil_up": -0.365,
+  "oil_down": 0.255,
+  "korea": -0.238,
+  "ai": -0.095
  },
- "generated": "2026-12-14T18:40+09:00",
+ "generated": "2026-12-16T00:39+09:00",
  "summary": [
-  "러시아·우크라이나: 48시간 기사 38건(평소 9건의 4.2배), 휴전 기대. 5일 가격 변화 브렌트 -6.8%, 금 -1.9%. 유가 원가 부담주에 유리, 방산·정유·에너지에 부담",
-  "중동 정세: 48시간 기사 45건(평소 26건의 1.7배), 긴장 완화. 5일 가격 변화 WTI -4.5%, 금 -1.9%. 유가 원가 부담주·국내 상장주에 유리, 정유·에너지·방산·해운·조선에 부담",
-  "미중 갈등·수출규제: 48시간 기사 36건(평소 10건의 3.4배), 갈등 완화. 5일 가격 변화 반도체지수 -2.1%. 중국 노출·반도체·관세 민감에 유리, 방산에 부담",
-  "대만 해협: 48시간 기사 8건(평소 7건의 1.1배), 긴장 고조. 5일 가격 변화 반도체지수 -2.1%, VIX -2.0%. 방산에 유리, 반도체·중국 노출·AI 인프라에 부담"
+  "러시아·우크라이나: 48시간 기사 38건(평소 10건의 4.0배), 휴전 기대. 5일 가격 변화 브렌트 -9.2%, 금 -2.2%. 유가 원가 부담주에 유리, 방산·정유·에너지에 부담",
+  "북한·한반도: 48시간 기사 31건(평소 21건의 1.5배), 도발. 5일 가격 변화 원달러 +2.2%. 방산에 유리, 국내 상장주에 부담",
+  "대만 해협: 48시간 기사 8건(평소 7건의 1.1배), 긴장 고조. 5일 가격 변화 반도체지수 -0.2%, VIX +13.3%. 방산에 유리, 반도체·중국 노출·AI 인프라에 부담",
+  "환율(원화): 48시간 기사 100건(평소 100건의 1.0배), 원화 약세. 5일 가격 변화 원달러 +2.2%. 수출주에 유리, 유가 원가 부담주·국내 상장주에 부담"
  ],
  "tag_ko": {
   "semis": "반도체",
