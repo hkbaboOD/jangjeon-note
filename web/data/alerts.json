@@ -3,6 +3,66 @@
   {
    "ticker": "SCHD",
    "name": "SCHD",
+   "kind": "bb_reclaim",
+   "level": "good",
+   "msg": "SCHD 볼린저 하단 재진입",
+   "price": 33.16999816894531,
+   "chg_1d": 0.393454145931571,
+   "time": "2026-12-17T06:37+09:00"
+  },
+  {
+   "ticker": "SCHD",
+   "name": "SCHD",
+   "kind": "rsi_reclaim",
+   "level": "good",
+   "msg": "SCHD RSI 30 상향 돌파(과매도 탈출)",
+   "price": 33.16999816894531,
+   "chg_1d": 0.393454145931571,
+   "time": "2026-12-17T06:37+09:00"
+  },
+  {
+   "ticker": "SCHD",
+   "name": "SCHD",
+   "kind": "cross_20_50",
+   "level": "warn",
+   "msg": "SCHD 20·50일선 데드크로스",
+   "price": 33.16999816894531,
+   "chg_1d": 0.393454145931571,
+   "time": "2026-12-17T06:37+09:00"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "엔비디아",
+   "kind": "setup_reversal",
+   "level": "info",
+   "msg": "엔비디아 차트 셋업: 하락 후 반등 시도",
+   "price": 123.27999877929688,
+   "chg_1d": 3.4054667983753673,
+   "time": "2026-12-17T06:37+09:00"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "엔비디아",
+   "kind": "rsi_reclaim",
+   "level": "good",
+   "msg": "엔비디아 RSI 30 상향 돌파(과매도 탈출)",
+   "price": 123.27999877929688,
+   "chg_1d": 3.4054667983753673,
+   "time": "2026-12-17T06:37+09:00"
+  },
+  {
+   "ticker": "MU",
+   "name": "마이크론",
+   "kind": "move",
+   "level": "good",
+   "msg": "마이크론 +7.9% 급등",
+   "price": 801.7899780273438,
+   "chg_1d": 7.874763540712393,
+   "time": "2026-12-17T06:37+09:00"
+  },
+  {
+   "ticker": "SCHD",
+   "name": "SCHD",
    "kind": "rsi_low",
    "level": "good",
    "msg": "SCHD RSI 30 과매도",
@@ -1939,67 +1999,7 @@
    "price": 690.0,
    "chg_1d": 5.120429104876623,
    "time": "2026-11-09T10:14+09:00"
-  },
-  {
-   "ticker": "000660.KS",
-   "name": "SK하이닉스",
-   "kind": "price_below",
-   "level": "warn",
-   "msg": "SK하이닉스 1,500,000 하회 (현재 1,157,000.00)",
-   "price": 1157000.0,
-   "chg_1d": 2.2084805653710182,
-   "time": "2026-11-09T10:14+09:00"
-  },
-  {
-   "ticker": "005930.KS",
-   "name": "삼성전자",
-   "kind": "div_bull",
-   "level": "good",
-   "msg": "삼성전자 RSI 상승 다이버전스",
-   "price": 191600.0,
-   "chg_1d": 1.5368309485956466,
-   "time": "2026-11-09T10:14+09:00"
-  },
-  {
-   "ticker": "SCHD",
-   "name": "SCHD",
-   "kind": "setup_pullback",
-   "level": "info",
-   "msg": "SCHD 차트 셋업: 상승추세 속 눌림목",
-   "price": 35.269901275634766,
-   "chg_1d": -0.4237631311967305,
-   "time": "2026-11-07T04:55+09:00"
-  },
-  {
-   "ticker": "TSM",
-   "name": "TSMC",
-   "kind": "setup_reversal",
-   "level": "info",
-   "msg": "TSMC 차트 셋업: 하락 후 반등 시도",
-   "price": 374.625,
-   "chg_1d": 6.09600496301721,
-   "time": "2026-11-07T04:55+09:00"
-  },
-  {
-   "ticker": "TSM",
-   "name": "TSMC",
-   "kind": "bb_reclaim",
-   "level": "good",
-   "msg": "TSMC 볼린저 하단 재진입",
-   "price": 374.625,
-   "chg_1d": 6.09600496301721,
-   "time": "2026-11-07T04:55+09:00"
-  },
-  {
-   "ticker": "TSM",
-   "name": "TSMC",
-   "kind": "rsi_reclaim",
-   "level": "good",
-   "msg": "TSMC RSI 30 상향 돌파(과매도 탈출)",
-   "price": 374.625,
-   "chg_1d": 6.09600496301721,
-   "time": "2026-11-07T04:55+09:00"
   }
  ],
- "updated": "2026-12-16T20:28+09:00"
+ "updated": "2026-12-17T06:37+09:00"
 }
