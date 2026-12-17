@@ -922,7 +922,14 @@
   "bench_entry": 5013.06005859375,
   "promise": 59.8,
   "vol_ratio": 0.77,
-  "slope": 0.34
+  "slope": 0.34,
+  "final": {
+   "ret": -7.98,
+   "ex": -10.78,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-19",
