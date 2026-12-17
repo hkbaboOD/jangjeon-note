@@ -116,6 +116,26 @@ function planRow(pl, t, h, gen) {
   return `<div class="plan plan-${pl.action}"><div class="plan-h"><b>${ACT_KO[pl.action] || pl.action}</b><small>내 매매 판단${st}</small></div>
     <p>${esc(pl.reason || "")}</p><p class="plan-d">${body}</p></div>`;
 }
+/* AI 트레이딩팀(TradingAgents 구조: 분석 4 → 강세/약세 토론 → 트레이더 → 리스크 3 → 매니저) — web/data/agents.json */
+const AG_ROLE = { fundamental: "재무", news: "뉴스·거시", sentiment: "시장 여론", technical: "차트" };
+const agentOf = (t) => (state.data.agents?.items || []).find((i) => i.ticker === t);
+function agentBlock(t, compact = false) {
+  const a = agentOf(t), A = state.data.agents;
+  if (!a) return "";
+  const dec = a.manager?.decision || "";
+  const tone = dec.startsWith("승인") ? "ok" : dec.startsWith("조건부") ? "cond" : "no";
+  const tr = a.trader || {};
+  const head = `<div class="ag-h"><b class="ag-${tone}">매니저 ${esc(dec)}</b><small>AI 트레이딩팀${SEP}${esc((A.date || "").slice(5).replace("-", "/"))}</small></div><p>${esc(a.manager?.text || "")}</p>`;
+  const view = (v) => (v > 0 ? '<i class="vw up">＋</i>' : v < 0 ? '<i class="vw down">－</i>' : '<i class="vw">○</i>');
+  const body = `<div class="ag-sec"><h4>분석 4명</h4>${Object.entries(a.analysts || {}).map(([k, v]) => `<p>${view(v.view)} <b>${AG_ROLE[k] || k}</b> ${esc(v.text)}</p>`).join("")}</div>
+    <div class="ag-sec"><h4>강세 vs 약세 토론</h4><p><b class="up">강세</b> ${esc(a.bull || "")}</p><p><b class="down">약세</b> ${esc(a.bear || "")}</p></div>
+    <div class="ag-sec"><h4>트레이더 제안</h4><p><b>${esc(tr.action || "")}</b>${tr.entry ? `${SEP}진입 ${price(tr.entry, t)}` : ""}${tr.stop ? `${SEP}손절 ${price(tr.stop, t)}` : ""}${tr.target ? `${SEP}목표 ${price(tr.target, t)}` : ""}${tr.size ? `${SEP}비중 ${esc(tr.size)}` : ""}</p><p>${esc(tr.timing || "")}</p></div>
+    <div class="ag-sec"><h4>리스크 팀</h4><p><b>공격</b> ${esc(a.risk?.aggressive || "")}</p><p><b>중립</b> ${esc(a.risk?.neutral || "")}</p><p><b>보수</b> ${esc(a.risk?.conservative || "")}</p></div>
+    ${(a.sources || []).length ? `<p class="ag-src">출처: ${a.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(", ")}</p>` : ""}`;
+  if (compact) return `<details class="ag ag-c"><summary>${head}</summary>${body}</details>`;
+  return `<div class="sec"><h2>AI 트레이딩팀 판단 <small>분석 4 → 토론 → 트레이더 → 리스크 3 → 매니저</small></h2>
+    <div class="panel pad ag">${head}${body}<p class="note" style="margin:8px 0 0">${esc(A.method || "")}</p></div></div>`;
+}
 function tradeSection(tr) {
   const T = tr?.trades || {};
   if (!Object.keys(T).length) return "";
@@ -206,7 +226,7 @@ const pctOf = (a, b) => (a == null || b == null || !b ? null : (a / b) * 100);
 const yoy = (a, b) => (a == null || b == null || !b ? null : b > 0 ? (a / b - 1) * 100 : ((a - b) / Math.abs(b)) * 100);
 
 /* ── 데이터 ── */
-const FILES = ["meta", "briefing", "briefing_us", "watch", "picks", "track", "screen", "dividend", "alerts", "backtest", "model", "forward", "scorecard", "pdca", "pdca_review", "changelog", "geo", "geo_weekly", "wma40", "divtest", "snowball"];
+const FILES = ["meta", "briefing", "briefing_us", "watch", "picks", "track", "screen", "dividend", "alerts", "backtest", "model", "forward", "scorecard", "pdca", "pdca_review", "changelog", "geo", "geo_weekly", "wma40", "divtest", "snowball", "agents"];
 async function load() {
   const btn = $("#refresh"); btn.classList.add("spin");
   const res = await Promise.allSettled(FILES.map((f) => fetch(`data/${f}.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null))));
@@ -408,6 +428,7 @@ function renderPicks() {
       </div>
       ${levelsRow(tx.levels, x.ticker)}
       ${planRow(x.plan, x.ticker, state.picksH, block?.generated)}
+      ${agentBlock(x.ticker, true)}
       ${x.relaxed ? '<p class="note" style="grid-column:1/-1;margin:6px 0 0">차트 조건을 낮춰서 채운 후보입니다.</p>' : ""}
       <div class="pick-btns"><button class="btn ghost more" data-t="${esc(x.ticker)}">차트와 근거 보기</button>${linkBtns(x.links || linksOf(x.ticker), undefined, x.ticker)}</div>
     </article>`;
@@ -808,6 +829,7 @@ async function openDetail(t) {
       </div>
       <div class="sec"><h2>기술적 가격대 <small>스윙 고·저점 + 이평선, ATR 기준</small></h2>${levelsRow(lv, t) || '<div class="empty">-</div>'}
         ${lv && (lv.support?.[1] || lv.resistance?.[1]) ? `<p class="note">2차 지지 ${lvTxt(lv.support?.[1], t)}${SEP}2차 저항 ${lvTxt(lv.resistance?.[1], t)}</p>` : ""}</div>
+      ${agentBlock(t)}
       ${divSection(t, cd)}
       ${coSection(t, r, cd)}
       <div class="sec"><h2>차트 점수 <small>규칙 기반 0~100</small></h2><div class="panel pad">

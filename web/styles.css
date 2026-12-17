@@ -577,3 +577,22 @@ ol.steps li { margin: 4px 0; }
 .lrow .ln small + small { display: block; margin-top: 2px; }
 .tr-list .lrow { display: block; }
 .tr-list .lrow .ln { display: block; }
+
+/* AI 트레이딩팀 (2026-12-17) */
+.ag { font-size: 13.5px; }
+.ag-c { grid-column: 1 / -1; margin: 8px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--sheet-2); }
+.ag-c summary { list-style: none; cursor: pointer; }
+.ag-c summary::-webkit-details-marker { display: none; }
+.ag-c summary::after { content: "자세히"; font-size: 12px; color: var(--muted); text-decoration: underline; }
+.ag-c[open] summary::after { content: "접기"; }
+.ag-h { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.ag-h small { color: var(--muted); font-size: 12.5px; }
+.ag-ok { color: var(--up); }
+.ag-cond { color: #a77d00; }
+.ag-no { color: var(--down); }
+.ag p { margin: 4px 0; color: var(--ink-2); line-height: 1.55; }
+.ag-sec { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--rule); }
+.ag-sec h4 { margin: 0 0 4px; font-size: 13px; }
+.ag-sec i.vw { font-style: normal; font-weight: 700; display: inline-block; width: 1em; }
+.ag-src { font-size: 12px; color: var(--muted); }
+.ag-src a { color: inherit; }
