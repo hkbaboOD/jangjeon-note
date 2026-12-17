@@ -2,6 +2,12 @@
 
 자동 점검(매주 토요일)이 반영·되돌린 변경을 최신순으로 기록합니다. 되돌리기: `git revert <커밋>`
 
+## 2026-12-17 · 운영 · AI 트레이딩팀 판단 추가 — TradingAgents 구조를 API 없이 Claude가 수행 (사용자 요청)
+- 내용: `web/data/agents.json`(종목별 analysts 4·bull·bear·trader·risk 3·manager·sources) + 앱 추천 카드 '매니저 판단'(접기/펼치기), 종목 상세 'AI 트레이딩팀 판단'. 작성은 Claude(주간 점검·요청 시), 파이프라인 변경 없음. sw.js v16.
+- 근거: 사용자 요청(2026-12-17, 인스타그램 릴스의 TradingAgents). 원본(v0.7.1 파이썬, v1.0 이후 TS CLI)은 LLM API 키가 필요해 사용자 선택에 따라 API 없이 수행. 12/17 판단: MU·000660 조건부 승인, COP·086790·ABBV 거절. 리스크 팀 발견: 손절폭 < ATR인 계획이 반복 손절(애브비 12/9~12/16 6회).
+- 커밋: 9bd15c4
+- 되돌리기: `git revert 9bd15c4`
+
 ## 2026-12-12 · 운영 · 매매 채점 중복 기록 차단 · 도전자 규칙(손절폭 최소 2×ATR) 실전 그림자 채점
 - 내용: `pipeline/run.py` _update_track_record — 같은 기간·종목을 같은 마지막 봉(plan.asof)으로 분석한 추천은 진입가가 소수점만 달라도 다시 기록하지 않음(forward 스냅샷 pxd 중복 제거와 같은 기준). 추천 생성 시 `plan_ch`(도전자 그림자 계획, `min_stop_atr=CHALLENGER_STOP_ATR`)를 함께 저장. `pipeline/trade.py` `score_shadow`(plan_ch → trade_ch 채점), `summarize[기간].challenger`(그림자 vs 같은 추천의 현재 규칙: 계획·보류·청산·승률·평균 수익·청산 이유). 실전 매매 판단·승률·화면 변화 없음, 확정된 기존 결과 수정 없음. 테스트 2개(`test_same_bar_pick_with_adjusted_price_is_not_recorded_twice`, `test_shadow_challenger_scored_separately`) 추가.
 - 근거: 토요일 전체 실행(12/5)·월요일 장 전 실행(12/7)이 같은 금요일 봉(asof 12/4)으로 같은 추천을 기록, 진입가 727.1065 vs 727.08로 기존 가격 비교 중복 차단 실패 — 누적 11건 중복(청산 4건). 중복 제외 시 오늘 매매 승률 27.4%(62건)→27.9%(61건), 이번 주 17.1%(35건)→18.8%(32건). 백테스트 도전자(12/5) 현재 대비 오늘 +0.09%p(t 1.40)·이번 주 +0.35%p(t 2.25)·이번 달 +0.60%p(t 1.95) — 규칙 변경 기준(실전 청산 표본에서도 나빠지지 않음)을 판정할 실전 자료를 쌓기 위한 측정. 테스트 95→97개 통과
