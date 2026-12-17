@@ -750,7 +750,14 @@
   "bench_entry": 7416.58984375,
   "promise": 63.6,
   "vol_ratio": 0.81,
-  "slope": -1.48
+  "slope": -1.48,
+  "final": {
+   "ret": -18.16,
+   "ex": -12.2,
+   "days": 20,
+   "closed": "2026-12-16",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-17",
@@ -763,7 +770,14 @@
   "bench_entry": 7416.58984375,
   "promise": 56.7,
   "vol_ratio": 0.68,
-  "slope": -3.74
+  "slope": -3.74,
+  "final": {
+   "ret": -21.91,
+   "ex": -15.94,
+   "days": 20,
+   "closed": "2026-12-16",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-17",
@@ -776,7 +790,14 @@
   "bench_entry": 7416.58984375,
   "promise": 93.5,
   "vol_ratio": 0.95,
-  "slope": 4.86
+  "slope": 4.86,
+  "final": {
+   "ret": 11.37,
+   "ex": 17.33,
+   "days": 20,
+   "closed": "2026-12-16",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-17",
@@ -789,7 +810,14 @@
   "bench_entry": 7416.58984375,
   "promise": 58.2,
   "vol_ratio": 0.86,
-  "slope": 1.26
+  "slope": 1.26,
+  "final": {
+   "ret": -6.81,
+   "ex": -0.84,
+   "days": 20,
+   "closed": "2026-12-16",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-18",
@@ -802,7 +830,14 @@
   "bench_entry": 4955.68017578125,
   "promise": 58.7,
   "vol_ratio": 0.8,
-  "slope": 0.35
+  "slope": 0.35,
+  "final": {
+   "ret": -7.71,
+   "ex": -11.32,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-18",
@@ -815,7 +850,14 @@
   "bench_entry": 4955.68017578125,
   "promise": 57.0,
   "vol_ratio": 0.77,
-  "slope": 0.89
+  "slope": 0.89,
+  "final": {
+   "ret": -14.47,
+   "ex": -18.08,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-18",
@@ -2363,5 +2405,31 @@
   "promise": 57.1,
   "vol_ratio": 1.14,
   "slope": 0.83
+ },
+ {
+  "date": "2026-12-17",
+  "ticker": "COP",
+  "name": "코노코필립스",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-16",
+  "entry": 123.5199966430664,
+  "bench_entry": 6974.080078125,
+  "promise": 66.3,
+  "vol_ratio": 1.25,
+  "slope": 1.26
+ },
+ {
+  "date": "2026-12-17",
+  "ticker": "TXN",
+  "name": "텍사스 인스트루먼트",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-16",
+  "entry": 273.05999755859375,
+  "bench_entry": 6974.080078125,
+  "promise": 56.0,
+  "vol_ratio": 0.74,
+  "slope": 2.78
  }
 ]
