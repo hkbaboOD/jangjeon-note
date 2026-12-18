@@ -870,7 +870,14 @@
   "bench_entry": 7340.52978515625,
   "promise": 93.4,
   "vol_ratio": 1.07,
-  "slope": 4.84
+  "slope": 4.84,
+  "final": {
+   "ret": 20.69,
+   "ex": 22.65,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-18",
@@ -883,7 +890,14 @@
   "bench_entry": 7340.52978515625,
   "promise": 68.0,
   "vol_ratio": 0.54,
-  "slope": -0.76
+  "slope": -0.76,
+  "final": {
+   "ret": 13.72,
+   "ex": 15.68,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-18",
@@ -896,7 +910,14 @@
   "bench_entry": 7340.52978515625,
   "promise": 67.8,
   "vol_ratio": 1.07,
-  "slope": 0.43
+  "slope": 0.43,
+  "final": {
+   "ret": -18.14,
+   "ex": -16.18,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-18",
@@ -909,7 +930,14 @@
   "bench_entry": 7340.52978515625,
   "promise": 57.4,
   "vol_ratio": 0.83,
-  "slope": 1.23
+  "slope": 1.23,
+  "final": {
+   "ret": 0.8,
+   "ex": 2.76,
+   "days": 20,
+   "closed": "2026-12-17",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-19",
@@ -2438,5 +2466,44 @@
   "promise": 56.0,
   "vol_ratio": 0.74,
   "slope": 2.78
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "MU",
+  "name": "마이크론",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-17",
+  "entry": 859.8099975585938,
+  "bench_entry": 7196.60009765625,
+  "promise": 91.8,
+  "vol_ratio": 1.33,
+  "slope": 4.34
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "AVGO",
+  "name": "브로드컴",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-17",
+  "entry": 389.04998779296875,
+  "bench_entry": 7196.60009765625,
+  "promise": 74.9,
+  "vol_ratio": 1.31,
+  "slope": 0.44
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "BMY",
+  "name": "브리스톨마이어스 스퀴브",
+  "market": "us",
+  "kind": "down",
+  "week": "2026-12-11",
+  "entry": 53.93000030517578,
+  "bench_entry": 7196.60009765625,
+  "promise": 55.1,
+  "vol_ratio": 1.09,
+  "slope": -0.11
  }
 ]
