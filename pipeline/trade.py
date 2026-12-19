@@ -332,6 +332,9 @@ def summarize(items: list[dict]) -> dict:
 
 CHALLENGER_STOP_ATR = 2.0  # 도전자 규칙(2026-12-05, 미리 정한 값): 손절폭 최소 2×ATR — 실전 계획에는 미적용
 CHALLENGER_TEXT = f"도전자: 손절가를 진입가 − {CHALLENGER_STOP_ATR:.0f}×ATR보다 가깝게 두지 않음(나머지 규칙 동일)"
+# 두 번째 도전자(2026-12-19, 미리 정한 값): 손절폭 최소 1×ATR — 백테스트 측정만, 실전 계획·채점에는 미적용
+CHALLENGER2_STOP_ATR = 1.0
+CHALLENGER2_TEXT = f"도전자2: 손절가를 진입가 − {CHALLENGER2_STOP_ATR:.0f}×ATR보다 가깝게 두지 않음(나머지 규칙 동일)"
 
 
 def backtest_block(df: pd.DataFrame, i: int, ta: dict, market: str, min_stop_atr: float | None = None) -> dict:

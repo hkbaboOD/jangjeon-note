@@ -61,6 +61,9 @@ def _eval_ticker(args):
         # 도전자 규칙(손절폭 최소 2×ATR, 2026-12-05) — 측정만, 실전 계획에는 반영하지 않음
         for hz, (act, st, ret) in trade_mod.backtest_block(df, i, ta, mk, trade_mod.CHALLENGER_STOP_ATR).items():
             rec[f"va_{hz}"], rec[f"vs_{hz}"], rec[f"vr_{hz}"] = act, st, (np.nan if ret is None else ret)
+        # 도전자2(손절폭 최소 1×ATR, 2026-12-19) — 측정만
+        for hz, (act, st, ret) in trade_mod.backtest_block(df, i, ta, mk, trade_mod.CHALLENGER2_STOP_ATR).items():
+            rec[f"wa_{hz}"], rec[f"ws_{hz}"], rec[f"wr_{hz}"] = act, st, (np.nan if ret is None else ret)
         out.append(rec)
     return out
 
@@ -183,6 +186,13 @@ def run(hist: dict[str, pd.DataFrame], tcfg: dict | None = None, workers: int | 
                 "share": {a: round(float((df[f"va_{hz}"] == a).mean() * 100), 1) for a in ("buy", "wait", "skip")},
                 "trades": _stats(vc[f"vr_{hz}"], hd), "trades_ex": _stats(vc[f"vr_{hz}"] - coh[vc.index], hd),
                 "diff": _diff(vc[f"vr_{hz}"], tr, hd)}
+        if f"wa_{hz}" in df:
+            wc = df[df[f"ws_{hz}"] == "closed"]
+            blk["challenger2"] = {
+                "text": trade_mod.CHALLENGER2_TEXT,
+                "share": {a: round(float((df[f"wa_{hz}"] == a).mean() * 100), 1) for a in ("buy", "wait", "skip")},
+                "trades": _stats(wc[f"wr_{hz}"], hd), "trades_ex": _stats(wc[f"wr_{hz}"] - coh[wc.index], hd),
+                "diff": _diff(wc[f"wr_{hz}"], tr, hd)}
         trade_rules[hz] = blk
 
     period = [df["date"].min().strftime("%Y-%m-%d"), df["date"].max().strftime("%Y-%m-%d")]

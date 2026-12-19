@@ -128,6 +128,10 @@ def test_backtest_has_trade_rules():
     ch = d["challenger"]  # 2026-12-05 도전자(손절폭 최소 2×ATR) 측정
     assert abs(sum(ch["share"].values()) - 100) < 0.5 and "2×ATR" in ch["text"]
     assert ch["diff"] is None or set(ch["diff"]) == {"avg", "t", "win"}
+    ch2 = d["challenger2"]  # 2026-12-19 도전자2(손절폭 최소 1×ATR) 측정
+    assert abs(sum(ch2["share"].values()) - 100) < 0.5 and "1×ATR" in ch2["text"]
+    # 손절을 덜 넓히므로 2×ATR보다 보류가 많지 않음
+    assert ch2["share"]["skip"] <= ch["share"]["skip"] + 0.5
 
 
 def test_challenger_min_stop_atr_only_widens_stop():
@@ -200,3 +204,14 @@ def test_shadow_challenger_scored_separately():
     s = trade.summarize([item])["daily"]["challenger"]
     assert s["shadow"]["closed"] == 1 and s["shadow"]["win_rate"] == 100.0
     assert s["current"]["win_rate"] == 0.0 and "2×ATR" in s["text"]
+
+
+def test_challenger2_one_atr_between_current_and_two_atr():
+    """도전자2(1×ATR)는 손절을 넓히기만 하고, 2×ATR보다 덜 넓힌다(실전 계획은 그대로)."""
+    t = tx(stop=98.5)  # 손절폭 1.5%
+    t["values"]["atr_pct"] = 3.0  # ATR 3 → 1×ATR 손절 97, 2×ATR 94
+    cur = trade.plan(t, 100.0, "daily")
+    c1 = trade.plan(t, 100.0, "daily", min_stop_atr=trade.CHALLENGER2_STOP_ATR)
+    c2 = trade.plan(t, 100.0, "daily", min_stop_atr=trade.CHALLENGER_STOP_ATR)
+    assert cur["stop"] == 98.5 and c1["stop"] == 97.0 and c2["stop"] == 94.0
+    assert trade.CHALLENGER2_STOP_ATR == 1.0 and "1×ATR" in trade.CHALLENGER2_TEXT
