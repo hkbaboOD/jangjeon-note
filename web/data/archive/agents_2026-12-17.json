@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T19:30+09:00",
+ "method": "TradingAgents(TauricResearch, v0.7.1) 구조를 따라 Claude가 장전노트 데이터(재무·차트·정세·매매 계획)와 웹 검색으로 역할별 판단: 분석 4(재무·뉴스/거시·여론·차트) → 강세 vs 약세 토론 → 트레이더 제안 → 리스크 3(공격·중립·보수) → 매니저 승인/거절. API 없이 한 모델이 역할을 나눠 수행하므로 역할 간 독립성은 원본보다 약함. 모의 판단이며 주문은 나가지 않음.",
+ "context": "오늘(미국 12/17 장 마감 후, 한국 12/18 06:30경) 마이크론 FQ1 실적 발표 — 메모리주(마이크론·SK하이닉스) 판단의 분기점. 12월 들어 미국·국내 은행주 약세, 이란 긴장 완화 기대로 유가 약세.",
+ "finding": "최근 매매 기록에서 같은 종목이 하루 만에 반복 손절됨(애브비 12/9~12/16 6회, 코노코필립스 12/14 3건). 손절폭이 하루 평균 변동폭(ATR)보다 좁았던 것이 공통점(애브비 손절 1.2% vs ATR 2.4%, 코노코필립스 1.5% vs 2.9%). 리스크 팀은 손절폭이 ATR보다 좁은 계획을 비중 축소 또는 거절로 봄.",
+ "items": [
+  {
+   "ticker": "MU", "name": "마이크론", "horizons": ["weekly", "monthly"], "price": 800.76, "plan": "기다렸다 매수 — 스윙 저점 737.88 지정가(대기 중)",
+   "analysts": {
+    "fundamental": {"view": 1, "text": "FY2026 매출 $133.2B(+256%), 영업이익률 74.6%, 순현금 $38.3B, 선행 PER 3.9배(섹터 15배). 최근 4개 분기 모두 예상 상회(평균 +20%). FQ1 가이던스 매출 $61.5B±1.5B, 조정 EPS $38.15. 다만 최근 30일 추정치 하향이 상향보다 많음."},
+    "news": {"view": 0, "text": "FQ1 실적 발표가 오늘(미국 12/17 장 마감 후). 직전 분기 대비 EPS 증가율 가이던스는 +14%로 둔화. 오픈AI 매출 목표 미달 보도 등 AI 투자 자금 우려가 반도체주를 흔드는 중."},
+    "sentiment": {"view": 0, "text": "52주 고점 대비 −34%, 60일 −27%였다가 발표 직전 하루 +7.7%. '실적 호조는 이미 가격에 반영' 경계와 '2027~28년 공급 부족' 기대가 맞섬."},
+    "technical": {"view": 0, "text": "250일선 재돌파(+7%)로 장기 추세 전환 초기, 그러나 20일 이격도 108 이상 과열, 50일선(819) 저항, 하락일 거래량이 상승일의 1.7배. 하루 평균 변동폭(ATR) 7.7%."}
+   },
+   "bull": "선행 PER 3.9배는 이익이 반토막 나도 싸다. 가이던스대로면 분기 매출이 1년 새 4배, CEO는 2027~28년 공급이 더 부족하다고 말한다. 737.88 지정가는 손익비 5.3.",
+   "bear": "PER이 이렇게 낮은 건 시장이 이익 정점을 보고 있다는 뜻. 실적 하루 전 +7.7%로 기대가 이미 올라왔고, ATR 7.7%면 손절가 706.6(−6.6%)은 실적 당일 갭 하나로 넘어간다.",
+   "trader": {"action": "실적 확인 후 지정가", "entry": 737.88, "stop": 706.6, "target": 818.99, "size": "평소의 절반", "timing": "실적 발표 전 신규 진입 없음. 발표 후 첫 거래일 종가가 737.88 위에서 버티면 지정가 유지, 가이던스(FQ2) 하향이면 취소."},
+   "risk": {
+    "aggressive": "가이던스가 컨센서스 이상이면 지정가를 기다리지 말고 절반은 시가 진입도 가능.",
+    "neutral": "실적 이벤트 직후 변동성이 큼. 지정가·절반 비중이면 감당 가능.",
+    "conservative": "ATR 7.7%에 손절폭 6.6%는 하루 변동 안에 들어감. 실적 뒤 변동성이 줄 때까지 관망."
+   },
+   "manager": {"decision": "조건부 승인", "text": "실적 발표 전 진입 금지. 발표 후 가이던스가 유지·상향이고 737.88 지정가에 닿을 때만 평소의 절반 비중. 가이던스 하향이면 계획 취소."},
+   "sources": [{"name": "The Motley Fool", "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"}, {"name": "247wallst", "url": "https://247wallst.com/investing/2026/10/01/micron-blew-past-estimates-and-says-it-cant-see-when-the-memory-shortage-ends/"}, {"name": "TIKR", "url": "https://www.tikr.com/ko/blog/sk-hynix-sinks-6-as-openai-trails-revenue-targets-and-kioxia-eyes-u-s-listing"}]
+  },
+  {
+   "ticker": "000660.KS", "name": "SK하이닉스", "horizons": ["daily"], "price": 1221000, "plan": "기다렸다 매수 — 20일선 1,191,800 지정가",
+   "analysts": {
+    "fundamental": {"view": 1, "text": "3분기(26.09) 매출 104.6조원(+328%), 영업이익 83.3조원(+632%), 순현금, 선행 PER 2.3배(섹터 대비 −77%). 2027·2028년 생산능력의 절반 이상이 장기 계약."},
+    "news": {"view": -1, "text": "주가를 받치던 20조원 자사주 매입이 12/15 종료. 12/11 AI 투자 자금 우려로 −8%. 마이크론 실적(한국 12/18 개장 전 발표)이 다음 메모리 가격 신호. 11월 반도체 수출 +264.9%는 호재."},
+    "sentiment": {"view": -1, "text": "외국인 순매도가 이어지고 코스피 5천선 공방. 52주 고점(2,987,000) 대비 −59%로 심리 위축."},
+    "technical": {"view": 0, "text": "하락 후 반등 시도. RSI 상승 다이버전스·20일선 지지는 긍정, 50·250일선 데드크로스(9거래일 전)·250일선 −12.6% 아래는 부정. ADX 13 박스권, ATR 7.4%."}
+   },
+   "bull": "PER 2.3배에 분기 영업이익 83조원. 자사주 매입이 끝나도 실적이 보유 이유가 되고, 장기 계약이 2028년까지 수요를 묶어 둔다.",
+   "bear": "자사주 매입이라는 유일한 매수 주체가 빠졌다. 이번 달 이미 두 번 손절(12/11 지정가, 12/15 시가 매수 모두 −4%대). 손절폭 6.1%가 ATR 7.4%보다 좁다.",
+   "trader": {"action": "마이크론 실적 확인 후 지정가", "entry": 1191800, "stop": 1146457, "target": 1263220, "size": "평소의 절반", "timing": "마이크론 실적이 한국 개장 전에 나오므로 결과를 보고 결정. 가이던스 하향이면 지정가 취소."},
+   "risk": {
+    "aggressive": "마이크론 호실적이면 시가 갭 상승으로 지정가가 안 닿을 수 있음 — 그래도 추격 매수는 하지 않음.",
+    "neutral": "이번 달 같은 자리에서 두 번 손절. 지정가·절반 비중이 상한.",
+    "conservative": "손절폭이 하루 변동폭보다 좁아 잡음에 걸릴 확률이 높음. 자사주 매입 종료 후 수급 확인까지 관망."
+   },
+   "manager": {"decision": "조건부 승인", "text": "마이크론 가이던스 유지·상향일 때만 1,191,800 지정가, 평소의 절반 비중. 하향이면 거절."},
+   "sources": [{"name": "TIKR(자사주 매입 종료)", "url": "https://www.tikr.com/ja/blog/sk-hynix-stock-falls-as-buyback-nears-end"}, {"name": "TIKR(반도체 수출)", "url": "https://www.tikr.com/ko/blog/sk-hynix-soars-20-in-a-week-as-memory-stocks-rebound-and-it-doubles-its-buyback"}, {"name": "TIKR(오픈AI 보도)", "url": "https://www.tikr.com/ko/blog/sk-hynix-sinks-6-as-openai-trails-revenue-targets-and-kioxia-eyes-u-s-listing"}]
+  },
+  {
+   "ticker": "COP", "name": "코노코필립스", "horizons": ["daily", "weekly", "monthly"], "price": 123.52, "plan": "지금 매수 — 다음 거래일 시가, 손절 121.70, 목표 129.96",
+   "analysts": {
+    "fundamental": {"view": 1, "text": "3분기 매출 +29%, 영업이익 +104.5%, FCF $7.2B, 배당+자사주 $9.1B, 선행 PER 10.9배(섹터 11.8배). 연간 영업이익률은 23.4%→19.2%로 하락, 추정치는 하향 쪽(리비전 −0.38)."},
+    "news": {"view": -1, "text": "12/11 이란 긴장 완화 기대로 유가가 8월 이후 최저로 떨어지며 −5.05%. 러시아·우크라이나 휴전 기대도 에너지주에 부담."},
+    "sentiment": {"view": -1, "text": "5일 −9%, 20일 −11%. 연초 대비로는 +37%로 차익 실현 압력."},
+    "technical": {"view": 0, "text": "250일선 지지·장기 정배열 유지, RSI 29 과매도. 그러나 −DI 37.7 vs +DI 15.4로 하락 압력 우세, MACD 0선 아래. ATR 2.9%."}
+   },
+   "bull": "250일선에서 과매도 반등 자리. 손절 1.5%에 목표 +5.2%로 손익비 3.5, 주주환원이 하방을 받친다.",
+   "bear": "유가 하락 추세가 원인인데 차트만 보고 바닥을 잡는 것. 12/14에도 같은 계획으로 하루 만에 손절(−2.2%) 세 건. 손절폭 1.5%는 ATR 2.9%의 절반.",
+   "trader": {"action": "지금 매수(축소)", "entry": 123.52, "stop": 121.7, "target": 129.96, "size": "평소의 1/3", "timing": "다음 거래일 시가. 12/16 지정가로 들어간 거래(123.23)가 이미 보유 중이므로 추가는 최소."},
+   "risk": {
+    "aggressive": "과매도 반등 손익비는 좋음. 계획대로 진행.",
+    "neutral": "이미 같은 자리 보유 중(12/16 체결). 중복 진입은 위험을 두 배로 만듦.",
+    "conservative": "손절폭이 ATR의 절반이라 정상 변동에도 걸림. 유가 방향이 바뀌기 전까지 신규는 보류."
+   },
+   "manager": {"decision": "거절", "text": "같은 가격대에 12/16 거래가 이미 열려 있어 신규 진입은 중복. 기존 거래만 손절 121.70을 지키며 관리."},
+   "sources": [{"name": "StockStory", "url": "https://stockstory.org/us/stocks/nyse/cop/news/why-up-down/why-conocophillips-stock-is-nosediving"}, {"name": "AAII", "url": "https://www.aaii.com/investingideas/article/580417-why-conocophillips8217s-cop-stock-is-down-505"}]
+  },
+  {
+   "ticker": "086790.KS", "name": "하나금융지주", "horizons": ["daily"], "price": 105800, "plan": "보류 — 손익비 1.2, 가까운 지지선 없음",
+   "analysts": {
+    "fundamental": {"view": 1, "text": "선행 PER 6.0배, 2026년 주주환원율 약 51% 추정, ROE 12% 목표 제시. ROE는 9.2%로 아직 낮고 내년 EPS 증가율 추정 +9.2%."},
+    "news": {"view": -1, "text": "금리 인상에도 미국 KBW 은행지수가 고점 대비 20% 넘게 하락, 대출 부실·AI 투자 위축 우려로 국내 4대 금융지주도 급락."},
+    "sentiment": {"view": -1, "text": "5일 −15.7%, 60일 −20.5%. 북한 리스크·원화 약세도 국내 금융주에 부담."},
+    "technical": {"view": -1, "text": "250일선 하향 이탈(4거래일 전), 20·50일선 데드크로스, 지지선 없음. RSI 30 상향 돌파는 반등 신호지만 손절이 2ATR(−9.9%)로 멀다."}
+   },
+   "bull": "PER 6배·환원율 50%면 주가가 빠질수록 배당·자사주 수익률이 올라간다. 과매도 반등 신호도 나왔다.",
+   "bear": "업종 전체가 신용 우려로 빠지는 중이라 싸다는 이유만으로는 부족하다. 받쳐 줄 지지선이 없고 손절이 10% 아래.",
+   "trader": {"action": "관망", "entry": null, "stop": null, "target": null, "size": "0", "timing": "250일선(118,764) 회복이나 은행주 반등 확인 전까지 대기."},
+   "risk": {
+    "aggressive": "배당 관점이면 분할 매수 고려 가능하나 이번 매매 기준과는 다름.",
+    "neutral": "보류 판단 유지.",
+    "conservative": "업종 하락 원인(신용)이 해소되지 않음. 보류."
+   },
+   "manager": {"decision": "거절", "text": "매매 계획의 보류 판단과 같음. 승률 채점에서 제외."},
+   "sources": [{"name": "경북매일", "url": "https://kbmaeil.com/article/20261213500737"}, {"name": "메리츠증권 리서치", "url": "https://home.imeritz.com/include/resource/research/WorkFlow/20261023192146264K_02.pdf"}]
+  },
+  {
+   "ticker": "ABBV", "name": "애브비", "horizons": ["weekly", "monthly"], "price": 284.47, "plan": "지금 매수(12/14 체결) → 12/14 손절 287.25로 이미 청산",
+   "analysts": {
+    "fundamental": {"view": 1, "text": "3분기 매출 +10.3%, 영업이익 +41.4%, FCF $17.8B, 주주환원 $12.6B. 선행 PER 17.5배(섹터 16.3배)로 싸지는 않음. 유동비율 67%, 순차입금 $62.2B."},
+    "news": {"view": 1, "text": "12/12 EPCORE DLBCL-4 3상 1차 평가변수 충족(진행·사망 위험 60% 감소), 12/8 AQUIPTA 3상 LUNA 긍정, 12/10 Latent Labs AI 제휴."},
+    "sentiment": {"view": 0, "text": "52주 고점 대비 −5%, 60일 +7%. 방어주로 선호되나 최근 5일 −2.4%."},
+    "technical": {"view": 0, "text": "장기 정배열·40주선 2단계 상승은 강함. 현재가 284.47은 20·50일선(290) 아래, 스윙 저점 283.37 바로 위. ATR 2.4%."}
+   },
+   "bull": "임상 호재가 연달아 나오고 장기 추세는 그대로다. 스윙 저점에서 버티면 다시 눌림목 매수 자리.",
+   "bear": "12/9~12/16 같은 계획으로 여섯 번 손절. 손절 1.2%는 ATR 2.4%의 절반이라 추세가 살아 있어도 계속 걸린다.",
+   "trader": {"action": "재진입 대기", "entry": 283.37, "stop": null, "target": 301.2, "size": "평소의 절반", "timing": "스윙 저점 283.37을 종가로 지키고 20일선(290)을 되찾을 때까지 기다림. 손절은 ATR 1배(약 −2.4%) 이상으로 잡아야 의미 있음."},
+   "risk": {
+    "aggressive": "추세가 살아 있으니 저점 지지 확인 시 재진입.",
+    "neutral": "같은 손절 방식이면 또 걸림. 손절폭 규칙이 바뀌기 전에는 절반만.",
+    "conservative": "스윙 저점 이탈 시 추세 훼손. 관망."
+   },
+   "manager": {"decision": "거절", "text": "현재 계획(손절 287.25)은 이미 무효. 새 추천이 나오면 그때의 계획으로 다시 판단."},
+   "sources": [{"name": "AbbVie 뉴스룸", "url": "https://news.abbvie.com/index.php?o=2410"}, {"name": "AbbVie 뉴스룸", "url": "https://news.abbvie.com/index.php?o=1250"}]
+  }
+ ]
+}

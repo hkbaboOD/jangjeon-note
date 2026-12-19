@@ -1,59 +1,74 @@
 {
- "week": "2026-12-12",
+ "week": "2026-12-19",
  "items": [
   {
-   "title": "AI 자금 조달 우려로 반도체·AI 관련주 급락, 코스피 5% 넘게 하락",
-   "text": "12/11 코스피는 5,064.32로 5.36%(286.77포인트) 내렸고 외국인이 2조6,920억원을 순매도했으며 코스닥도 3.53% 내렸습니다. 미국에서는 Nscale이 앤트로픽 관련 데이터센터 공사를 자금 조달 때까지 멈췄다는 소식 뒤 12/10 엔비디아가 5% 넘게, 네비우스가 10% 가까이 내렸습니다.",
-   "impact": "반도체·AI 밸류체인(SK하이닉스·삼성전자·마이크론·엔비디아·TSMC) 변동성 확대",
-   "sources": [
-    {
-     "name": "아시아경제",
-     "url": "https://view.asiae.co.kr/article/2026121116050456854"
-    },
-    {
-     "name": "Vista Partners",
-     "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
-    }
-   ]
-  },
-  {
-   "title": "연준 기준금리 0.25%p 인상(4.00~4.25%), 원/달러 1,320원대 상승",
-   "text": "연준은 12/9 만장일치(12-0)로 기준금리를 4.00~4.25%로 올리며 물가가 여전히 높다고 밝혔고, 2027년 두 차례 추가 인상을 전망했습니다. 원/달러 환율은 12/10 1,321.2원, 12/11 6.5원 오른 1,327.7원(주간 거래)을 기록했습니다.",
-   "impact": "금리 민감 성장주·외국인 수급 부담, 수출주 환율 영향",
-   "sources": [
-    {
-     "name": "뉴욕 연은(FOMC 성명)",
-     "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
-    },
-    {
-     "name": "데일리안",
-     "url": "https://www.dailian.co.kr/news/view/1726414/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-65%EC%9B%90-%EC%98%A4%EB%A5%B8-13277%EC%9B%90-2026"
-    }
-   ]
-  },
-  {
-   "title": "미 하원 이란 전쟁권한 결의 통과·호르무즈 통행 증가로 유가 6% 급락",
-   "text": "미 하원은 12/10 의회 승인 없는 이란 교전 중단을 요구하는 결의를 213대 208로 통과시켰고, 6월 양해각서 이후 협상은 멈춘 채 공격은 이어지고 있습니다. 12/11 WTI 1월물은 호르무즈 해협 유조선 통행 증가 등으로 5.98% 내린 77.01달러로 8월 초 이후 최저였습니다.",
-   "impact": "정유·에너지(엑슨모빌·코노코필립스·S-Oil) 부담",
-   "sources": [
-    {
-     "name": "The Boston Report",
-     "url": "https://thebostonreport.com/2026/12/11/house-iran-war-powers-vote-213-208"
-    },
-    {
-     "name": "Vista Partners",
-     "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
-    }
-   ]
-  },
-  {
-   "title": "북한, 김정은 방중 직후 동해로 발사체 발사",
-   "text": "합동참모본부는 북한이 12/9 동해 쪽으로 미상 발사체를 최소 1발 쏘았다고 밝혔습니다. 김정은 위원장이 첫 중국 국빈 방문에서 돌아온 지 며칠 만입니다.",
-   "impact": "국내 증시 심리·방산주",
+   "title": "이란, 호르무즈 인근 유조선 연쇄 공격 — 혁명수비대 '해상 통제 새 단계' 선언",
+   "text": "영국 해사무역기구(UKMTO) 기준 12/17에 3척, 12/18에 3척의 유조선 피격 통보가 나왔고, 이란 혁명수비대는 '해상 교통 관리·통제의 새 단계'를 발표했습니다(미 중부사령부는 기뢰 설명을 부인). 12/17 유가가 4% 급등했고, 12/18에는 유조선 공격 소식이 오전 에너지주를 받쳤으며 원유는 배럴당 $81.05로 마감했습니다.",
+   "impact": "정유·에너지(코노코필립스) 우호, 해운·항공 등 유가 원가 부담주 부담",
    "sources": [
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says"
+     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+     "name": "Vista P Global",
+     "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+    }
+   ]
+  },
+  {
+   "title": "미 증시 주 후반 급반등, 연준은 점도표 개편 검토",
+   "text": "S&P500은 12/17 +1.2%, 12/18 +3.2%에 이어 금요일 +1.46%(7,301.33)로 마감했고 나스닥은 +1.92%였지만 고점 대비 11% 넘게 아래입니다. 워시 연준 의장이 금리 전망 점도표 개편을 검토 중이라는 보도가 나왔고 미 10년물 금리는 4.979%로 마감했습니다.",
+   "impact": "금리 민감 성장주·AI 인프라는 반등했으나 10년물 5% 근접은 부담, 금융(금리 수혜) 우호",
+   "sources": [
+    {
+     "name": "Vista P Global",
+     "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+    }
+   ]
+  },
+  {
+   "title": "엔비디아 칩 중국 밀반출 의혹 — 상원, 러트닉 상무장관 청문",
+   "text": "러트닉 상무장관이 엔비디아 칩 중국 밀반출 단속을 늦췄다는 의혹으로 상원에 출석했고, 뉴욕타임스는 엔비디아 판매 제한 뒤에도 최소 8억 달러어치 칩이 제3자 공급사를 거쳐 들어갔다고 보도했습니다. 상원 은행위는 엔비디아 이사회 의장 등 이사 4명의 증언을 요구하고 있으며, 이번 기사에는 새 수출 규칙 변경은 없습니다.",
+   "impact": "반도체·중국 노출 종목(마이크론·SK하이닉스)에 수출 통제 강화 논의 가능성은 부담 요인",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+    }
+   ]
+  },
+  {
+   "title": "마이크론 실적 예상 상회에도 시간외 −8% — 메모리주 반응 엇갈림",
+   "text": "마이크론은 12/17 FQ1 2027 매출 $63.61B(예상 $62.16B)·EPS $39.93(예상 $38.44)를 발표하고 다음 분기 매출 가이던스를 $68B±1.5B로 제시했습니다. 정규장은 +7.24%($859.81)로 마쳤지만 시간외에서 −8.16%($789.63)로 밀렸습니다.",
+   "impact": "메모리 반도체(마이크론·SK하이닉스) 단기 변동성 확대",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+    }
+   ]
+  },
+  {
+   "title": "원·달러 1,338.1원으로 이틀 새 11.9원 하락, 외국인 순매도 축소",
+   "text": "12/18 원·달러 환율은 6.7원 내린 1,338.1원으로 마감해 앞선 이틀간 27.7원 급등분의 약 40%를 되돌렸습니다. 외국인 코스피 순매도는 장중 5천억원대에서 2,949억원으로 줄었고 코스피는 5,150.48(−0.06%)로 마감했습니다.",
+   "impact": "국내 상장주 외국인 수급 부담 완화, 수출주 환율 효과는 축소",
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/finance/market-exr/6391832"
     }
    ]
   }
