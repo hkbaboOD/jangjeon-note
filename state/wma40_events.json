@@ -1170,7 +1170,14 @@
   "bench_entry": 7175.830078125,
   "promise": 94.4,
   "vol_ratio": 1.1,
-  "slope": 4.76
+  "slope": 4.76,
+  "final": {
+   "ret": 15.87,
+   "ex": 13.45,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-20",
@@ -1183,7 +1190,14 @@
   "bench_entry": 7175.830078125,
   "promise": 70.0,
   "vol_ratio": 1.04,
-  "slope": 0.29
+  "slope": 0.29,
+  "final": {
+   "ret": -15.25,
+   "ex": -17.67,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-20",
@@ -1196,7 +1210,14 @@
   "bench_entry": 7175.830078125,
   "promise": 68.3,
   "vol_ratio": 0.53,
-  "slope": -0.85
+  "slope": -0.85,
+  "final": {
+   "ret": 21.18,
+   "ex": 18.77,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-20",
@@ -1209,7 +1230,14 @@
   "bench_entry": 7175.830078125,
   "promise": 64.6,
   "vol_ratio": 0.71,
-  "slope": 1.36
+  "slope": 1.36,
+  "final": {
+   "ret": 34.8,
+   "ex": 32.38,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-20",
@@ -1222,7 +1250,14 @@
   "bench_entry": 7175.830078125,
   "promise": 61.5,
   "vol_ratio": 2.24,
-  "slope": 2.25
+  "slope": 2.25,
+  "final": {
+   "ret": 5.52,
+   "ex": 3.11,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-20",
@@ -1235,7 +1270,14 @@
   "bench_entry": 7175.830078125,
   "promise": 59.3,
   "vol_ratio": 0.83,
-  "slope": 1.16
+  "slope": 1.16,
+  "final": {
+   "ret": 1.94,
+   "ex": -0.48,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-20",
@@ -1248,7 +1290,14 @@
   "bench_entry": 7175.830078125,
   "promise": 56.8,
   "vol_ratio": 1.05,
-  "slope": 0.58
+  "slope": 0.58,
+  "final": {
+   "ret": -4.44,
+   "ex": -6.85,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-20",
@@ -1261,7 +1310,14 @@
   "bench_entry": 7175.830078125,
   "promise": 55.8,
   "vol_ratio": 0.76,
-  "slope": 0.31
+  "slope": 0.31,
+  "final": {
+   "ret": -8.1,
+   "ex": -10.52,
+   "days": 20,
+   "closed": "2026-12-21",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-23",
@@ -1424,7 +1480,14 @@
   "bench_entry": 5050.25,
   "promise": 56.3,
   "vol_ratio": 0.66,
-  "slope": 0.59
+  "slope": 0.59,
+  "final": {
+   "ret": -8.2,
+   "ex": -10.87,
+   "days": 20,
+   "closed": "2026-12-22",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1437,7 +1500,14 @@
   "bench_entry": 5050.25,
   "promise": 55.3,
   "vol_ratio": 0.88,
-  "slope": 0.32
+  "slope": 0.32,
+  "final": {
+   "ret": -9.63,
+   "ex": -12.3,
+   "days": 20,
+   "closed": "2026-12-22",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -2634,5 +2704,18 @@
   "promise": 64.4,
   "vol_ratio": 1.1,
   "slope": 0.84
+ },
+ {
+  "date": "2026-12-22",
+  "ticker": "005830.KS",
+  "name": "DB손해보험",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-22",
+  "entry": 168500.0,
+  "bench_entry": 5184.740234375,
+  "promise": 62.3,
+  "vol_ratio": 0.4,
+  "slope": -1.08
  }
 ]
