@@ -1590,7 +1590,14 @@
   "bench_entry": 7237.169921875,
   "promise": 63.3,
   "vol_ratio": 1.4,
-  "slope": 2.42
+  "slope": 2.42,
+  "final": {
+   "ret": 30.02,
+   "ex": 28.07,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1603,7 +1610,14 @@
   "bench_entry": 7237.169921875,
   "promise": 63.2,
   "vol_ratio": 1.33,
-  "slope": 1.35
+  "slope": 1.35,
+  "final": {
+   "ret": 30.41,
+   "ex": 28.46,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1616,7 +1630,14 @@
   "bench_entry": 7237.169921875,
   "promise": 59.9,
   "vol_ratio": 0.66,
-  "slope": 0.05
+  "slope": 0.05,
+  "final": {
+   "ret": 10.98,
+   "ex": 9.02,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1629,7 +1650,14 @@
   "bench_entry": 7237.169921875,
   "promise": 56.8,
   "vol_ratio": 1.65,
-  "slope": 2.41
+  "slope": 2.41,
+  "final": {
+   "ret": 0.89,
+   "ex": -1.06,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-24",
@@ -1642,7 +1670,14 @@
   "bench_entry": 7237.169921875,
   "promise": 56.6,
   "vol_ratio": 1.8,
-  "slope": 6.05
+  "slope": 6.05,
+  "final": {
+   "ret": 7.48,
+   "ex": 5.53,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1655,7 +1690,14 @@
   "bench_entry": 7237.169921875,
   "promise": 59.7,
   "vol_ratio": 1.34,
-  "slope": 0.41
+  "slope": 0.41,
+  "final": {
+   "ret": 0.76,
+   "ex": -1.19,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1668,7 +1710,14 @@
   "bench_entry": 7237.169921875,
   "promise": 58.5,
   "vol_ratio": 1.08,
-  "slope": 1.08
+  "slope": 1.08,
+  "final": {
+   "ret": 1.48,
+   "ex": -0.47,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1681,7 +1730,14 @@
   "bench_entry": 7237.169921875,
   "promise": 55.6,
   "vol_ratio": 1.05,
-  "slope": 0.24
+  "slope": 0.24,
+  "final": {
+   "ret": -6.28,
+   "ex": -8.23,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-24",
@@ -1694,7 +1750,14 @@
   "bench_entry": 7237.169921875,
   "promise": 55.6,
   "vol_ratio": 0.84,
-  "slope": 0.03
+  "slope": 0.03,
+  "final": {
+   "ret": -7.72,
+   "ex": -9.67,
+   "days": 20,
+   "closed": "2026-12-23",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-25",
@@ -1746,7 +1809,14 @@
   "bench_entry": 4718.740234375,
   "promise": 63.7,
   "vol_ratio": 1.0,
-  "slope": -2.61
+  "slope": -2.61,
+  "final": {
+   "ret": -3.15,
+   "ex": -14.66,
+   "days": 20,
+   "closed": "2026-12-24",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-25",
@@ -1759,7 +1829,14 @@
   "bench_entry": 4718.740234375,
   "promise": 55.6,
   "vol_ratio": 1.21,
-  "slope": -2.07
+  "slope": -2.07,
+  "final": {
+   "ret": 7.44,
+   "ex": -4.07,
+   "days": 20,
+   "closed": "2026-12-24",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-26",
@@ -2813,5 +2890,31 @@
   "promise": 61.1,
   "vol_ratio": 0.8,
   "slope": 0.13
+ },
+ {
+  "date": "2026-12-24",
+  "ticker": "005830.KS",
+  "name": "DB손해보험",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-24",
+  "entry": 177200.0,
+  "bench_entry": 5262.02978515625,
+  "promise": 60.9,
+  "vol_ratio": 0.49,
+  "slope": -0.95
+ },
+ {
+  "date": "2026-12-24",
+  "ticker": "XOM",
+  "name": "엑슨모빌",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-23",
+  "entry": 159.22500610351562,
+  "bench_entry": 7378.43994140625,
+  "promise": 61.7,
+  "vol_ratio": 0.83,
+  "slope": 0.14
  }
 ]
