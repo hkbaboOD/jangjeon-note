@@ -2010,7 +2010,14 @@
   "bench_entry": 7297.490234375,
   "promise": 67.5,
   "vol_ratio": 0.77,
-  "slope": -0.92
+  "slope": -0.92,
+  "final": {
+   "ret": 15.73,
+   "ex": 14.07,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-28",
@@ -2023,7 +2030,14 @@
   "bench_entry": 7297.490234375,
   "promise": 64.1,
   "vol_ratio": 1.03,
-  "slope": 2.36
+  "slope": 2.36,
+  "final": {
+   "ret": 34.61,
+   "ex": 32.94,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-28",
@@ -2036,7 +2050,14 @@
   "bench_entry": 7297.490234375,
   "promise": 61.7,
   "vol_ratio": 0.9,
-  "slope": 1.56
+  "slope": 1.56,
+  "final": {
+   "ret": 20.07,
+   "ex": 18.4,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-28",
@@ -2049,7 +2070,14 @@
   "bench_entry": 7297.490234375,
   "promise": 59.9,
   "vol_ratio": 1.4,
-  "slope": 2.32
+  "slope": 2.32,
+  "final": {
+   "ret": 4.75,
+   "ex": 3.08,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-28",
@@ -2062,7 +2090,14 @@
   "bench_entry": 7297.490234375,
   "promise": 59.7,
   "vol_ratio": 0.55,
-  "slope": 0.17
+  "slope": 0.17,
+  "final": {
+   "ret": 6.5,
+   "ex": 4.83,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-28",
@@ -2075,7 +2110,14 @@
   "bench_entry": 7297.490234375,
   "promise": 57.0,
   "vol_ratio": 0.67,
-  "slope": -1.72
+  "slope": -1.72,
+  "final": {
+   "ret": 1.67,
+   "ex": 0.0,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-28",
@@ -2088,7 +2130,14 @@
   "bench_entry": 7297.490234375,
   "promise": 55.2,
   "vol_ratio": 0.81,
-  "slope": 0.11
+  "slope": 0.11,
+  "final": {
+   "ret": -9.69,
+   "ex": -11.35,
+   "days": 20,
+   "closed": "2026-12-28",
+   "hit": false
+  }
  },
  {
   "date": "2026-11-30",
@@ -2101,7 +2150,14 @@
   "bench_entry": 5087.4599609375,
   "promise": 56.6,
   "vol_ratio": 0.61,
-  "slope": 0.46
+  "slope": 0.46,
+  "final": {
+   "ret": -9.6,
+   "ex": -12.38,
+   "days": 20,
+   "closed": "2026-12-29",
+   "hit": true
+  }
  },
  {
   "date": "2026-11-30",
@@ -3012,5 +3068,31 @@
   "promise": 68.9,
   "vol_ratio": 0.29,
   "slope": -1.49
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "326030.KS",
+  "name": "SK바이오팜",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-29",
+  "entry": 88000.0,
+  "bench_entry": 5228.669921875,
+  "promise": 70.8,
+  "vol_ratio": 0.5,
+  "slope": -1.52
+ },
+ {
+  "date": "2026-12-29",
+  "ticker": "PM",
+  "name": "필립모리스 인터내셔널",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-28",
+  "entry": 185.6999969482422,
+  "bench_entry": 7418.97021484375,
+  "promise": 66.3,
+  "vol_ratio": 0.44,
+  "slope": 0.81
  }
 ]
