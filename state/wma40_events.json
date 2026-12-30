@@ -2170,7 +2170,14 @@
   "bench_entry": 7297.490234375,
   "promise": 67.0,
   "vol_ratio": 0.68,
-  "slope": 0.4
+  "slope": 0.4,
+  "final": {
+   "ret": -21.17,
+   "ex": -22.48,
+   "days": 20,
+   "closed": "2026-12-29",
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
@@ -3093,6 +3100,32 @@
   "bench_entry": 7418.97021484375,
   "promise": 66.3,
   "vol_ratio": 0.44,
+  "slope": 0.81
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "326030.KS",
+  "name": "SK바이오팜",
+  "market": "kr",
+  "kind": "up",
+  "week": "2026-12-30",
+  "entry": 90100.0,
+  "bench_entry": 5173.580078125,
+  "promise": 70.2,
+  "vol_ratio": 0.48,
+  "slope": -1.46
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "PM",
+  "name": "필립모리스 인터내셔널",
+  "market": "us",
+  "kind": "up",
+  "week": "2026-12-29",
+  "entry": 185.6999969482422,
+  "bench_entry": 7393.39990234375,
+  "promise": 66.3,
+  "vol_ratio": 0.36,
   "slope": 0.81
  }
 ]
