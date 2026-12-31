@@ -2190,7 +2190,14 @@
   "bench_entry": 5284.580078125,
   "promise": 73.6,
   "vol_ratio": 1.28,
-  "slope": 2.66
+  "slope": 2.66,
+  "final": {
+   "ret": -5.28,
+   "ex": -3.03,
+   "days": 20,
+   "closed": "2026-12-30",
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
@@ -2203,7 +2210,14 @@
   "bench_entry": 5284.580078125,
   "promise": 57.4,
   "vol_ratio": 1.83,
-  "slope": 0.39
+  "slope": 0.39,
+  "final": {
+   "ret": -6.41,
+   "ex": -4.16,
+   "days": 20,
+   "closed": "2026-12-30",
+   "hit": true
+  }
  },
  {
   "date": "2026-12-01",
@@ -2216,7 +2230,14 @@
   "bench_entry": 7344.72998046875,
   "promise": 67.5,
   "vol_ratio": 1.49,
-  "slope": 0.37
+  "slope": 0.37,
+  "final": {
+   "ret": -20.99,
+   "ex": -20.81,
+   "days": 20,
+   "closed": "2026-12-30",
+   "hit": true
+  }
  },
  {
   "date": "2026-12-01",
@@ -2229,7 +2250,14 @@
   "bench_entry": 7344.72998046875,
   "promise": 60.9,
   "vol_ratio": 1.46,
-  "slope": 0.18
+  "slope": 0.18,
+  "final": {
+   "ret": 0.81,
+   "ex": 0.99,
+   "days": 20,
+   "closed": "2026-12-30",
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
@@ -2242,7 +2270,14 @@
   "bench_entry": 7344.72998046875,
   "promise": 56.3,
   "vol_ratio": 1.77,
-  "slope": 1.6
+  "slope": 1.6,
+  "final": {
+   "ret": -6.09,
+   "ex": -5.9,
+   "days": 20,
+   "closed": "2026-12-30",
+   "hit": true
+  }
  },
  {
   "date": "2026-12-03",
