@@ -1,286 +1,312 @@
 {
- "week": "2026-12-26",
+ "week": "2027-01-02",
  "plan": {
-  "version": 10,
+  "version": 11,
   "weights": {
    "daily": {
-    "target": 0.146,
-    "trend": 0.119,
-    "quality": 0.146,
-    "timing": 0.239,
+    "wma40": 0.108,
     "value": 0.243,
-    "wma40": 0.108
+    "timing": 0.239,
+    "target": 0.146,
+    "quality": 0.146,
+    "trend": 0.119
    },
    "weekly": {
-    "target": 0.131,
-    "trend": 0.084,
-    "quality": 0.219,
-    "value": 0.263,
     "wma40": 0.219,
+    "value": 0.263,
+    "target": 0.131,
+    "quality": 0.219,
+    "trend": 0.084,
     "momentum": 0.084
    },
    "monthly": {
-    "target": 0.122,
-    "growth": 0.122,
-    "trend": 0.068,
-    "quality": 0.243,
-    "value": 0.243,
-    "wma40": 0.203
+    "wma40": 0.205,
+    "value": 0.246,
+    "target": 0.123,
+    "quality": 0.246,
+    "trend": 0.056,
+    "growth": 0.123
    }
   },
   "basis": {
    "daily": [
-    "새 후보가 최근 검증 구간에서 현재보다 낫지 않아 유지",
-    "역효과: 모멘텀"
+    "새 후보가 최근 검증 구간에서 현재보다 낫지 않아 유지"
    ],
    "weekly": [
-    "백테스트 차트 종합 IC -0.007(t -0.4) 약해 차트 비중 축소"
+    "백테스트 차트 종합 IC -0.003(t -0.2) 약해 차트 비중 축소"
    ],
    "monthly": [
-    "백테스트 차트 종합 IC +0.000(t 0.0) 약해 차트 비중 축소"
+    "백테스트 차트 종합 IC -0.002(t -0.1) 약해 차트 비중 축소"
    ]
   },
   "changed": true
  },
  "do": {
-  "days_recorded": 57,
-  "new_picks": 13,
-  "open_picks": 91
+  "days_recorded": 62,
+  "new_picks": 18,
+  "open_picks": 87
  },
  "check": {
   "matured": {
    "daily": {
-    "count": 156,
-    "win_rate": 48.07692307692308,
-    "avg_ex": -0.7476923076923077,
-    "recent_win": 55.00000000000001,
+    "count": 172,
+    "win_rate": 52.32558139534884,
+    "avg_ex": -0.4961046511627908,
+    "recent_win": 90.0,
     "recent_n": 20
    },
    "weekly": {
-    "count": 46,
-    "win_rate": 39.130434782608695,
-    "avg_ex": -1.8880434782608695,
-    "recent_win": 40.0,
+    "count": 52,
+    "win_rate": 34.61538461538461,
+    "avg_ex": -1.8340384615384617,
+    "recent_win": 30.0,
     "recent_n": 20
    }
   },
   "ic": {
    "daily": {
-    "ic": -0.056,
-    "t": -0.95,
-    "dates": 50,
-    "n_eff": 10.0
+    "ic": -0.0552,
+    "t": -1.02,
+    "dates": 55,
+    "n_eff": 11.0
    },
    "weekly": {
-    "ic": -0.1843,
-    "t": -2.61,
-    "dates": 33,
-    "n_eff": 1.6
+    "ic": -0.1742,
+    "t": -2.11,
+    "dates": 38,
+    "n_eff": 1.9
    }
   },
   "top3": {
    "daily": {
-    "avg_ex": -1.31,
-    "dates": 51,
-    "t": -0.91,
-    "win": 39.2
+    "avg_ex": -1.33,
+    "dates": 56,
+    "t": -1.02,
+    "win": 35.7
    },
    "weekly": {
-    "avg_ex": -5.89,
-    "dates": 34,
-    "t": -1.37,
-    "win": 8.8
+    "avg_ex": -5.85,
+    "dates": 39,
+    "t": -1.41,
+    "win": 12.8
    }
   },
   "closed_this_week": [
    {
-    "name": "애브비",
-    "horizon": "weekly",
-    "date": "2026-11-25",
-    "score": 71.7,
-    "setup": "상승추세 속 눌림목",
-    "ret": -4.01,
-    "ex": -5.61,
-    "days": 20,
-    "win": false,
-    "closed": "2026-12-23"
-   },
-   {
-    "name": "코노코필립스",
-    "horizon": "weekly",
-    "date": "2026-11-25",
-    "score": 66.7,
-    "setup": "상승추세 속 눌림목",
-    "ret": -0.07,
-    "ex": -1.67,
-    "days": 20,
-    "win": false,
-    "closed": "2026-12-23"
-   },
-   {
-    "name": "맥도날드",
-    "horizon": "weekly",
-    "date": "2026-11-25",
-    "score": 61.6,
-    "setup": "중립",
-    "ret": 1.38,
-    "ex": -0.23,
-    "days": 20,
-    "win": false,
-    "closed": "2026-12-23"
-   },
-   {
-    "name": "SK하이닉스",
+    "name": "화이자",
     "horizon": "daily",
-    "date": "2026-12-16",
-    "score": 75.3,
+    "date": "2026-12-19",
+    "score": 64.4,
     "setup": "하락 후 반등 시도",
-    "ret": 3.39,
-    "ex": -1.74,
-    "days": 5,
-    "win": false,
-    "closed": "2026-12-23"
-   },
-   {
-    "name": "코노코필립스",
-    "horizon": "daily",
-    "date": "2026-12-16",
-    "score": 67.2,
-    "setup": "상승추세 속 눌림목",
-    "ret": 8.07,
-    "ex": 2.87,
+    "ret": 3.49,
+    "ex": 1.71,
     "days": 5,
     "win": true,
-    "closed": "2026-12-23"
+    "closed": "2026-12-28"
    },
    {
-    "name": "아마존",
+    "name": "TSMC",
     "horizon": "daily",
-    "date": "2026-12-16",
-    "score": 63.0,
-    "setup": "상승추세 속 눌림목",
-    "ret": 7.07,
-    "ex": 1.87,
-    "days": 5,
-    "win": true,
-    "closed": "2026-12-23"
-   },
-   {
-    "name": "애브비",
-    "horizon": "daily",
-    "date": "2026-12-16",
-    "score": 62.8,
-    "setup": "상승추세 속 눌림목",
-    "ret": 2.73,
-    "ex": -3.43,
-    "days": 5,
-    "win": false,
-    "closed": "2026-12-23"
-   },
-   {
-    "name": "SK하이닉스",
-    "horizon": "daily",
-    "date": "2026-12-17",
-    "score": 78.6,
+    "date": "2026-12-19",
+    "score": 63.1,
     "setup": "하락 후 반등 시도",
-    "ret": -3.19,
-    "ex": -5.68,
+    "ret": -1.9,
+    "ex": -3.68,
     "days": 5,
     "win": false,
-    "closed": "2026-12-24"
-   },
-   {
-    "name": "코노코필립스",
-    "horizon": "daily",
-    "date": "2026-12-17",
-    "score": 71.5,
-    "setup": "상승추세 속 눌림목",
-    "ret": 9.62,
-    "ex": 3.82,
-    "days": 5,
-    "win": true,
-    "closed": "2026-12-24"
+    "closed": "2026-12-28"
    },
    {
     "name": "하나금융지주",
     "horizon": "daily",
-    "date": "2026-12-17",
-    "score": 62.3,
+    "date": "2026-12-21",
+    "score": 66.3,
     "setup": "하락 후 반등 시도",
-    "ret": 7.47,
-    "ex": 4.98,
+    "ret": 4.5,
+    "ex": 4.43,
     "days": 5,
     "win": true,
-    "closed": "2026-12-24"
+    "closed": "2026-12-28"
    },
    {
-    "name": "SK하이닉스",
+    "name": "셰브론",
     "horizon": "daily",
-    "date": "2026-12-18",
-    "score": 75.6,
-    "setup": "박스권 횡보",
-    "ret": -3.92,
-    "ex": -5.76,
+    "date": "2026-12-22",
+    "score": 69.9,
+    "setup": "상승추세 속 눌림목",
+    "ret": 4.37,
+    "ex": 3.42,
     "days": 5,
-    "win": false,
-    "closed": "2026-12-25"
+    "win": true,
+    "closed": "2026-12-29"
+   },
+   {
+    "name": "화이자",
+    "horizon": "daily",
+    "date": "2026-12-22",
+    "score": 65.5,
+    "setup": "하락 후 반등 시도",
+    "ret": 2.34,
+    "ex": 1.39,
+    "days": 5,
+    "win": true,
+    "closed": "2026-12-29"
+   },
+   {
+    "name": "하나금융지주",
+    "horizon": "daily",
+    "date": "2026-12-22",
+    "score": 63.6,
+    "setup": "하락 후 반등 시도",
+    "ret": 2.98,
+    "ex": 2.13,
+    "days": 5,
+    "win": true,
+    "closed": "2026-12-29"
    },
    {
     "name": "코노코필립스",
     "horizon": "daily",
-    "date": "2026-12-18",
-    "score": 75.5,
-    "setup": "상승추세 속 눌림목",
-    "ret": 7.31,
-    "ex": 4.05,
+    "date": "2026-12-23",
+    "score": 68.3,
+    "setup": "박스권 횡보",
+    "ret": 3.19,
+    "ex": 2.16,
     "days": 5,
     "win": true,
-    "closed": "2026-12-25"
+    "closed": "2026-12-30"
    },
    {
-    "name": "아마존",
+    "name": "화이자",
     "horizon": "daily",
-    "date": "2026-12-18",
-    "score": 63.8,
-    "setup": "상승추세 속 눌림목",
-    "ret": 5.74,
-    "ex": 2.48,
+    "date": "2026-12-23",
+    "score": 61.5,
+    "setup": "하락 후 반등 시도",
+    "ret": 1.52,
+    "ex": 0.49,
     "days": 5,
     "win": true,
-    "closed": "2026-12-25"
+    "closed": "2026-12-30"
+   },
+   {
+    "name": "HMM",
+    "horizon": "daily",
+    "date": "2026-12-23",
+    "score": 61.4,
+    "setup": "상승추세 속 눌림목",
+    "ret": 0.0,
+    "ex": 1.35,
+    "days": 5,
+    "win": true,
+    "closed": "2026-12-30"
+   },
+   {
+    "name": "코노코필립스",
+    "horizon": "daily",
+    "date": "2026-12-24",
+    "score": 68.7,
+    "setup": "박스권 횡보",
+    "ret": 2.2,
+    "ex": 2.84,
+    "days": 5,
+    "win": true,
+    "closed": "2026-12-31"
+   },
+   {
+    "name": "화이자",
+    "horizon": "daily",
+    "date": "2026-12-24",
+    "score": 63.5,
+    "setup": "하락 후 반등 시도",
+    "ret": 0.38,
+    "ex": 1.02,
+    "days": 5,
+    "win": true,
+    "closed": "2026-12-31"
+   },
+   {
+    "name": "맥도날드",
+    "horizon": "daily",
+    "date": "2026-12-24",
+    "score": 61.3,
+    "setup": "장기 추세 전환 초기",
+    "ret": 1.37,
+    "ex": 2.01,
+    "days": 5,
+    "win": true,
+    "closed": "2026-12-31"
+   },
+   {
+    "name": "코노코필립스",
+    "horizon": "daily",
+    "date": "2026-12-25",
+    "score": 65.8,
+    "setup": "박스권 횡보",
+    "ret": 2.23,
+    "ex": 4.45,
+    "days": 5,
+    "win": true,
+    "closed": "2027-01-01"
+   },
+   {
+    "name": "애브비",
+    "horizon": "daily",
+    "date": "2026-12-25",
+    "score": 60.5,
+    "setup": "변동성 수축(방향 대기)",
+    "ret": -0.68,
+    "ex": 1.54,
+    "days": 5,
+    "win": true,
+    "closed": "2027-01-01"
+   },
+   {
+    "name": "맥도날드",
+    "horizon": "daily",
+    "date": "2026-12-25",
+    "score": 60.2,
+    "setup": "장기 추세 전환 초기",
+    "ret": 0.65,
+    "ex": 2.88,
+    "days": 5,
+    "win": true,
+    "closed": "2027-01-01"
    }
   ],
   "win_delta": {
-   "daily": 0.8,
-   "weekly": -2.7
+   "daily": 4.2,
+   "weekly": -4.5
   }
  },
  "act": {
   "changes": [
-   "[오늘] '중립' 가감점 +1.4→+0.8 (백테스트 5일 초과수익 +0.14%, t 2.5)"
+   "[오늘] '중립' 가감점 +0.8→+0.0 (백테스트 5일 초과수익 +0.07%, t 1.2)",
+   "[이번 주] '변동성 수축(방향 대기)' 가감점 -1.4→+0.0 (백테스트 20일 초과수익 -0.34%, t -1.0)",
+   "[이번 달] 추세 0.07→0.06 (백테스트 차트 종합 IC -0.002(t -0.1) 약해 차트 비중 축소)"
   ],
   "contest": {
    "daily": {
     "scores": {
-     "현재": 0.0153,
-     "기본": 0.0163,
-     "새 후보": 0.0163
+     "현재": -0.0408,
+     "기본": -0.0367,
+     "새 후보": -0.0367
     },
     "wins": {
-     "현재": 46.9,
-     "기본": 47.9,
-     "새 후보": 47.9
+     "현재": 43.0,
+     "기본": 43.0,
+     "새 후보": 43.0
     },
     "chosen": "현재",
     "hold_dates": 20,
-    "train_dates": 31
+    "train_dates": 36
    }
   }
  },
  "next": [
-  "이번 주 추천: 실전 기록 57일째, 실전 채점으로 보정하기까지 약 1주",
-  "이번 달 추천: 실전 기록 57일째, 실전 채점으로 보정하기까지 약 25주",
-  "이번 주 추천 최근 승률 40%로 낮음. 다음 보정에서 새 후보·기본 모델 비교 결과를 우선 반영"
+  "이번 주 추천: 실전 기록 62일째, 실전 채점으로 보정하기까지 약 1주",
+  "이번 달 추천: 실전 기록 62일째, 실전 채점으로 보정하기까지 약 24주",
+  "오늘 추천 최근 승률 90%. 현재 모델을 유지하고 과최적화 여부만 감시",
+  "이번 주 추천 최근 승률 30%로 낮음. 다음 보정에서 새 후보·기본 모델 비교 결과를 우선 반영"
  ],
  "history": [
   {
@@ -362,6 +388,14 @@
    "win_weekly": 39.1,
    "ic_daily": -0.056,
    "ic_weekly": -0.1843
+  },
+  {
+   "week": "2027-01-02",
+   "version": 11,
+   "win_daily": 52.3,
+   "win_weekly": 34.6,
+   "ic_daily": -0.0552,
+   "ic_weekly": -0.1742
   }
  ],
  "div": {
@@ -379,25 +413,25 @@
     "현재": {
      "train": {
       "months": 65,
-      "excess": -0.68,
-      "win_rate": 47.7,
-      "t": -0.14,
+      "excess": 2.95,
+      "win_rate": 70.8,
+      "t": 0.74,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 15.8,
-      "win_rate": 93.9,
-      "t": 1.62,
+      "excess": 15.46,
+      "win_rate": 90.9,
+      "t": 1.82,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 4.87,
-      "win_rate": 63.3,
-      "t": 0.92,
+      "excess": 7.16,
+      "win_rate": 77.6,
+      "t": 1.63,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -410,25 +444,25 @@
     "기본": {
      "train": {
       "months": 65,
-      "excess": -0.68,
-      "win_rate": 47.7,
-      "t": -0.14,
+      "excess": 2.95,
+      "win_rate": 70.8,
+      "t": 0.74,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 15.8,
-      "win_rate": 93.9,
-      "t": 1.62,
+      "excess": 15.46,
+      "win_rate": 90.9,
+      "t": 1.82,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 4.87,
-      "win_rate": 63.3,
-      "t": 0.92,
+      "excess": 7.16,
+      "win_rate": 77.6,
+      "t": 1.63,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -441,25 +475,25 @@
     "후보1": {
      "train": {
       "months": 65,
-      "excess": 2.02,
-      "win_rate": 60.0,
-      "t": 0.4,
+      "excess": 3.39,
+      "win_rate": 69.2,
+      "t": 0.7,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 11.03,
+      "excess": 11.28,
       "win_rate": 84.8,
-      "t": 1.1,
+      "t": 1.29,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 5.05,
-      "win_rate": 68.4,
-      "t": 1.02,
+      "excess": 6.04,
+      "win_rate": 74.5,
+      "t": 1.34,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -472,25 +506,25 @@
     "후보2": {
      "train": {
       "months": 65,
-      "excess": 0.21,
-      "win_rate": 46.2,
-      "t": 0.04,
+      "excess": 3.56,
+      "win_rate": 70.8,
+      "t": 0.93,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 17.63,
-      "win_rate": 93.9,
-      "t": 1.92,
+      "excess": 17.13,
+      "win_rate": 90.9,
+      "t": 2.01,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 6.08,
-      "win_rate": 62.2,
-      "t": 1.16,
+      "excess": 8.13,
+      "win_rate": 77.6,
+      "t": 1.83,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -503,25 +537,25 @@
     "후보3": {
      "train": {
       "months": 65,
-      "excess": -3.36,
-      "win_rate": 43.1,
-      "t": -0.67,
+      "excess": 0.81,
+      "win_rate": 69.2,
+      "t": 0.17,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 12.76,
-      "win_rate": 84.8,
-      "t": 1.46,
+      "excess": 13.63,
+      "win_rate": 93.9,
+      "t": 1.93,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 2.07,
-      "win_rate": 57.1,
-      "t": 0.4,
+      "excess": 5.13,
+      "win_rate": 77.6,
+      "t": 1.15,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -534,25 +568,25 @@
     "후보4": {
      "train": {
       "months": 65,
-      "excess": -1.61,
-      "win_rate": 46.2,
-      "t": -0.38,
+      "excess": 2.92,
+      "win_rate": 72.3,
+      "t": 0.77,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 18.54,
-      "win_rate": 93.9,
-      "t": 1.82,
+      "excess": 17.84,
+      "win_rate": 90.9,
+      "t": 1.84,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 5.18,
-      "win_rate": 62.2,
-      "t": 0.93,
+      "excess": 7.94,
+      "win_rate": 78.6,
+      "t": 1.66,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -565,25 +599,25 @@
     "후보5": {
      "train": {
       "months": 65,
-      "excess": -4.13,
-      "win_rate": 41.5,
-      "t": -0.83,
+      "excess": 1.09,
+      "win_rate": 66.2,
+      "t": 0.21,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": -1.36,
-      "win_rate": 60.6,
-      "t": -0.2,
+      "excess": 2.82,
+      "win_rate": 66.7,
+      "t": 0.41,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": -3.2,
-      "win_rate": 48.0,
-      "t": -0.8,
+      "excess": 1.67,
+      "win_rate": 66.3,
+      "t": 0.4,
       "from": "2017-10",
       "to": "2025-11"
      },
@@ -596,25 +630,25 @@
     "후보6": {
      "train": {
       "months": 65,
-      "excess": -0.59,
-      "win_rate": 47.7,
-      "t": -0.12,
+      "excess": 1.87,
+      "win_rate": 61.5,
+      "t": 0.37,
       "from": "2017-10",
       "to": "2023-02"
      },
      "hold": {
       "months": 33,
-      "excess": 4.08,
-      "win_rate": 69.7,
-      "t": 0.52,
+      "excess": 7.99,
+      "win_rate": 81.8,
+      "t": 1.07,
       "from": "2023-03",
       "to": "2025-11"
      },
      "all": {
       "months": 98,
-      "excess": 0.98,
-      "win_rate": 55.1,
-      "t": 0.23,
+      "excess": 3.93,
+      "win_rate": 68.4,
+      "t": 0.92,
       "from": "2017-10",
       "to": "2025-11"
      },
